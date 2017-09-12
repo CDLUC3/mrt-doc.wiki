@@ -8,4 +8,5 @@ Wike COntents will include
 * DSA Docs
 * installation
 * Credits
+* link to UC3 blog posts with category of Merritt
 
