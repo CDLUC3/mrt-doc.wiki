@@ -1,6 +1,6 @@
 Welcome to the mrt-doc wiki!
 
-Wike COntents will include
+Wiki Contents will include
 * tech docs
 * architecture description
 * 3-4 presenatation document
