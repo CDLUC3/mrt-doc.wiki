@@ -7,7 +7,7 @@ This wiki will include:
 * [[Overview of features, funcationality and architecture|Overview]]
 * [[Technical documentation and specifications|Technical documentation]] 
 * [[CoreTrustSeal certification documentation|Certification]]
-* [[Presentations|Presentations, webinars and blog posts about Merritt]]
+* [[Presentations, webinars and blog posts about Merritt|Presentations]]
 * [[Code|Code Repositories]]
 * [[History / credits|History]]
 
