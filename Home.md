@@ -5,7 +5,7 @@ This wiki is the place for public documentation about **Merritt**.
 
 This wiki will include:
 * overviews of features, funcationality and architecture
-* [[Technical documentation and specifications]]
+* [[Technical documentation and specifications|Technical documentation]] 
 * [CoreTrustSeal](https://www.coretrustseal.org/) (formerly Data Seal of Approval) documentation
 * presentations
 * links to code repositories
