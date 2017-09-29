@@ -8,7 +8,7 @@ This wiki will include:
 * [[Technical documentation and specifications|Technical documentation]] 
 * [[CoreTrustSeal certification documentation|Certification]]
 * [[Presentations]]
-* links to code repositories
+* [[Code|Code Repositories]]
 * history / credits
 * link to UC3 blog posts with category of **Merritt**
 
