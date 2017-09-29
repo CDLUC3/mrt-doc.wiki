@@ -7,10 +7,9 @@ This wiki will include:
 * [[Overview of features, funcationality and architecture|Overview]]
 * [[Technical documentation and specifications|Technical documentation]] 
 * [[CoreTrustSeal certification documentation|Certification]]
-* [[Presentations]]
+* [[Presentations|Presentations, webinars and blog posts about Merritt]]
 * [[Code|Code Repositories]]
 * [[History / credits|History]]
-* link to UC3 blog posts with category of **Merritt**
 
 [Documentation Overview](https://github.com/CDLUC3/mrt-doc/blob/master/img/doc_overview_picture.jpg)![](https://github.com/CDLUC3/mrt-doc/blob/master/img/doc_overview_picture.jpg)
 
