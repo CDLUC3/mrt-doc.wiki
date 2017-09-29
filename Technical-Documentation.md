@@ -1,2 +1,2 @@
 ## Technical documentation and specifications of Merritt components and other microservices:
-* [Ingest (pdf)](https://github.com/CDLUC3/mrt-doc/blob/master/doc/Merritt-ingest-service-latest.pdf) \(v 1.0.0 2016-10-25\) 
+* [Ingest (pdf)](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm55t8dtz/0/producer%2FMerritt-ingest-service-latest.pdf) \(v 1.0.0 2016-10-25\) 
