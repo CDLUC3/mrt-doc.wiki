@@ -9,7 +9,7 @@ This wiki will include:
 * [[CoreTrustSeal certification documentation|Certification]]
 * [[Presentations]]
 * [[Code|Code Repositories]]
-* history / credits
+* [[History / credits|History]]
 * link to UC3 blog posts with category of **Merritt**
 
 [Documentation Overview](https://github.com/CDLUC3/mrt-doc/blob/master/img/doc_overview_picture.jpg)![](https://github.com/CDLUC3/mrt-doc/blob/master/img/doc_overview_picture.jpg)
