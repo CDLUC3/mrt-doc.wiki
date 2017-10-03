@@ -1,1 +1,2 @@
 ## Overview of features, functionality and architecture
+* "[UC3, Merritt and Long-Term Preservation](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm52f7p63/0/producer%2FUC3-Merritt-preservation-latest.pdf)."
