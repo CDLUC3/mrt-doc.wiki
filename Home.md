@@ -5,6 +5,7 @@ This wiki is the place for public documentation about **Merritt**.
 
 This wiki will include:
 * [[Overview of features, funcationality and architecture|Overview]]
+* [[Using Merritt]]
 * [[CoreTrustSeal certification documentation|Certification]]
 * [[Presentations, webinars and blog posts about Merritt|Presentations]]
 * [[Policies]]
