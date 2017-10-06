@@ -8,6 +8,7 @@ This wiki will include:
 * [[Technical documentation and specifications|Technical documentation]] 
 * [[CoreTrustSeal certification documentation|Certification]]
 * [[Presentations, webinars and blog posts about Merritt|Presentations]]
+* [[Policies]]
 * [[Code|Code Repositories]]
 * [[History / credits|History]]
 
