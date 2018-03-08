@@ -23,8 +23,9 @@ hosted by CDL.
 <!-- TODO: fill these in (see https://github.com/CDLUC3/mrt-doc/issues/1)
 - Features
 - Functionality
-- Architecture
 -->
+
+- [Architecture](Architecture.md)
 
 ### More on microservices
 
