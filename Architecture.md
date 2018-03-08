@@ -1,3 +1,5 @@
+- [architecture diagram](#diagram)
+
 ### Primary microservices
 
 Merritt consists of five **primary microservices**: Ingest, Storage, Inventory,
@@ -61,5 +63,8 @@ for redundancy.
 (Content in S3 and at SDSC is transparently replicated on multiple servers,
 providing additional redundancy.)
 
-[[https://github.com/CDLUC3/mrt-doc/blob/diagrams/img/diagrams/merritt-architecture-1440.png|Merritt Architecture]]
+## Diagram
+
+![Merritt Architecture](https://github.com/CDLUC3/mrt-doc/raw/diagrams/img/diagrams/merritt-architecture-1440.png)
+
 
