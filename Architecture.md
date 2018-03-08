@@ -26,6 +26,10 @@ for authentication and authorization, a
 content into the Inventory service, and a [MySQL](https://www.mysql.com/)
 database maintaining inventory, audit, and replication information.
 
+In addition, an Apache web server (not shown in the diagram) acts as
+front-end and load balancer, forwarding external requests to the UI and
+internal HTTP requests between the various services.
+
 ### Secondary services
 
 Several **secondary services** facilitate access to the digital content
