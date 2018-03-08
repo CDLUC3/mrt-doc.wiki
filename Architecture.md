@@ -1,7 +1,7 @@
-Merritt's architecture consists of multiple primary microservices,
-off-the-shelf components, secondary services, and external systems, in
-addition to multiple remote storage providers. A [diagram](#diagram) of the
-architecture is provided at the end of this document.
+Merritt's architecture consists of several primary microservices, as well
+as various off-the-shelf components, secondary services, and external
+systems, in addition to multiple remote storage providers. An [architecture
+diagram](#diagram) is provided at the end of this document.
 
 ### Primary microservices
 
