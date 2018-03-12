@@ -72,9 +72,9 @@ providing additional redundancy.)
 
 ## Diagram
 
-(click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/diagrams/img/diagrams/merritt-architecture-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/Merritt-Architecture.pdf))
+(click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-architecture-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/Merritt-Architecture.pdf))
 
-[![Merritt Architecture](https://github.com/CDLUC3/mrt-doc/raw/diagrams/img/diagrams/merritt-architecture-1440.png)](https://github.com/CDLUC3/mrt-doc/raw/diagrams/img/diagrams/merritt-architecture-1440.png)
+[![Merritt Architecture](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-architecture-1440.png)](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-architecture-1440.png)
 
 
 
