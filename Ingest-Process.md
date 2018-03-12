@@ -1,7 +1,7 @@
 ## Initial upload
 
 In Merritt's primary ingest workflow (see the [diagram](#diagram) below), a
-curator logs into the Merritt UI (1) through the Apache load balancer (2),
+curator logs in through the Apache load balancer (1) to the Merritt UI (2),
 is authenticated via LDAP (3), and submits a file, container, or manifest.
 The payload is staged initially in local storage (4) attached the the UI
 server, which submits a job to the Ingest service (5).
