@@ -12,10 +12,11 @@ DOI via either DataCite or EZID, and construct either a ZIP container, or a
 manifest, as appropriate, using a role account to authenticate to the SWORD
 server (2a) via LDAP, and submitting the DOI as a local ID.
 
-> ### Note:
+> #### Note:
 >
-> For more details on the messages sent between the various services,
-> see the [Dataflow](Dataflow) page.
+> For a high-level overview of the various services, see the
+> [Architecture](Architecture) page. For more details on the messages sent
+> between the services, see the [Dataflow](Dataflow) page.
 
 ## Unpacking and verification
 
