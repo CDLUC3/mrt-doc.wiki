@@ -12,6 +12,11 @@ DOI via either DataCite or EZID, and construct either a ZIP container, or a
 manifest, as appropriate, using a role account to authenticate to the SWORD
 server (2a) via LDAP, and submitting the DOI as a local ID.
 
+> ### Note:
+>
+> For more details on the messages sent between the various services,
+> see the [Dataflow](Dataflow) page.
+
 ## Unpacking and verification
 
 In either case, the payload is transmitted to the Ingest service (5) and

@@ -7,6 +7,11 @@ submitted with the content against existing ARKs, and/or create new
 ARK-to-local-ID mappings; these mappings are stored in the Inventory
 database (3). 
 
+> ### Note:
+>
+> For a higher-level overview of the complete ingest, storage, and
+> replication process, see the [Ingest Process](Ingest-Process) page.
+
 ## Storage and inventory
 
 The Ingest service then pushes a manifest (4) of staged content to the

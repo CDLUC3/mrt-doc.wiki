@@ -16,6 +16,12 @@ Replication, and Audit.
 
 Each service is deployed on multiple servers for performance and fault-tolerance.
 
+> #### Note:
+> 
+> For an overview of how the different services work together to ingest, store,
+> replicate and audit content, see the [Ingest Process](Ingest-Process) and
+> [Dataflow](Dataflow) pages.
+
 ### Off-the-shelf components
 
 Merritt uses several **off-the-shelf components** to support, coordinate,
