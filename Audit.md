@@ -4,10 +4,10 @@ The Merritt Audit service
 - new content that has never had fixity checks
 - content least recently checked
 
-The service verifies each replicated copy of each file, checking each
-copy's size and checksum against the expected values stored in the
-database, reporting any failures for investigation by Merritt
-administrators.
+The service verifies each replicated copy of each file, downloading each
+copy via the [Cloud API](Cloud-API) and checking its size and checksum
+against the expected values stored in the database. Any failures are
+reported for investigation by Merritt administrators.
 
 ## Diagram
 
