@@ -6,7 +6,7 @@ and content repository.
 Compared to Merritt's human-facing user interface, as a machine-to-machine
 integration point Merritt Express uses a stripped-down architecture that
 bypasses the UI and Storage services to stream content directly from Amazon
-S3. (Streaming content from SDSC or DataONE/UNM is not currently supported.)
+S3 or SDSC.
 
 (click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-express-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/Merritt-Express.pdf))
 
