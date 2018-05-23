@@ -25,7 +25,7 @@ hosted by CDL.
 - Functionality
 -->
 
-- [Architecture](Architecture.md)
+- [Architecture](Architecture)
 
 ### More on microservices
 
