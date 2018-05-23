@@ -1,4 +1,12 @@
 ## Open source code repositories for Merritt software
+* [mrt-audit](https://github.com/CDLUC3/mrt-audit)
 * [mrt-cloud](https://github.com/CDLUC3/mrt-cloud)
 * [mrt-core](https://github.com/CDLUC3/mrt-core2)
+* [mrt-ingest](https://github.com/CDLUC3/mrt-ingest)
+* [mrt-dataONE](https://github.com/CDLUC3/mrt-dataONE)
+* [mrt-inventory](https://github.com/CDLUC3/mrt-inventory)
+* [mrt-oai](https://github.com/CDLUC3/mrt-oai)
+* [mrt-replic](https://github.com/CDLUC3/mrt-replic)
 * [mrt-store](https://github.com/CDLUC3/mrt-store)
+* [mrt-sword](https://github.com/CDLUC3/mrt-sword)
+* [mrt-zoo](https://github.com/CDLUC3/mrt-zoo)
