@@ -1,9 +1,18 @@
+## Table of Contents
+
+- [Primary microservices](#primary-microservices)
+- [Off-the-shelf components](#off-the-shelf-components)
+- [Secondary services](#secondary-services)
+- [External systems](#external-systems)
+- [Remote storage](#remote-storage)
+- [Diagram](#diagram)
+
 Merritt's architecture consists of several primary microservices, as well
 as various off-the-shelf components, secondary services, and external
 systems, in addition to multiple remote storage providers. An [architecture
 diagram](#diagram) is provided at the end of this document.
 
-### Primary microservices
+## Primary microservices
 
 Merritt consists of five **primary microservices**: Ingest, Storage, Inventory,
 Replication, and Audit.
@@ -16,13 +25,11 @@ Replication, and Audit.
 
 Each service is deployed on multiple servers for performance and fault-tolerance.
 
-> #### Note:
-> 
-> For an overview of how the different services work together to ingest, store,
-> replicate and audit content, see the [Ingest Process](Ingest-Process) and
-> [Dataflow](Dataflow) pages.
+> **🔰Note:** For an overview of how the different services work together to
+> ingest, store, replicate and audit content, see the [Ingest
+> Process](Ingest-Process) and [Dataflow](Dataflow) pages.
 
-### Off-the-shelf components
+## Off-the-shelf components
 
 Merritt uses several **off-the-shelf components** to support, coordinate,
 and share data among the various primary services. These include an
@@ -33,10 +40,13 @@ content into the Inventory service, and a [MySQL](https://www.mysql.com/)
 database maintaining inventory, audit, and replication information.
 
 In addition, an Apache web server (not shown in the diagram) acts as
-front-end and load balancer, forwarding external requests to the UI and
-internal HTTP requests between the various services.
+front end and load balancer for the UI. Internal HTTP requests among the
+various services are load-balanced via either the same Apache server, or
+an Amazon ALB ([Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html)).
+We are in the process of moving all internal services off Apache and
+onto Amazon ALBs.
 
-### Secondary services
+## Secondary services
 
 Several **secondary services** facilitate access to the digital content
 stored in Merritt, including the Local ID service, SWORD server, OAI-PMH
@@ -56,7 +66,7 @@ server, UI, and Merritt Express.
   download service based on the Apache web server and various Apache
   modules, used primarily by [eScholarship](https://escholarship.org/).
 
-### External systems
+## External systems
 
 Merritt is a [DataONE](https://www.dataone.org/) [Member
 Node](https://www.dataone.org/benefits-becoming-member-node), and publishes
@@ -64,7 +74,7 @@ metadata to DataONE using an installation of the DataONE [Generic Member
 Node](http://dataone-python.readthedocs.io/en/latest/gmn/index.html)
 software package.
 
-### Remote storage
+## Remote storage
 
 All digital content deposited in Merritt is written to remote external
 storage for preservation, either in [Amazon
