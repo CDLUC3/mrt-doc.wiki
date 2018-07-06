@@ -42,7 +42,7 @@ database maintaining inventory, audit, and replication information.
 In addition, an Apache web server (not shown in the diagram) acts as
 front end and load balancer for the UI. Internal HTTP requests among the
 various services are load-balanced via either the same Apache server, or
-an Amazon ALB ([Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html)).
+an Amazon [Application Load Balancer](https://docs.aws.amazon.com/elasticloadbalancing/latest/application/introduction.html) (ALB).
 We are in the process of moving all internal services off Apache and
 onto Amazon ALBs.
 
