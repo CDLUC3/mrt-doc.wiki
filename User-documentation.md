@@ -1,4 +1,4 @@
-* [[About Merritt|About]]
+* [[About Merritt|About Merritt]]
 * [[Frequently Asked Questions|FAQ]]
 * [[Adding Objects|Adding Objects]]
 * [[Retrieving Objects|Retrieving Objects]]
