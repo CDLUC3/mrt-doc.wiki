@@ -4,6 +4,6 @@
 * [[Retrieving Objects|Retrieving Objects]]
 * [[Merritt and metadata|Metadata]]
 * [[Using a manifest|Manifests]]
-* [[Editing objects|Editing]]
+* [[Editing objects|Editing objects]]
 * [[Glossary|Glossary]]
 * [[Sample data|Sample data]]
