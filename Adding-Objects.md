@@ -8,17 +8,17 @@ The Add Object screen allows you to submit digital objects one-by-one or in batc
 
 The following is a brief description of the options for adding objects. For any option involving a manifest, consult the detailed Using a Manifest guide.
 
-* Single object: file  
+* **Single object: file**  
 Upload a single file from a local drive.
-* Single object: container  
+* **Single object: container**  
 Upload a .zip or .tar file from your local drive. This container file may contain any number of component files or associated metadata files for a single object.
-* Single object: manifest  
+* **Single object: manifest**  
 As an alternative to wrapping a multi-file object in a .zip or .tar file, you can also create a .checkm format text manifest to upload the object. You will need to post all component files for the object on a web server, then upload a manifest file that points to the object components. This option allows you to provide and validate checksum information for each file in an object. Details are provided in the Using a Manifest guide.
-* Batch: of files  
+* **Batch: of files**  
 Use this option when you have a long list of simple objects to add. This option requires use of a manifest file. You can provide metadata for each object in the manifest.
-* Batch: of containers  
+* **Batch: of containers**  
 Use this option when you have many complex objects to add and you have enclosed each object in a .zip or .tar file. This option requires use of a manifest file.
-* Batch: of object manifests  
+* **Batch: of object manifests**  
 Use this option if you have prepared object manifests for a large number of objects.
 
 | IF YOU HAVE: | THE BEST SUBMISSION OPTION IS: |
