@@ -9,7 +9,7 @@ Sample Files
 | Object manifests <br/> (pointing to multi-file objects) | 4blocks.checkm <br/> bigHunt.checkm <br/> call911.checkm |
 | Batch manifests | sampleBatchOfContainers.checkm <br/> sampleBatchOfFiles.checkm <br/> sampleBatchOfManifests.checkm |
 
-Using the Sample Files to Demonstrate Manifests
+## Using the Sample Files to Demonstrate Manifests
 The http://merritt.cdlib.org/docs/merrittManifest.xls file that contains the macros needed to generate a manifest also contains sample worksheets for objects and each kind of manifest. The objects referenced in those worksheets are all included in the samples.zip file and are posted on Merritt for you to use. (If you run the macro to produce a manifest from the sample worksheets, the sample objects are already posted on a server to add).
 
 ## Using the Sample Files to Demonstrate ERC files
