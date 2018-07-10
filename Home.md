@@ -7,6 +7,7 @@ This wiki is the place for public documentation about **Merritt**.
 * [[CoreTrustSeal certification (in progress)|Certification]]
 * [[Presentations, webinars and blog posts about Merritt|Presentations]]
 * [[Technical documentation and specifications|Technical documentation]] 
+* [[User documentation|User documentation]]
 * [[Code|Code Repositories]]
 
 
