@@ -27,6 +27,7 @@ Use this option if you have prepared object manifests for a large number of obje
 | Just a few complex objects, each consisting of multiple files (these may include metadata files | Create a container file (.zip or .tar) for each object, then upload each one directly from the **Add Object** page. When you upload a .zip or .tar file, the object's component files will be extracted and made accessible through the **Display Object** and **Display Version** pages.<br/>**OR**<br/> Create an object manifest file, then upload the manifest from the *Add Object* page. When you use an object manifest, every component file must be posted on a web server; the manifest must include each file's URL.|
 | A large number of either simple or complex objects | Create a batch manifest file, then upload that file from the **Add Object** page.<br/><br/>A batch manifest can point to either single-file simple objects, container files, or to object manifest files--but not to all three. If you have all of these, you will need to create three manifests--one for each type of object.<br/><br/>All of the files in your manifest must be posted on a web server; the manifest must include each file's URL. |
 
+
 When you add an object you will receive a confirmation screen with a batch ID number. This screen confirms that the object has been submitted, but does not yet confirm that the object has been successfully ingested. Merritt takes a number of steps (such as fixity checking) before an object is ingested. In most cases it will take a couple of minutes before the object will be retrieved from a search and displayed.
 
 You will receive an email with a confirmation when the object has either succeeded or failed the ingest process. Any error details will be provided in the email message; you can contact uc3@ucop.edu if you have any questions.
@@ -36,11 +37,11 @@ Merritt allows you to provide title, creator, date and local identifier metadata
 ## Submitting Objects through the Merritt API
 You can programmatically submit digital objects one-by-one or in batches, using our API.  As described in the Ingest specification document, the request arguments are:
 
-* filename  
+* **filename**  
 (optional) The name of the file
-* file  
+* **file**  
 The file itself (e.g., the single file; or the container file, such as a .zip or .tar file).  If submitting a manifest, indicate the .checkm format text manifest file here.; consult the detailed Using a Manifest guide for additional information on preparing the manifest
-* type  
+* **type**  
 Valid values:
     * file
     * container
@@ -48,13 +49,13 @@ Valid values:
     * batch-manifest
     * container-batch-manifest
     * single-file-batch-manifest
-* profile  
+* **profile**  
 The submission profile, which we will provide to the submitter
-* primaryIdentifier  
+* **primaryIdentifier**  
 (optional) ARK identifier, if known
-* localIdentifier  
+* **localIdentifier**  
 (optional) local identifier, if known
-* digestType  
+* **digestType**  
 (optional) valid values:
     * adler-32
     * crc-32
@@ -64,17 +65,17 @@ The submission profile, which we will provide to the submitter
     * sha-256
     * sha-384
     * sha-512
-* digestValue  
+* **digestValue**  
 (optional) digest value, hex-encoded string
-* creator  
+* **creator**  
 (optional) creator
-* title  
+* **title**  
 (optional) title
-* date  
+* **date**  
 (optional) date
-* note  
+* **note**  
 (optional) descriptive note
-* responseForm  
+* **responseForm**  
 (optional) valid values:
     * anvl
     * csv
