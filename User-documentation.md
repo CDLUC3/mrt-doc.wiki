@@ -2,7 +2,7 @@
 * [[Frequently Asked Questions|FAQ]]
 * [[Adding Objects|Adding Objects]]
 * [[Retrieving Objects|Retrieving Objects]]
-* [[Merritt and metadata|metadata]]
+* [[Merritt and metadata|Metadata]]
 * [[Using a manifest|Manifests]]
 * [[Editing objects|Editing]]
 * [[Glossary|Glossary]]
