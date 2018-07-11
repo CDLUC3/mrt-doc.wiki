@@ -13,7 +13,7 @@ See Electronic Resource Citation.
 * **Dublin Kernel metadata**:  
 See Electronic Resource Citation.
 * **Electronic Resource Citation (ERC)**:  
-Short, descriptive metadata about a digital object, also known as Dublin Kernel Metadata. (see spec). These metadata will be used to manage digital objects in the repository, and in reports about the collections, so the descriptions should be meaningful. See the Metadata Guide for more information.
+Short, descriptive metadata about a digital object, also known as Dublin Kernel Metadata. (see [ERC specification](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm5mh2k9z/0/producer%2FCheckmSpec.pdf)). These metadata will be used to manage digital objects in the repository, and in reports about the collections, so the descriptions should be meaningful. See the Metadata Guide for more information.
 * **Failed**:  
 A submission will receive a status of failed if:
     * A checksum was provided but could not be validated.
@@ -28,16 +28,16 @@ The process of submitting a digital object for storage into the Merritt DPR.
 Each digital object that is submitted, whether submitted as a single object or part of a batch submission, receives a Job ID. The Job ID is returned in the email notification, and will track the digital object as it is deposited in the Merritt Repository.
 * **Job Status**:  
 Each object that is submitted, whether submitted as a single object or part of a batch submission, will receive a job status that will indicate successful or failed deposit into storage. There are four job statuses that will be reported:
-    * Pending: This status is assigned when the job is first deposited. The digital object is sent to a queue awaiting deposit into storage. While waiting in the queue, the job status will remain "pending."
-    * Completed: Once the object is successfully deposited in storage, the job status is changed to "completed."
-    * Failed: If any problem prevents the digital object from being deposited successfully into the storage, the job status will be "failed." There will be more information in the "status message." Please contact UC3 for more information if you encounter this status.
-    * Deleted: Digital objects will remain in the queue until they are successfully deposited into storage. When they are safely in storage, they will be deleted from the queue.
+    * **Pending**: This status is assigned when the job is first deposited. The digital object is sent to a queue awaiting deposit into storage. While waiting in the queue, the job status will remain "pending."
+    * **Completed**: Once the object is successfully deposited in storage, the job status is changed to "completed."
+    * **Failed**: If any problem prevents the digital object from being deposited successfully into the storage, the job status will be "failed." There will be more information in the "status message." Please contact UC3 for more information if you encounter this status.
+    * **Deleted**: Digital objects will remain in the queue until they are successfully deposited into storage. When they are safely in storage, they will be deleted from the queue.
 * **Kernel Metadata**:  
 see Electronic Resource Citation (ERC).
 * **Local ID**:  
 Digital objects may have multiple identifiers. We will assign an ARK asprimary identifier when we accept a submission to the Merritt repository. Your digital objects may have other identifiers in your systems, and these "local IDs" can be included with the metadata accompanying the digital objects. You can continue to track digital objects using these "local IDs". See Primary ID.
 * **Manifest**:  
-A method for submitting multiple files or objects. See [Manifest Instructions] for more information.
+A method for submitting multiple files or objects. See [Guide to Using Manifests](https://github.com/CDLUC3/mrt-doc/wiki/Manifests) for more information.
 * **My Profile**:  
 see User Profile
 * **Object Lookup**:  
@@ -49,7 +49,7 @@ We will assign an ARK as primary identifier for any digital object submitted to 
 * **Queued**:  
 This status is assigned when digital objects are first submitted. They are put in a queue before being sent to storage to allow for an orderly process.
 * **Single object**:  
-A single digital object may consist of one or more individual digital files. See Digital Object. Single objects may be submitted to the Merritt DPR via the user interface directly, or using manifests. See [Manifest Instructions] for more information.
+A single digital object may consist of one or more individual digital files. See Digital Object. Single objects may be submitted to the Merritt DPR via the user interface directly, or using manifests. See [Guide to Using Manifests](https://github.com/CDLUC3/mrt-doc/wiki/Manifests) for more information.
 * **Status**:  
 See Job Status and Submission Status for more specific information.
 * **Submission ID**:  
