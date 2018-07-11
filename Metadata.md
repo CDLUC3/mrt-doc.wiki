@@ -25,7 +25,7 @@ Not only are all of these elements searchable in Merritt, but the local identifi
 
 
 ## The ERC format
-The Electronic Resource Citation specification is meant to be lightweight and easy-to-supply and provides easy-to-read, meaningful information about the object. We'll use the ERC metadata you supply in reports about your digital objects and collections. For further details, see the Electronic Resource Citation Specification at: http://dublincore.org/kernelwiki/FrontPage?action=AttachFile&do=get&target=ercspec.html
+The Electronic Resource Citation specification is meant to be lightweight and easy-to-supply and provides easy-to-read, meaningful information about the object. We'll use the ERC metadata you supply in reports about your digital objects and collections. For further details, see the [Electronic Resource Citation Specification](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm58h3f10/0/producer%2Fercspec.pdf)
 
 
 Sample ERC file:
