@@ -1,7 +1,7 @@
 There are a variety of ways to submit digital objects to Merritt; the method you choose will depend on the nature of the digital objects and how many objects you have to submit. One option is to use a manifest to add either complex objects consisting of many files or a large batch of objects. A manifest is a simple pipe-delimited text file containing basic information about the files being submitted; just post the objects to a web server and use the Add Object page to submit the manifest that points to them.
 
 CDL has created Excel macros that will transform an Excel worksheet into a properly formatted checkm manifest file. The **[merrittManifest.xls](
-https://github.com/CDLUC3/mrt-doc/blob/master/doc/merrittManifest.xls)** file contains the macros for generating a manifest as well as worksheets with sample data.
+https://github.com/CDLUC3/mrt-doc/blob/master/doc/merrittManifest.xls?raw=true)** file contains the macros for generating a manifest as well as worksheets with sample data.
 
 This guide will show you how to prepare manifest files to submit objects to Merritt, either individually or in batches. The guide assumes that you are using MS Excel 2007 to record information about the objects you're submitting, and running a macro to produce a manifest.
 
@@ -27,7 +27,7 @@ A batch manifest will be an especially good option if you already have informati
 You can also submit a batch manifest that points to object manifests for complex objects. This is a good option if you have in-house scripting expertise and a way to derive object metadata. This is also the option to choose if you have checksum values for every individual component file of every object, and you want Merritt to validate each checksum upon ingest.
 
 ## The Excel Macro
-The **[merrittManifest.xls](https://github.com/CDLUC3/mrt-doc/blob/master/doc/merrittManifest.xls)** Excel file contains four macros that allow you to create manifests for individual objects and batches of single files, container files or manifest files. This spreadsheet also includes sample worksheets showing the information needed for the batch and object manifests.
+The **[merrittManifest.xls](https://github.com/CDLUC3/mrt-doc/blob/master/doc/merrittManifest.xls?raw=true)** Excel file contains four macros that allow you to create manifests for individual objects and batches of single files, container files or manifest files. This spreadsheet also includes sample worksheets showing the information needed for the batch and object manifests.
 
 When you open the merrittManifest.xls file, you may see a security warning to let you know that the file contains macros, and that they have been disabled. Click **Options**, select **Enable this content**, then click **OK**.
 
@@ -39,7 +39,7 @@ You can use this Excel file directly and simply create a new worksheet for each 
 
 ## Workflow: A Single Object
 1. Place the object file(s) on a web server.
-2. Download the **[merrittManifest.xls](https://github.com/CDLUC3/mrt-doc/blob/master/doc/merrittManifest.xls)** file.
+2. Download the **[merrittManifest.xls](https://github.com/CDLUC3/mrt-doc/blob/master/doc/merrittManifest.xls?raw=true)** file.
 3. Create a new worksheet for the object manifest. There can be only one object per object manifest.
 4. Provide a URL and file name for each file in the object. You may optionally provide checksum and file size information; object manifest section of this guide for details.
 5. Choose **View** > **Macros** > **View Macros** > **ThisWorkbook.CreateObjectManifest** > **Run**
@@ -52,7 +52,7 @@ You can use this Excel file directly and simply create a new worksheet for each 
 ## Workflow: A Batch of Container Files
 1. If your digital objects are composed of many files, create a container (.zip or .tar) file for each object.
 2. Place the container files on a web server.
-3. Download the **[merrittManifest.xls](https://github.com/CDLUC3/mrt-doc/blob/master/doc/merrittManifest.xls)** file.
+3. Download the **[merrittManifest.xls](https://github.com/CDLUC3/mrt-doc/blob/master/doc/merrittManifest.xls?raw=true)** file.
 4. Create a new worksheet for your batch manifest.
 5. Provide a URL and file name for each container file in the batch. Provide any optional metadata (details in The Batch Manifest section).
 6. Choose **View** > **Macros** > **View Macros** > **ThisWorkbook.BatchOfContainerFiles** > **Run**
@@ -64,7 +64,7 @@ You can use this Excel file directly and simply create a new worksheet for each 
 
 ## Workflow: A Batch of Single Files
 1. Place the files on a web server.
-2. Download the **[merrittManifest.xls](https://github.com/CDLUC3/mrt-doc/blob/master/doc/merrittManifest.xls)** file.
+2. Download the **[merrittManifest.xls](https://github.com/CDLUC3/mrt-doc/blob/master/doc/merrittManifest.xls?raw=true)** file.
 3. Create a new worksheet for your batch manifest.
 4. Provide a URL and file name for each file in the batch. Provide any optional metadata (details in the **Batch Manifest** section).
 5. Choose **View** > **Macros** > **View Macros** > **ThisWorkbook.BatchOfSingleFiles** > **Run**
@@ -76,7 +76,7 @@ You can use this Excel file directly and simply create a new worksheet for each 
 
 ##Workflow: A Batch of Object Manifest Files
 1. Place the object files on a web server.
-2. Download the **[merrittManifest.xls](https://github.com/CDLUC3/mrt-doc/blob/master/doc/merrittManifest.xls)** file.
+2. Download the **[merrittManifest.xls](https://github.com/CDLUC3/mrt-doc/blob/master/doc/merrittManifest.xls?raw=true)** file.
 3. Create a new worksheet for each object manifest. There can be only one object per object manifest.
 4. Provide a URL and file name for each file in the object. You may optionally provide checksum and file size information; see the Object Manifest section for details.
 5. Choose **View** > **Macros** > **View Macros** > **ThisWorkbook.CreateObjectManifest** > **Run**
