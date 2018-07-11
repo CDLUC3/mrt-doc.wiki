@@ -1,6 +1,7 @@
 There are a variety of ways to submit digital objects to Merritt; the method you choose will depend on the nature of the digital objects and how many objects you have to submit. One option is to use a manifest to add either complex objects consisting of many files or a large batch of objects. A manifest is a simple pipe-delimited text file containing basic information about the files being submitted; just post the objects to a web server and use the Add Object page to submit the manifest that points to them.
 
-CDL has created Excel macros that will transform an Excel worksheet into a properly formatted checkm manifest file. The http://merritt.cdlib.org/docs/merrittManifest.xls file contains the macros for generating a manifest as well as worksheets with sample data.
+CDL has created Excel macros that will transform an Excel worksheet into a properly formatted checkm manifest file. The [merrittManifest.xls](
+https://github.com/CDLUC3/mrt-doc/blob/master/doc/merrittManifest.xls) file contains the macros for generating a manifest as well as worksheets with sample data.
 
 This guide will show you how to prepare manifest files to submit objects to Merritt, either individually or in batches. The guide assumes that you are using MS Excel 2007 to record information about the objects you're submitting, and running a macro to produce a manifest.
 
