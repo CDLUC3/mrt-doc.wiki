@@ -3,7 +3,10 @@ Content from all disciplines (sciences, humanities, social sciences) can be depo
 * **Who can use Merritt?**  
 Merritt is available to the UC community.
 * **What are the ways to use Merritt?**  
-Merritt is available in two ways: 1) via an API (machine to machine programming interface) or 2) a user interface. Either method provides access to all of Merritt's functions.
+Merritt is available in two ways:
+    * via an API (machine to machine programming interface)
+    * a user interface<br/>
+Either method provides access to all of Merritt's functions.    
 * **What does it cost to use Merritt?**  
 The UC Curation Center provides digital library services to the University of California. UC departments and organizations are charged only for the storage used.
 * **Who provides support for Merritt?**  
