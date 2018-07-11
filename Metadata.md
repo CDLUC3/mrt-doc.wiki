@@ -18,7 +18,10 @@ Not only are all of these elements searchable in Merritt, but the local identifi
 | IF YOU HAVE: | THE BEST METADATA OPTION IS: |
 |--------------|------------------------------|
 | A small number of objects (either single files or container files). | Fill in the metadata form directly from the **Add Object** page. |
-| A large number of objects.<br/><br/>Scenario: you do not have in-house programmers to write scripts and/or you already have object information in a spreadsheet | Use the merrittManifest.xls spreadsheet to create a batch manifest for the object that includes metadata elements.<br/><br/>See the guide to [[Manifests]] for more information. |
+| A large number of objects.<br/><br/>Scenario: you do not have in-house programmers to write scripts and/or you already have object information in a spreadsheet. | Use the [merrittManifest.xls](https://github.com/CDLUC3/mrt-doc/blob/master/doc/merrittManifest.xls) spreadsheet to create a batch manifest for the object that includes metadata elements.<br/><br/>See the guide to [[Manifests]] for more information. |
+| A large number of objects.<br/><br/>Scenario: you have in-house programming skills to create lightweight scripts. You already have metadata about these objects which you can derive from XML or other formats. | Create scripts to:<br/><br/>* Derive the object metadata and generate a **mrt-erc.txt** file for each object.<br/>* Either generate an object manifest or a container file for each object.<br/>* Generate a batch manifest for all objects and submit via the **Add Object** page. |
+
+
 
 
 ## The ERC format
