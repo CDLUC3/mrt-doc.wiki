@@ -10,9 +10,11 @@ If there are multiple component files for the object, up to four of them will be
 
 If there are multiple versions of the object, a link to each version will be available in the right sidebar. The **Display Version** page, which will provide links to every component file for the object.
 
-The **Download Object** button on the Display Object page will download a .zip file including every version of the object.
+The **Download Object** button on the **Display Object** page will download a .zip file including every version of the object.
 
 The **Display Version** screen provides links to each component file you supplied for the object, along with system-derived metadata.
+
+-- Screen shot --
 
 The **Display Version** screen also provides access to the files that Merritt generates to facilitate object management.
 
