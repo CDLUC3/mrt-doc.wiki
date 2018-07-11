@@ -4,7 +4,9 @@ You may submit digital objects to Merritt several different ways, based on whatâ
  
 ## Submitting Objects through the Merritt User Interface
 
-The Add Object screen allows you to submit digital objects one-by-one or in batches. Single objects can be uploaded directly from your local drive. Batches must be submitted via a manifest file, which you prepare and upload from your local drive.
+The **Add Object** screen allows you to submit digital objects one-by-one or in batches. Single objects can be uploaded directly from your local drive. Batches must be submitted via a manifest file, which you prepare and upload from your local drive.
+
+-- Screen shot --
 
 The following is a brief description of the options for adding objects. For any option involving a manifest, consult the detailed Using a Manifest guide.
 
@@ -32,7 +34,7 @@ When you add an object you will receive a confirmation screen with a batch ID nu
 
 You will receive an email with a confirmation when the object has either succeeded or failed the ingest process. Any error details will be provided in the email message; you can contact uc3@ucop.edu if you have any questions.
 
-Merritt allows you to provide title, creator, date and local identifier metadata either by filling out the Optional Description form, by providing metadata in a manifest file, or by submitting an mrt-erc.txt file with the object. The metadata you provide becomes searchable in Merritt; we strongly recommend that you provide at least title information. Further details are in the Merritt and Metadata guide.
+Merritt allows you to provide title, creator, date and local identifier metadata either by filling out the **Optional Description** form, by providing metadata in a manifest file, or by submitting an **mrt-erc.txt** file with the object. The metadata you provide becomes searchable in Merritt; we strongly recommend that you provide at least title information. Further details are in the [[Merritt and Metadata|Metadata]] guide.
 
 ## Submitting Objects through the Merritt API
 You can programmatically submit digital objects one-by-one or in batches, using our API.  As described in the [Ingest specification document](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm55t8dtz/0/producer%2FMerritt-ingest-service-latest.pdf), the request arguments are:
