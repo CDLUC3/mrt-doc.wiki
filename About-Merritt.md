@@ -1,4 +1,4 @@
-Merritt is a new cost-effective service that provides the UC community with an easy to use tool to manage, archive, and share their content. Merritt provides significant features for valuable digital objects:
+Merritt is a digital preservation service that provides the UC community with an easy-to-use tool to manage, archive, and share their content. Merritt provides significant features for valuable digital objects:
 * permanent storage
 * access via persistent URLs
 * tools for long-term management
