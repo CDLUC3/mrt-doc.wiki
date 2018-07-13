@@ -9,6 +9,7 @@
 - [Inventory (pdf)](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm50p5vt8/0/producer%2FMerritt-inventory-latest.pdf) (v 1.0.0 2012-11-27)
 - [Storage (pdf)](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm54f6mfn/0/producer%2FMerritt-storage-service-latest.pdf) (v 1.0.0 2013-02-04)
 - [Replication (pdf)](https://github.com/CDLUC3/mrt-doc/blob/master/doc/Merritt-replication-service-latest.pdf) (v 1.0 2018-03-05) 
+- [Merritt AWS S3 (pdf)](https://drive.google.com/open?id=1HO8ISeDWqQf0tmsVzNVQLRp9p0c5DOHv)[gdoc](https://docs.google.com/document/d/15L-NWyvrAvc9GbQHzKmpgTMXRDlCXBUi_NL8_czr5xo/edit?usp=sharing)
 
 ## Other documentation
 
