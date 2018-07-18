@@ -101,7 +101,7 @@ Only **fileURL** and **fileName** are required.
 
 The **hashAlgorithm** column specifies what kind of checksum you are providing, if you have a checksum value for a component file in the object. (Accepted checksum algorithms are: Adler-32, CRC-32, MD2, MD5,SHA-1, SHA-256, SHA-384, and SHA-512). If you provide a hashAlgorithm, you must also provide a hashValue, and vice-versa. If provided, Merritt will validate any checksum values provided for each file. If the value provided does not match that value that Merritt calculates, the object submission will fail. You will be notified by email that the object was not submitted because the object did not pass a fixity check.
 
-The **fileSize** column is optional and is expressed in bytes.
+The **fileSize** column contains the file size in bytes, and can be left blank.
 
 There are no columns for object-level metadata such as title, creator etc. These can be supplied when you upload the manifest by filling out the form on the **Add Object** screen, or by also submitting a batch manifest.
 
