@@ -74,7 +74,7 @@ You can use this Excel file directly and simply create a new worksheet for each 
 9. Choose **Select File**, and browse to select the batch manifest you just created.
 10. You will receive an email to acknowledge that the batch submission has been received. You will receive another email to tell you whether the object was added successfully or not.
 
-##Workflow: A Batch of Object Manifest Files
+## Workflow: A Batch of Object Manifest Files
 1. Place the object files on a web server.
 2. Download the **[merrittManifest.xls](https://github.com/CDLUC3/mrt-doc/blob/master/doc/merrittManifest.xls?raw=true)** file.
 3. Create a new worksheet for each object manifest. There can be only one object per object manifest.
