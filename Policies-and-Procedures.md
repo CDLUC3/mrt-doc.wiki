@@ -276,8 +276,7 @@ cloud storage](http://www.sdsc.edu/services/it/cloud.html) is internal to
 the University of California system. The service level agreement defining
 the terms of the contractual arrangements is available at:
 
-- [SDSC Cloud Storage service level
-    agreement](/download/attachments/180060250/SDSC-cloud-storage-SLA.pdf?version=1&modificationDate=1473715038000&api=v2)
+- [SDSC Cloud Storage service level agreement](files/SDSC-cloud-storage-SLA.pdf)
 
 SDSC’s cloud storage is routinely subject to scans by
 [Nessus](http://www.tenable.com/products/nessus-vulnerability-scanner), a
@@ -288,8 +287,7 @@ storage for ONEShare collections, providing open data sharing.  The
 memorandum of understanding defining the terms of the relationship between
 CDL and UNM is available at:
 
-- [UC3/UNM memorandum of
-    understanding](https://wiki.ucop.edu/download/attachments/180060250/UC3-UNM-ONEShare-MOU-v2.pdf)
+- [UC3/UNM memorandum of understanding](files/UC3-UNM-ONEShare-MOU-v2.pdf)
 
 Merritt also relies on a non-UC commercial service provider, Amazon web
 services (AWS), for preservation storage, using
@@ -305,11 +303,10 @@ available at:
     agreement ](https://aws.amazon.com/s3/sla/)
 - [Amazon AWS EC2 service level agreeme](https://aws.amazon.com/ec2/sla/)nt
 
-AWS complies with a number of regulatory and professional [IT standards and
-certification
-programs](/download/attachments/180060250/AWS_Risk_and_Compliance_Whitepaper.pdf?version=1&modificationDate=1473790126000&api=v2),
+AWS [complies](https://aws.amazon.com/compliance/ with a number of regulatory and professional [IT standards and
+certification programs](files/AWS_Risk_and_Compliance_Whitepaper.pdf),
 including CSA, FERPA, FISMA, HIPAA, ISO 9001, 27001, 27017, SOC 1, 2, 3,
-and others &lt;<https://aws.amazon.com/compliance/>&gt;.
+and others.
 
 Dash relies on [ORCID](http://www.orcid.org/), an international non-profit
 membership organization, of which CDL is a member, for managing unique,
@@ -319,7 +316,7 @@ identifiers. The membership agreement defining the terms of the
 relationship between CDL and ORCID is available at:
 
 - [ORCID membership license
-    agreement](/download/attachments/180060250/ORCID_Membership_Agreement_20151222.pdf?version=1&modificationDate=1473963476000&api=v2)
+    agreement](files/ORCID_Membership_Agreement_20151222.pdf)
 
 Fundref data is available via an open public API requiring no prior
 contractual relationship.
@@ -339,12 +336,12 @@ independent storage locations as described in response to Requirement R7.)
 The membership agreement defining the terms of the relationship between CDL
 and DPN is available at:
 
-- [DPN 2018 deposit agreement](/download/attachments/180060250/dpn_depositagreement__cdl_2018.pdf?version=1&modificationDate=1519425046000&api=v2)
+- [DPN 2018 deposit agreement](files/dpn_depositagreement__cdl_2018.pdf)
 
 ## Indemnification
 
 CDL makes no representations or warranties with respect to Merritt or Dash,
-and disclaims any liability arising out of their us . Neither the CDL nor
+and disclaims any liability arising out of their use. Neither the CDL nor
 Merritt or Dash users shall be liable for any indirect, special,
 incidental, punitive or consequential damages arising out of that use.
 Liability for direct damages is limited to the dollar amount of the fee
@@ -354,5 +351,5 @@ and agents from and against any liability and damages, including any
 reasonable attorney’s fees, that arise from that use.  No limitation of
 liability set forth elsewhere in these terms applies to this
 indemnification; further, this indemnification shall survive the
-termination of these terms
+termination of these terms.
 
