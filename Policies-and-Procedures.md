@@ -214,7 +214,7 @@ Commons](https://creativecommons.org/) [CC-BY](https://creativecommons.org/licen
 or [CC0](https://creativecommons.org/publicdomain/zero/1.0/) public domain
 dedications covering terms of access and acceptable use.  Material
 contributed to Merritt is covered by the terms of
-campus-level [agreements](/download/attachments/180060250/DPR_Submission_%20Agreement_%208-18-06_FINAL.pdf?version=1&modificationDate=1473896635000&api=v2)
+campus-level [agreements](files/DPR_Submission_%20Agreement_%208-18-06_FINAL.pdf)
 granting CDL a non-exclusive, perpetual, revocable license to save, copy,
 enrich, federate, create derivatives, and, if so curatorially-designated,
 distribute for non-commercial use.  Access to content contributed without
@@ -262,7 +262,7 @@ early in the subsequent year, and is payable within 60 days of billing.
 
 Merritt’s external partnerships are shown this diagram:
 
-[![](/download/attachments/180060250/Merritt-outsource-partnerships.jpg?version=4&modificationDate=1530138435000&api=v2)](/download/attachments/180060250/Merritt-outsource-partnerships.pdf?version=4&modificationDate=1530138464000&api=v2)
+[![Merritt external partnerships](images/merritt-outsource-partnerships-1440.png)](files/Merritt-outsource-partnerships.pdf)
 
 Merritt uses CDL’s [EZID](http://ezid.cdlib.org) for assigning, managing,
 and resolving object ARK identifiers. Dash DOIs for datasets come from
