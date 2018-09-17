@@ -49,7 +49,7 @@ Valid values:
     * container
     * object-manifest
     * batch-manifest
-    * container-batch-manifest
+    * mrt-container-batch-manifest
     * single-file-batch-manifest
 * **profile**  
 The submission profile, which we will provide to the submitter
