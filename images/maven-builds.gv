@@ -1,0 +1,33 @@
+digraph builds {
+  rankdir=LR;
+
+  "cloudapi" -> "cloudhost jetty jar";
+  "cloudhost" -> "cloudhost jetty jar";
+  "core2" -> "cloudhost jetty jar";
+  "s3-conf" -> "cloudhost jetty jar";
+
+  "cloudapi" -> "storage war";
+  "core2" -> "storage war";
+  "s3-conf" -> "storage war";
+  "storage" -> "storage war";
+  "store-priv" -> "storage war";
+
+  "core2" -> "inv war";
+  "inv" -> "inv war";
+  "mysql" -> "inv war";
+  "zk" -> "inv war";
+  "zoo" -> "inv war";
+
+  "cloudapi" -> "replic war";
+  "core2" -> "replic war";
+  "inv" -> "replic war";
+  "mysql" -> "replic war";
+  "replic" -> "replic war";
+  "s3-conf" -> "replic war";
+
+  "audit" -> "audit war";
+  "cloudapi" -> "audit war";
+  "core2" -> "audit war";
+  "mysql" -> "audit war";
+  "s3-conf" -> "audit war";
+}

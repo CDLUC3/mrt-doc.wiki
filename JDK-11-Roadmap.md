@@ -1,6 +1,14 @@
 # JDK 11 Roadmap
 
-## Process 
+## Goals
+
+1. 
+
+---
+
+## Continuous Delivery
+
+### Process 
 
 (per Smart, "Real-World Strategies")
 
