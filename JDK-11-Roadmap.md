@@ -1,8 +1,8 @@
 # JDK 11 Roadmap
 
-## Goals
+## Build & Deployment Process
 
-1. 
+[![JDK 11 Build & Deployment Process](images/merritt-jdk-11-build-deploy-1440.png)](files/merritt-jdk-11-build-deploy.pdf)
 
 ---
 
