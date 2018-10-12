@@ -1,8 +1,12 @@
 # JDK 11 Roadmap
 
-## Build & Deployment Process
+## Qualification process
 
-[![JDK 11 Build & Deployment Process](images/merritt-jdk-11-build-deploy-1440.png)](files/merritt-jdk-11-build-deploy.pdf)
+[![JDK 11 Qualification Process](images/merritt-jdk-11-qualification-1440.png)](images/src/merritt-jdk-11-qualification.pdf)
+
+## Build / Deployment / Confirmation Process
+
+[![JDK 11 Build & Deployment Process](images/merritt-jdk-11-build-deploy-1440.png)](images/src/merritt-jdk-11-build-deploy.pdf)
 
 ---
 
