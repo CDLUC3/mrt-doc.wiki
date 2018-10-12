@@ -41,3 +41,7 @@ Additional tricks/issues (per Marín-Pérez, "Scalable CD"):
 ### Docker & Continuous Delivery
 
 - [_Containerizing Continuous Delivery in Java_](https://proquest.safaribooksonline.com/book/programming/java/9781491986851/)
+
+### Jenkins
+
+- "[How to deploy Jenkins completely pre-configured: Automating Jenkins](https://blog.nimbleci.com/2016/10/11/how-to-deploy-jenkins-completely-pre-configured/)"
