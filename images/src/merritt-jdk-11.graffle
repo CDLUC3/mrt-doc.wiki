@@ -207,7 +207,7 @@
 	<key>MasterSheets</key>
 	<array/>
 	<key>ModificationDate</key>
-	<string>2018-10-12 19:01:08 +0000</string>
+	<string>2018-10-12 19:53:43 +0000</string>
 	<key>Modifier</key>
 	<string>David Moles</string>
 	<key>MovementHandleVisible</key>
@@ -235,15 +235,10 @@
 			<string>float</string>
 			<string>18</string>
 		</array>
-		<key>NSOrientation</key>
-		<array>
-			<string>coded</string>
-			<string>YnBsaXN0MDDUAQIDBAUGCQpYJHZlcnNpb25YJG9iamVjdHNZJGFyY2hpdmVyVCR0b3ASAAGGoKIHCFUkbnVsbBABXxAPTlNLZXllZEFyY2hpdmVy0QsMVHJvb3SAAQgRGiMtMjc6QEJUV1wAAAAAAAABAQAAAAAAAAANAAAAAAAAAAAAAAAAAAAAXg==</string>
-		</array>
 		<key>NSPaperSize</key>
 		<array>
 			<string>size</string>
-			<string>{792, 612}</string>
+			<string>{612, 792}</string>
 		</array>
 		<key>NSPrintReverseOrientation</key>
 		<array>
@@ -275,7 +270,7 @@
 			<key>BackgroundGraphic</key>
 			<dict>
 				<key>Bounds</key>
-				<string>{{0, 0}, {756, 554}}</string>
+				<string>{{0, 0}, {734, 576}}</string>
 				<key>Class</key>
 				<string>GraffleShapes.CanvasBackgroundGraphic</string>
 				<key>ID</key>
@@ -18278,7 +18273,7 @@ Phase 1: building Java 8 source/bytecode with JDK 11}</string>
 				<real>0.0</real>
 			</dict>
 			<key>Orientation</key>
-			<integer>2</integer>
+			<integer>1</integer>
 			<key>OutlineStyle</key>
 			<string>Blank.gtemplate</string>
 			<key>OutlineStyleURL</key>
@@ -18338,7 +18333,7 @@ Phase 1: building Java 8 source/bytecode with JDK 11}</string>
 			<key>BackgroundGraphic</key>
 			<dict>
 				<key>Bounds</key>
-				<string>{{0, 0}, {756, 554}}</string>
+				<string>{{0, 0}, {576, 734}}</string>
 				<key>Class</key>
 				<string>GraffleShapes.CanvasBackgroundGraphic</string>
 				<key>ID</key>
@@ -18374,13 +18369,813 @@ Phase 1: building Java 8 source/bytecode with JDK 11}</string>
 			<key>GraphicsList</key>
 			<array>
 				<dict>
+					<key>AllowLabelDrop</key>
+					<false/>
+					<key>Class</key>
+					<string>LineGraphic</string>
+					<key>ControlPoints</key>
+					<array>
+						<string>{0, 108}</string>
+						<string>{0, -45}</string>
+					</array>
+					<key>FontInfo</key>
+					<dict>
+						<key>Color</key>
+						<dict>
+							<key>space</key>
+							<string>gg22</string>
+							<key>w</key>
+							<string>0</string>
+						</dict>
+						<key>Font</key>
+						<string>KievitOT-Bold</string>
+						<key>Size</key>
+						<real>8</real>
+					</dict>
+					<key>Head</key>
+					<dict>
+						<key>ID</key>
+						<integer>817</integer>
+						<key>Info</key>
+						<integer>2</integer>
+					</dict>
+					<key>ID</key>
+					<integer>925</integer>
+					<key>LogicalPath</key>
+					<dict>
+						<key>elements</key>
+						<array>
+							<dict>
+								<key>element</key>
+								<string>MOVETO</string>
+								<key>point</key>
+								<string>{63, 144}</string>
+							</dict>
+							<dict>
+								<key>control1</key>
+								<string>{63, 252}</string>
+								<key>control2</key>
+								<string>{252, 207}</string>
+								<key>element</key>
+								<string>CURVETO</string>
+								<key>point</key>
+								<string>{252, 252}</string>
+							</dict>
+						</array>
+					</dict>
+					<key>Points</key>
+					<array>
+						<string>{63, 144}</string>
+						<string>{252, 252}</string>
+					</array>
+					<key>Style</key>
+					<dict>
+						<key>fill</key>
+						<dict>
+							<key>Draws</key>
+							<string>NO</string>
+						</dict>
+						<key>shadow</key>
+						<dict>
+							<key>Draws</key>
+							<string>NO</string>
+						</dict>
+						<key>stroke</key>
+						<dict>
+							<key>Bezier</key>
+							<true/>
+							<key>Color</key>
+							<dict>
+								<key>space</key>
+								<string>gg22</string>
+								<key>w</key>
+								<real>0.0</real>
+							</dict>
+							<key>HeadArrow</key>
+							<string>StickArrow</string>
+							<key>HeadScale</key>
+							<real>0.5</real>
+							<key>Legacy</key>
+							<false/>
+							<key>LineType</key>
+							<integer>1</integer>
+						</dict>
+					</dict>
+					<key>Tail</key>
+					<dict>
+						<key>ID</key>
+						<integer>835</integer>
+						<key>Info</key>
+						<integer>1</integer>
+					</dict>
+				</dict>
+				<dict>
+					<key>Class</key>
+					<string>Group</string>
+					<key>Graphics</key>
+					<array>
+						<dict>
+							<key>Class</key>
+							<string>Group</string>
+							<key>Graphics</key>
+							<array>
+								<dict>
+									<key>Bounds</key>
+									<string>{{273, 110.40149974822998}, {11.99996500990579, 9.5985002517700195}}</string>
+									<key>Class</key>
+									<string>ShapedGraphic</string>
+									<key>FontInfo</key>
+									<dict>
+										<key>Color</key>
+										<dict>
+											<key>space</key>
+											<string>gg22</string>
+											<key>w</key>
+											<string>0</string>
+										</dict>
+										<key>Font</key>
+										<string>KievitOT-Regular</string>
+										<key>Size</key>
+										<real>8</real>
+									</dict>
+									<key>ID</key>
+									<integer>922</integer>
+									<key>Scaling</key>
+									<integer>4</integer>
+									<key>Shape</key>
+									<string>Bezier</string>
+									<key>ShapeData</key>
+									<dict>
+										<key>AdditionalUnitPoints</key>
+										<array>
+											<array>
+												<string>{-0.24232481837356457, 0.27986886383094922}</string>
+												<string>{-0.24232481837356457, 0.27986886383094922}</string>
+												<string>{-0.17436137801734242, 0.18923704701072708}</string>
+												<string>{-0.17436137801734242, 0.18923704701072708}</string>
+												<string>{-0.16717443949691435, 0.1796660146310054}</string>
+												<string>{-0.16764315287868137, 0.16443049370001972}</string>
+												<string>{-0.17561128036872126, 0.15564077008598953}</string>
+												<string>{-0.17561128036872126, 0.15564077008598953}</string>
+												<string>{-0.3171627216623702, -3.500147805579612e-05}</string>
+												<string>{-0.3171627216623702, -3.500147805579612e-05}</string>
+												<string>{-0.3171627216623702, -3.500147805579612e-05}</string>
+												<string>{-0.17561128036872126, -0.15571077304210112}</string>
+												<string>{-0.17561128036872126, -0.15571077304210112}</string>
+												<string>{-0.16764315287868142, -0.16450049665613131}</string>
+												<string>{-0.16701820170299198, -0.17973601758711694}</string>
+												<string>{-0.17436137801734242, -0.18930704996683861}</string>
+												<string>{-0.17436137801734242, -0.18930704996683861}</string>
+												<string>{-0.24232481837356457, -0.27993886678706081}</string>
+												<string>{-0.24232481837356457, -0.27993886678706081}</string>
+												<string>{-0.24935551910007031, -0.28931457197535959}</string>
+												<string>{-0.26122959143816893, -0.28990055354962829}</string>
+												<string>{-0.26888524334036401, -0.28091550274417526}</string>
+												<string>{-0.26888524334036401, -0.28091550274417526}</string>
+												<string>{-0.49402390438247018, -0.017223794323270314}</string>
+												<string>{-0.49402390438247018, -0.017223794323270314}</string>
+												<string>{-0.50199203187250996, -0.0080434163263943814}</string>
+												<string>{-0.50199203187250996, 0.0077780861788598887}</string>
+												<string>{-0.49402390438247018, 0.016958464175735988}</string>
+												<string>{-0.49402390438247018, 0.016958464175735988}</string>
+												<string>{-0.26888524334036412, 0.28084549978806383}</string>
+												<string>{-0.26888524334036412, 0.28084549978806383}</string>
+												<string>{-0.26122959143816893, 0.28983055059351692}</string>
+												<string>{-0.24935551910007037, 0.28943989621067101}</string>
+												<string>{-0.24232481837356462, 0.27986886383094933}</string>
+												<string>{-0.24232481837356462, 0.27986886383094933}</string>
+												<string>{-0.24232481837356457, 0.27986886383094922}</string>
+											</array>
+											<array>
+												<string>{0.26888524334036407, 0.28104082697948662}</string>
+												<string>{0.26888524334036407, 0.28104082697948662}</string>
+												<string>{0.49402390438247007, 0.017153791367158888}</string>
+												<string>{0.49402390438247007, 0.017153791367158888}</string>
+												<string>{0.50199203187250996, 0.0079734133702829002}</string>
+												<string>{0.50199203187250996, -0.00784808913497137}</string>
+												<string>{0.49402390438247007, -0.017028467131847302}</string>
+												<string>{0.49402390438247007, -0.017028467131847302}</string>
+												<string>{0.26888524334036396, -0.28111082993559816}</string>
+												<string>{0.26888524334036396, -0.28111082993559816}</string>
+												<string>{0.26138582923209114, -0.28990055354962829}</string>
+												<string>{0.24951175689399258, -0.28950989916678255}</string>
+												<string>{0.24232481837356451, -0.28013419397848371}</string>
+												<string>{0.24232481837356451, -0.28013419397848371}</string>
+												<string>{0.17436137801734236, -0.18950237715826157}</string>
+												<string>{0.17436137801734236, -0.18950237715826157}</string>
+												<string>{0.16717443949691418, -0.17993134477853984}</string>
+												<string>{0.16764315287868131, -0.16469582384755427}</string>
+												<string>{0.17561128036872115, -0.15590610023352408}</string>
+												<string>{0.17561128036872115, -0.15590610023352408}</string>
+												<string>{0.31716272166236997, -3.500147805579612e-05}</string>
+												<string>{0.31716272166236997, -3.500147805579612e-05}</string>
+												<string>{0.31716272166236997, -3.500147805579612e-05}</string>
+												<string>{0.17561128036872103, 0.15564077008598953}</string>
+												<string>{0.17561128036872103, 0.15564077008598953}</string>
+												<string>{0.1676431528786812, 0.16443049370001972}</string>
+												<string>{0.16701820170299181, 0.1796660146310054}</string>
+												<string>{0.17436137801734225, 0.18923704701072708}</string>
+												<string>{0.17436137801734225, 0.18923704701072708}</string>
+												<string>{0.2423248183735644, 0.27986886383094911}</string>
+												<string>{0.2423248183735644, 0.27986886383094911}</string>
+												<string>{0.24935551910007009, 0.28943989621067079}</string>
+												<string>{0.26122959143816876, 0.2898305505935167}</string>
+												<string>{0.26888524334036384, 0.28104082697948651}</string>
+												<string>{0.26888524334036384, 0.28104082697948651}</string>
+												<string>{0.26888524334036407, 0.28104082697948662}</string>
+											</array>
+										</array>
+										<key>UnitPoints</key>
+										<array>
+											<string>{-0.064213733302085796, 0.49902597260743464}</string>
+											<string>{-0.064213733302085796, 0.49902597260743464}</string>
+											<string>{-0.15951878759471921, 0.46445305972558271}</string>
+											<string>{-0.15951878759471921, 0.46445305972558271}</string>
+											<string>{-0.1695180064057496, 0.46093717027997061}</string>
+											<string>{-0.17514256698695418, 0.44785024845463683}</string>
+											<string>{-0.17233028669635186, 0.43534930820357176}</string>
+											<string>{-0.17233028669635186, 0.43534930820357176}</string>
+											<string>{0.040934302007655632, -0.48307914586686906}</string>
+											<string>{0.040934302007655632, -0.48307914586686906}</string>
+											<string>{0.043746582298257952, -0.49558008611793419}</string>
+											<string>{0.054214514491055354, -0.50261186500915833}</string>
+											<string>{0.06421373330208574, -0.49909597556354629}</string>
+											<string>{0.06421373330208574, -0.49909597556354629}</string>
+											<string>{0.1595187875947191, -0.4645230626816943}</string>
+											<string>{0.1595187875947191, -0.4645230626816943}</string>
+											<string>{0.16951800640574949, -0.4610071732360822}</string>
+											<string>{0.17514256698695402, -0.44792025141074843}</string>
+											<string>{0.1723302866963517, -0.4354193111596833}</string>
+											<string>{0.1723302866963517, -0.4354193111596833}</string>
+											<string>{-0.040934302007655743, 0.48300914291075747}</string>
+											<string>{-0.040934302007655743, 0.48300914291075747}</string>
+											<string>{-0.043902820092180328, 0.49551008316182255}</string>
+											<string>{-0.054214514491055465, 0.50273718924446953}</string>
+										</array>
+									</dict>
+									<key>Style</key>
+									<dict>
+										<key>fill</key>
+										<dict>
+											<key>Color</key>
+											<dict>
+												<key>b</key>
+												<real>0.0</real>
+												<key>g</key>
+												<real>0.0</real>
+												<key>r</key>
+												<real>0.0</real>
+												<key>space</key>
+												<string>srgb</string>
+											</dict>
+										</dict>
+										<key>shadow</key>
+										<dict>
+											<key>Draws</key>
+											<string>NO</string>
+										</dict>
+										<key>stroke</key>
+										<dict>
+											<key>Draws</key>
+											<string>NO</string>
+											<key>Width</key>
+											<real>0.018748480960501652</real>
+										</dict>
+									</dict>
+								</dict>
+								<dict>
+									<key>Bounds</key>
+									<string>{{270, 108}, {90, 36}}</string>
+									<key>Class</key>
+									<string>ShapedGraphic</string>
+									<key>FontInfo</key>
+									<dict>
+										<key>Color</key>
+										<dict>
+											<key>space</key>
+											<string>gg22</string>
+											<key>w</key>
+											<string>0</string>
+										</dict>
+										<key>Font</key>
+										<string>KievitOT-Bold</string>
+										<key>Size</key>
+										<real>8</real>
+									</dict>
+									<key>ID</key>
+									<integer>826</integer>
+									<key>Magnets</key>
+									<array>
+										<string>{0, 1}</string>
+										<string>{0, -1}</string>
+										<string>{1, 0}</string>
+										<string>{-1, 0}</string>
+									</array>
+									<key>Style</key>
+									<dict>
+										<key>shadow</key>
+										<dict>
+											<key>Draws</key>
+											<string>NO</string>
+										</dict>
+										<key>stroke</key>
+										<dict>
+											<key>Color</key>
+											<dict>
+												<key>space</key>
+												<string>gg22</string>
+												<key>w</key>
+												<real>0.0</real>
+											</dict>
+										</dict>
+									</dict>
+									<key>Text</key>
+									<dict>
+										<key>Align</key>
+										<integer>2</integer>
+										<key>Pad</key>
+										<real>4</real>
+										<key>Text</key>
+										<string>{\rtf1\ansi\ansicpg1252\cocoartf1561\cocoasubrtf600
+{\fonttbl\f0\fnil\fcharset0 KievitOT-Bold;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qr\partightenfactor0
+
+\f0\b\fs16 \AppleTypeServices\AppleTypeServicesF1376257 \cf0 dev sets JDK 11\
+in Jenkins build}</string>
+										<key>VerticalPad</key>
+										<real>2</real>
+									</dict>
+									<key>TextPlacement</key>
+									<integer>0</integer>
+								</dict>
+							</array>
+							<key>ID</key>
+							<integer>923</integer>
+							<key>Scaling</key>
+							<integer>-1</integer>
+							<key>Style</key>
+							<dict>
+								<key>fill</key>
+								<dict>
+									<key>Draws</key>
+									<string>NO</string>
+								</dict>
+								<key>shadow</key>
+								<dict>
+									<key>Draws</key>
+									<string>NO</string>
+								</dict>
+								<key>stroke</key>
+								<dict>
+									<key>Draws</key>
+									<string>NO</string>
+								</dict>
+							</dict>
+						</dict>
+						<dict>
+							<key>Bounds</key>
+							<string>{{363, 108}, {12, 12}}</string>
+							<key>Class</key>
+							<string>ShapedGraphic</string>
+							<key>FontInfo</key>
+							<dict>
+								<key>Color</key>
+								<dict>
+									<key>b</key>
+									<string>0</string>
+									<key>g</key>
+									<string>0</string>
+									<key>r</key>
+									<string>0</string>
+									<key>space</key>
+									<string>srgb</string>
+								</dict>
+								<key>Font</key>
+								<string>KievitOT-Bold</string>
+								<key>Size</key>
+								<real>9</real>
+							</dict>
+							<key>ID</key>
+							<integer>882</integer>
+							<key>Magnets</key>
+							<array>
+								<string>{0, 1}</string>
+								<string>{0, -1}</string>
+								<string>{1, 0}</string>
+								<string>{-1, 0}</string>
+							</array>
+							<key>Shape</key>
+							<string>Circle</string>
+							<key>Style</key>
+							<dict>
+								<key>shadow</key>
+								<dict>
+									<key>Draws</key>
+									<string>NO</string>
+								</dict>
+							</dict>
+							<key>Text</key>
+							<dict>
+								<key>Pad</key>
+								<real>0.0</real>
+								<key>Text</key>
+								<string>{\rtf1\ansi\ansicpg1252\cocoartf1561\cocoasubrtf600
+{\fonttbl\f0\fnil\fcharset0 KievitOT-Bold;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc\partightenfactor0
+
+\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 3}</string>
+								<key>VerticalPad</key>
+								<real>0.0</real>
+							</dict>
+							<key>Wrap</key>
+							<string>NO</string>
+						</dict>
+					</array>
+					<key>ID</key>
+					<integer>924</integer>
+					<key>Scaling</key>
+					<integer>-1</integer>
+					<key>Style</key>
+					<dict>
+						<key>fill</key>
+						<dict>
+							<key>Draws</key>
+							<string>NO</string>
+						</dict>
+						<key>shadow</key>
+						<dict>
+							<key>Draws</key>
+							<string>NO</string>
+						</dict>
+						<key>stroke</key>
+						<dict>
+							<key>Draws</key>
+							<string>NO</string>
+						</dict>
+					</dict>
+				</dict>
+				<dict>
+					<key>Class</key>
+					<string>Group</string>
+					<key>Graphics</key>
+					<array>
+						<dict>
+							<key>Class</key>
+							<string>Group</string>
+							<key>Graphics</key>
+							<array>
+								<dict>
+									<key>Bounds</key>
+									<string>{{408.00003499009421, 164.40149974822998}, {11.99996500990579, 9.5985002517700195}}</string>
+									<key>Class</key>
+									<string>ShapedGraphic</string>
+									<key>FontInfo</key>
+									<dict>
+										<key>Color</key>
+										<dict>
+											<key>space</key>
+											<string>gg22</string>
+											<key>w</key>
+											<string>0</string>
+										</dict>
+										<key>Font</key>
+										<string>KievitOT-Regular</string>
+										<key>Size</key>
+										<real>8</real>
+									</dict>
+									<key>ID</key>
+									<integer>919</integer>
+									<key>Scaling</key>
+									<integer>4</integer>
+									<key>Shape</key>
+									<string>Bezier</string>
+									<key>ShapeData</key>
+									<dict>
+										<key>AdditionalUnitPoints</key>
+										<array>
+											<array>
+												<string>{-0.24232481837356457, 0.27986886383094922}</string>
+												<string>{-0.24232481837356457, 0.27986886383094922}</string>
+												<string>{-0.17436137801734242, 0.18923704701072708}</string>
+												<string>{-0.17436137801734242, 0.18923704701072708}</string>
+												<string>{-0.16717443949691435, 0.1796660146310054}</string>
+												<string>{-0.16764315287868137, 0.16443049370001972}</string>
+												<string>{-0.17561128036872126, 0.15564077008598953}</string>
+												<string>{-0.17561128036872126, 0.15564077008598953}</string>
+												<string>{-0.3171627216623702, -3.500147805579612e-05}</string>
+												<string>{-0.3171627216623702, -3.500147805579612e-05}</string>
+												<string>{-0.3171627216623702, -3.500147805579612e-05}</string>
+												<string>{-0.17561128036872126, -0.15571077304210112}</string>
+												<string>{-0.17561128036872126, -0.15571077304210112}</string>
+												<string>{-0.16764315287868142, -0.16450049665613131}</string>
+												<string>{-0.16701820170299198, -0.17973601758711694}</string>
+												<string>{-0.17436137801734242, -0.18930704996683861}</string>
+												<string>{-0.17436137801734242, -0.18930704996683861}</string>
+												<string>{-0.24232481837356457, -0.27993886678706081}</string>
+												<string>{-0.24232481837356457, -0.27993886678706081}</string>
+												<string>{-0.24935551910007031, -0.28931457197535959}</string>
+												<string>{-0.26122959143816893, -0.28990055354962829}</string>
+												<string>{-0.26888524334036401, -0.28091550274417526}</string>
+												<string>{-0.26888524334036401, -0.28091550274417526}</string>
+												<string>{-0.49402390438247018, -0.017223794323270314}</string>
+												<string>{-0.49402390438247018, -0.017223794323270314}</string>
+												<string>{-0.50199203187250996, -0.0080434163263943814}</string>
+												<string>{-0.50199203187250996, 0.0077780861788598887}</string>
+												<string>{-0.49402390438247018, 0.016958464175735988}</string>
+												<string>{-0.49402390438247018, 0.016958464175735988}</string>
+												<string>{-0.26888524334036412, 0.28084549978806383}</string>
+												<string>{-0.26888524334036412, 0.28084549978806383}</string>
+												<string>{-0.26122959143816893, 0.28983055059351692}</string>
+												<string>{-0.24935551910007037, 0.28943989621067101}</string>
+												<string>{-0.24232481837356462, 0.27986886383094933}</string>
+												<string>{-0.24232481837356462, 0.27986886383094933}</string>
+												<string>{-0.24232481837356457, 0.27986886383094922}</string>
+											</array>
+											<array>
+												<string>{0.26888524334036407, 0.28104082697948662}</string>
+												<string>{0.26888524334036407, 0.28104082697948662}</string>
+												<string>{0.49402390438247007, 0.017153791367158888}</string>
+												<string>{0.49402390438247007, 0.017153791367158888}</string>
+												<string>{0.50199203187250996, 0.0079734133702829002}</string>
+												<string>{0.50199203187250996, -0.00784808913497137}</string>
+												<string>{0.49402390438247007, -0.017028467131847302}</string>
+												<string>{0.49402390438247007, -0.017028467131847302}</string>
+												<string>{0.26888524334036396, -0.28111082993559816}</string>
+												<string>{0.26888524334036396, -0.28111082993559816}</string>
+												<string>{0.26138582923209114, -0.28990055354962829}</string>
+												<string>{0.24951175689399258, -0.28950989916678255}</string>
+												<string>{0.24232481837356451, -0.28013419397848371}</string>
+												<string>{0.24232481837356451, -0.28013419397848371}</string>
+												<string>{0.17436137801734236, -0.18950237715826157}</string>
+												<string>{0.17436137801734236, -0.18950237715826157}</string>
+												<string>{0.16717443949691418, -0.17993134477853984}</string>
+												<string>{0.16764315287868131, -0.16469582384755427}</string>
+												<string>{0.17561128036872115, -0.15590610023352408}</string>
+												<string>{0.17561128036872115, -0.15590610023352408}</string>
+												<string>{0.31716272166236997, -3.500147805579612e-05}</string>
+												<string>{0.31716272166236997, -3.500147805579612e-05}</string>
+												<string>{0.31716272166236997, -3.500147805579612e-05}</string>
+												<string>{0.17561128036872103, 0.15564077008598953}</string>
+												<string>{0.17561128036872103, 0.15564077008598953}</string>
+												<string>{0.1676431528786812, 0.16443049370001972}</string>
+												<string>{0.16701820170299181, 0.1796660146310054}</string>
+												<string>{0.17436137801734225, 0.18923704701072708}</string>
+												<string>{0.17436137801734225, 0.18923704701072708}</string>
+												<string>{0.2423248183735644, 0.27986886383094911}</string>
+												<string>{0.2423248183735644, 0.27986886383094911}</string>
+												<string>{0.24935551910007009, 0.28943989621067079}</string>
+												<string>{0.26122959143816876, 0.2898305505935167}</string>
+												<string>{0.26888524334036384, 0.28104082697948651}</string>
+												<string>{0.26888524334036384, 0.28104082697948651}</string>
+												<string>{0.26888524334036407, 0.28104082697948662}</string>
+											</array>
+										</array>
+										<key>UnitPoints</key>
+										<array>
+											<string>{-0.064213733302085796, 0.49902597260743464}</string>
+											<string>{-0.064213733302085796, 0.49902597260743464}</string>
+											<string>{-0.15951878759471921, 0.46445305972558271}</string>
+											<string>{-0.15951878759471921, 0.46445305972558271}</string>
+											<string>{-0.1695180064057496, 0.46093717027997061}</string>
+											<string>{-0.17514256698695418, 0.44785024845463683}</string>
+											<string>{-0.17233028669635186, 0.43534930820357176}</string>
+											<string>{-0.17233028669635186, 0.43534930820357176}</string>
+											<string>{0.040934302007655632, -0.48307914586686906}</string>
+											<string>{0.040934302007655632, -0.48307914586686906}</string>
+											<string>{0.043746582298257952, -0.49558008611793419}</string>
+											<string>{0.054214514491055354, -0.50261186500915833}</string>
+											<string>{0.06421373330208574, -0.49909597556354629}</string>
+											<string>{0.06421373330208574, -0.49909597556354629}</string>
+											<string>{0.1595187875947191, -0.4645230626816943}</string>
+											<string>{0.1595187875947191, -0.4645230626816943}</string>
+											<string>{0.16951800640574949, -0.4610071732360822}</string>
+											<string>{0.17514256698695402, -0.44792025141074843}</string>
+											<string>{0.1723302866963517, -0.4354193111596833}</string>
+											<string>{0.1723302866963517, -0.4354193111596833}</string>
+											<string>{-0.040934302007655743, 0.48300914291075747}</string>
+											<string>{-0.040934302007655743, 0.48300914291075747}</string>
+											<string>{-0.043902820092180328, 0.49551008316182255}</string>
+											<string>{-0.054214514491055465, 0.50273718924446953}</string>
+										</array>
+									</dict>
+									<key>Style</key>
+									<dict>
+										<key>fill</key>
+										<dict>
+											<key>Color</key>
+											<dict>
+												<key>b</key>
+												<real>0.0</real>
+												<key>g</key>
+												<real>0.0</real>
+												<key>r</key>
+												<real>0.0</real>
+												<key>space</key>
+												<string>srgb</string>
+											</dict>
+										</dict>
+										<key>shadow</key>
+										<dict>
+											<key>Draws</key>
+											<string>NO</string>
+										</dict>
+										<key>stroke</key>
+										<dict>
+											<key>Draws</key>
+											<string>NO</string>
+											<key>Width</key>
+											<real>0.018748480960501652</real>
+										</dict>
+									</dict>
+								</dict>
+								<dict>
+									<key>Bounds</key>
+									<string>{{405, 162}, {90, 36}}</string>
+									<key>Class</key>
+									<string>ShapedGraphic</string>
+									<key>FontInfo</key>
+									<dict>
+										<key>Color</key>
+										<dict>
+											<key>space</key>
+											<string>gg22</string>
+											<key>w</key>
+											<string>0</string>
+										</dict>
+										<key>Font</key>
+										<string>KievitOT-Bold</string>
+										<key>Size</key>
+										<real>8</real>
+									</dict>
+									<key>ID</key>
+									<integer>801</integer>
+									<key>Magnets</key>
+									<array>
+										<string>{0, 1}</string>
+										<string>{0, -1}</string>
+										<string>{1, 0}</string>
+										<string>{-1, 0}</string>
+									</array>
+									<key>Style</key>
+									<dict>
+										<key>shadow</key>
+										<dict>
+											<key>Draws</key>
+											<string>NO</string>
+										</dict>
+										<key>stroke</key>
+										<dict>
+											<key>Color</key>
+											<dict>
+												<key>space</key>
+												<string>gg22</string>
+												<key>w</key>
+												<real>0.0</real>
+											</dict>
+										</dict>
+									</dict>
+									<key>Text</key>
+									<dict>
+										<key>Align</key>
+										<integer>2</integer>
+										<key>Pad</key>
+										<real>2</real>
+										<key>Text</key>
+										<string>{\rtf1\ansi\ansicpg1252\cocoartf1561\cocoasubrtf600
+{\fonttbl\f0\fnil\fcharset0 KievitOT-Bold;}
+{\colortbl;\red255\green255\blue255;}
+{\*\expandedcolortbl;;}
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qr\partightenfactor0
+
+\f0\b\fs16 \AppleTypeServices\AppleTypeServicesF1376257 \cf0 dev  configures\
+Jenkins to set version\
+&amp; build #s in POM }</string>
+										<key>VerticalPad</key>
+										<real>2</real>
+									</dict>
+									<key>TextPlacement</key>
+									<integer>0</integer>
+								</dict>
+							</array>
+							<key>ID</key>
+							<integer>920</integer>
+							<key>Scaling</key>
+							<integer>-1</integer>
+							<key>Style</key>
+							<dict>
+								<key>fill</key>
+								<dict>
+									<key>Draws</key>
+									<string>NO</string>
+								</dict>
+								<key>shadow</key>
+								<dict>
+									<key>Draws</key>
+									<string>NO</string>
+								</dict>
+								<key>stroke</key>
+								<dict>
+									<key>Draws</key>
+									<string>NO</string>
+								</dict>
+							</dict>
+						</dict>
+						<dict>
+							<key>Bounds</key>
+							<string>{{498, 162}, {12, 12}}</string>
+							<key>Class</key>
+							<string>ShapedGraphic</string>
+							<key>FontInfo</key>
+							<dict>
+								<key>Color</key>
+								<dict>
+									<key>b</key>
+									<string>0</string>
+									<key>g</key>
+									<string>0</string>
+									<key>r</key>
+									<string>0</string>
+									<key>space</key>
+									<string>srgb</string>
+								</dict>
+								<key>Font</key>
+								<string>KievitOT-Bold</string>
+								<key>Size</key>
+								<real>9</real>
+							</dict>
+							<key>ID</key>
+							<integer>884</integer>
+							<key>Magnets</key>
+							<array>
+								<string>{0, 1}</string>
+								<string>{0, -1}</string>
+								<string>{1, 0}</string>
+								<string>{-1, 0}</string>
+							</array>
+							<key>Shape</key>
+							<string>Circle</string>
+							<key>Style</key>
+							<dict>
+								<key>shadow</key>
+								<dict>
+									<key>Draws</key>
+									<string>NO</string>
+								</dict>
+							</dict>
+							<key>Text</key>
+							<dict>
+								<key>Pad</key>
+								<real>0.0</real>
+								<key>Text</key>
+								<string>{\rtf1\ansi\ansicpg1252\cocoartf1561\cocoasubrtf600
+{\fonttbl\f0\fnil\fcharset0 KievitOT-Bold;}
+{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
+{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
+\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc\partightenfactor0
+
+\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 6}</string>
+								<key>VerticalPad</key>
+								<real>0.0</real>
+							</dict>
+							<key>Wrap</key>
+							<string>NO</string>
+						</dict>
+					</array>
+					<key>ID</key>
+					<integer>921</integer>
+					<key>Scaling</key>
+					<integer>-1</integer>
+					<key>Style</key>
+					<dict>
+						<key>fill</key>
+						<dict>
+							<key>Draws</key>
+							<string>NO</string>
+						</dict>
+						<key>shadow</key>
+						<dict>
+							<key>Draws</key>
+							<string>NO</string>
+						</dict>
+						<key>stroke</key>
+						<dict>
+							<key>Draws</key>
+							<string>NO</string>
+						</dict>
+					</dict>
+				</dict>
+				<dict>
 					<key>Class</key>
 					<string>Group</string>
 					<key>Graphics</key>
 					<array>
 						<dict>
 							<key>Bounds</key>
-							<string>{{489, 504}, {12, 12}}</string>
+							<string>{{426, 612}, {12, 12}}</string>
 							<key>Class</key>
 							<string>ShapedGraphic</string>
 							<key>FontInfo</key>
@@ -18431,7 +19226,7 @@ Phase 1: building Java 8 source/bytecode with JDK 11}</string>
 {\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc\partightenfactor0
 
-\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 19}</string>
+\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 17}</string>
 								<key>VerticalPad</key>
 								<real>0.0</real>
 							</dict>
@@ -18445,7 +19240,7 @@ Phase 1: building Java 8 source/bytecode with JDK 11}</string>
 							<array>
 								<dict>
 									<key>Bounds</key>
-									<string>{{398.99992765887737, 507}, {12.000072341122532, 7.6666998863220215}}</string>
+									<string>{{335.99992765887737, 615}, {12.000072341122532, 7.6666998863220215}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -18576,7 +19371,7 @@ Phase 1: building Java 8 source/bytecode with JDK 11}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{396, 504}, {90, 36}}</string>
+									<string>{{333, 612}, {90, 36}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -18697,7 +19492,7 @@ build}</string>
 					<array>
 						<dict>
 							<key>Bounds</key>
-							<string>{{489, 450}, {12, 12}}</string>
+							<string>{{426, 540}, {12, 12}}</string>
 							<key>Class</key>
 							<string>ShapedGraphic</string>
 							<key>FontInfo</key>
@@ -18748,7 +19543,7 @@ build}</string>
 {\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc\partightenfactor0
 
-\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 18}</string>
+\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 16}</string>
 								<key>VerticalPad</key>
 								<real>0.0</real>
 							</dict>
@@ -18762,7 +19557,7 @@ build}</string>
 							<array>
 								<dict>
 									<key>Bounds</key>
-									<string>{{398.99992765887737, 453}, {12.000072341122532, 7.6666998863220215}}</string>
+									<string>{{335.99992765887737, 543}, {12.000072341122532, 7.6666998863220215}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -18893,7 +19688,7 @@ build}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{396, 450}, {90, 36}}</string>
+									<string>{{333, 540}, {90, 36}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -19048,24 +19843,24 @@ build number}</string>
 								<key>element</key>
 								<string>MOVETO</string>
 								<key>point</key>
-								<string>{567, 378}</string>
+								<string>{378, 504}</string>
 							</dict>
 							<dict>
 								<key>control1</key>
-								<string>{567, 414}</string>
+								<string>{378, 540}</string>
 								<key>control2</key>
-								<string>{441, 414}</string>
+								<string>{378, 504}</string>
 								<key>element</key>
 								<string>CURVETO</string>
 								<key>point</key>
-								<string>{441, 450}</string>
+								<string>{378, 540}</string>
 							</dict>
 						</array>
 					</dict>
 					<key>Points</key>
 					<array>
-						<string>{567, 378}</string>
-						<string>{441, 450}</string>
+						<string>{378, 504}</string>
+						<string>{378, 540}</string>
 					</array>
 					<key>Style</key>
 					<dict>
@@ -19149,24 +19944,24 @@ build number}</string>
 								<key>element</key>
 								<string>MOVETO</string>
 								<key>point</key>
-								<string>{126, 450}</string>
+								<string>{126, 576}</string>
 							</dict>
 							<dict>
 								<key>control1</key>
-								<string>{126, 486}</string>
+								<string>{126, 612}</string>
 								<key>control2</key>
-								<string>{189, 468}</string>
+								<string>{189, 576}</string>
 								<key>element</key>
 								<string>CURVETO</string>
 								<key>point</key>
-								<string>{189, 504}</string>
+								<string>{189, 612}</string>
 							</dict>
 						</array>
 					</dict>
 					<key>Points</key>
 					<array>
-						<string>{126, 450}</string>
-						<string>{189, 504}</string>
+						<string>{126, 576}</string>
+						<string>{189, 612}</string>
 					</array>
 					<key>Style</key>
 					<dict>
@@ -19216,7 +20011,7 @@ build number}</string>
 					<array>
 						<dict>
 							<key>Bounds</key>
-							<string>{{237, 504}, {12, 12}}</string>
+							<string>{{237, 612}, {12, 12}}</string>
 							<key>Class</key>
 							<string>ShapedGraphic</string>
 							<key>FontInfo</key>
@@ -19267,7 +20062,7 @@ build number}</string>
 {\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc\partightenfactor0
 
-\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 16}</string>
+\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 14}</string>
 								<key>VerticalPad</key>
 								<real>0.0</real>
 							</dict>
@@ -19281,7 +20076,7 @@ build number}</string>
 							<array>
 								<dict>
 									<key>Bounds</key>
-									<string>{{146.99992765887737, 507}, {12.000072341122532, 7.6666998863220215}}</string>
+									<string>{{146.99992765887737, 615}, {12.000072341122532, 7.6666998863220215}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -19412,7 +20207,7 @@ build number}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{144, 504}, {90, 36}}</string>
+									<string>{{144, 612}, {90, 36}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -19533,7 +20328,7 @@ runtime environment}</string>
 					<array>
 						<dict>
 							<key>Bounds</key>
-							<string>{{174, 414}, {12, 12}}</string>
+							<string>{{174, 540}, {12, 12}}</string>
 							<key>Class</key>
 							<string>ShapedGraphic</string>
 							<key>FontInfo</key>
@@ -19584,7 +20379,7 @@ runtime environment}</string>
 {\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc\partightenfactor0
 
-\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 15}</string>
+\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 13}</string>
 								<key>VerticalPad</key>
 								<real>0.0</real>
 							</dict>
@@ -19598,7 +20393,7 @@ runtime environment}</string>
 							<array>
 								<dict>
 									<key>Bounds</key>
-									<string>{{83.999999147414655, 417}, {12.000000852585252, 12}}</string>
+									<string>{{83.999999147414655, 543}, {12.000000852585252, 12}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -19706,7 +20501,7 @@ runtime environment}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{81, 414}, {90, 36}}</string>
+									<string>{{81, 540}, {90, 36}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -19827,7 +20622,7 @@ environment report\
 					<array>
 						<dict>
 							<key>Bounds</key>
-							<string>{{615, 342}, {12, 12}}</string>
+							<string>{{426, 468}, {12, 12}}</string>
 							<key>Class</key>
 							<string>ShapedGraphic</string>
 							<key>FontInfo</key>
@@ -19878,7 +20673,7 @@ environment report\
 {\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc\partightenfactor0
 
-\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 17}</string>
+\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 15}</string>
 								<key>VerticalPad</key>
 								<real>0.0</real>
 							</dict>
@@ -19892,7 +20687,7 @@ environment report\
 							<array>
 								<dict>
 									<key>Bounds</key>
-									<string>{{525, 345}, {12.000000852585252, 12}}</string>
+									<string>{{336, 471}, {12.000000852585252, 12}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -20000,7 +20795,7 @@ environment report\
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{522, 342}, {90, 36}}</string>
+									<string>{{333, 468}, {90, 36}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -20121,7 +20916,7 @@ build number report}</string>
 					<array>
 						<dict>
 							<key>Bounds</key>
-							<string>{{300, 414}, {12, 12}}</string>
+							<string>{{300, 540}, {12, 12}}</string>
 							<key>Class</key>
 							<string>ShapedGraphic</string>
 							<key>FontInfo</key>
@@ -20172,7 +20967,7 @@ build number report}</string>
 {\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc\partightenfactor0
 
-\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 14}</string>
+\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 12}</string>
 								<key>VerticalPad</key>
 								<real>0.0</real>
 							</dict>
@@ -20186,7 +20981,7 @@ build number report}</string>
 							<array>
 								<dict>
 									<key>Bounds</key>
-									<string>{{210, 417}, {12.858479976654053, 9.0001496533607011}}</string>
+									<string>{{210, 543}, {12.858479976654053, 9.0001496533607011}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -20315,7 +21110,7 @@ build number report}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{207, 414}, {90, 36}}</string>
+									<string>{{207, 540}, {90, 36}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -20435,7 +21230,7 @@ on JRE 11}</string>
 					<array>
 						<dict>
 							<key>Bounds</key>
-							<string>{{300, 342}, {12, 12}}</string>
+							<string>{{300, 468}, {12, 12}}</string>
 							<key>Class</key>
 							<string>ShapedGraphic</string>
 							<key>FontInfo</key>
@@ -20486,7 +21281,7 @@ on JRE 11}</string>
 {\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc\partightenfactor0
 
-\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 13}</string>
+\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 11}</string>
 								<key>VerticalPad</key>
 								<real>0.0</real>
 							</dict>
@@ -20500,7 +21295,7 @@ on JRE 11}</string>
 							<array>
 								<dict>
 									<key>Bounds</key>
-									<string>{{210, 345}, {12.000008588647486, 12}}</string>
+									<string>{{210, 471}, {12.000008588647486, 12}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -20623,7 +21418,7 @@ on JRE 11}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{207, 342}, {90, 36}}</string>
+									<string>{{207, 468}, {90, 36}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -20744,7 +21539,7 @@ to service host}</string>
 					<array>
 						<dict>
 							<key>Bounds</key>
-							<string>{{489, 342}, {12, 12}}</string>
+							<string>{{552, 396}, {12, 12}}</string>
 							<key>Class</key>
 							<string>ShapedGraphic</string>
 							<key>FontInfo</key>
@@ -20795,7 +21590,7 @@ to service host}</string>
 {\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc\partightenfactor0
 
-\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 12}</string>
+\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 9}</string>
 								<key>VerticalPad</key>
 								<real>0.0</real>
 							</dict>
@@ -20809,7 +21604,7 @@ to service host}</string>
 							<array>
 								<dict>
 									<key>Bounds</key>
-									<string>{{399, 345}, {12, 12}}</string>
+									<string>{{462, 399}, {12, 12}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -20959,7 +21754,7 @@ to service host}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{396, 342}, {90, 36}}</string>
+									<string>{{459, 396}, {90, 36}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -21080,7 +21875,7 @@ traceable to config}</string>
 					<array>
 						<dict>
 							<key>Bounds</key>
-							<string>{{399, 270}, {12, 12}}</string>
+							<string>{{426, 324}, {12, 12}}</string>
 							<key>Class</key>
 							<string>ShapedGraphic</string>
 							<key>FontInfo</key>
@@ -21131,7 +21926,7 @@ traceable to config}</string>
 {\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc\partightenfactor0
 
-\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 11}</string>
+\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 8}</string>
 								<key>VerticalPad</key>
 								<real>0.0</real>
 							</dict>
@@ -21145,7 +21940,7 @@ traceable to config}</string>
 							<array>
 								<dict>
 									<key>Bounds</key>
-									<string>{{309, 273}, {9, 12}}</string>
+									<string>{{336, 327}, {9, 12}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -21317,7 +22112,7 @@ traceable to config}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{306, 270}, {90, 36}}</string>
+									<string>{{333, 324}, {90, 36}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -21438,7 +22233,7 @@ to GitHub}</string>
 					<array>
 						<dict>
 							<key>Bounds</key>
-							<string>{{111, 198}, {12, 12}}</string>
+							<string>{{165, 396}, {12, 12}}</string>
 							<key>Class</key>
 							<string>ShapedGraphic</string>
 							<key>FontInfo</key>
@@ -21503,7 +22298,7 @@ to GitHub}</string>
 							<array>
 								<dict>
 									<key>Bounds</key>
-									<string>{{20.999991411352539, 201}, {12.000008588647486, 12}}</string>
+									<string>{{74.999991411352539, 399}, {12.000008588647486, 12}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -21626,7 +22421,7 @@ to GitHub}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{18, 198}, {90, 36}}</string>
+									<string>{{72, 396}, {90, 36}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -21780,24 +22575,24 @@ on service host}</string>
 								<key>element</key>
 								<string>MOVETO</string>
 								<key>point</key>
-								<string>{63, 234}</string>
+								<string>{117, 432}</string>
 							</dict>
 							<dict>
 								<key>control1</key>
-								<string>{63, 270}</string>
+								<string>{117, 468}</string>
 								<key>control2</key>
-								<string>{252, 315}</string>
+								<string>{252, 441}</string>
 								<key>element</key>
 								<string>CURVETO</string>
 								<key>point</key>
-								<string>{252, 342}</string>
+								<string>{252, 468}</string>
 							</dict>
 						</array>
 					</dict>
 					<key>Points</key>
 					<array>
-						<string>{63, 234}</string>
-						<string>{252, 342}</string>
+						<string>{117, 432}</string>
+						<string>{252, 468}</string>
 					</array>
 					<key>Style</key>
 					<dict>
@@ -21836,107 +22631,6 @@ on service host}</string>
 					<dict>
 						<key>ID</key>
 						<integer>832</integer>
-						<key>Info</key>
-						<integer>1</integer>
-					</dict>
-				</dict>
-				<dict>
-					<key>AllowLabelDrop</key>
-					<false/>
-					<key>Class</key>
-					<string>LineGraphic</string>
-					<key>ControlPoints</key>
-					<array>
-						<string>{0, 36}</string>
-						<string>{0, -108}</string>
-					</array>
-					<key>FontInfo</key>
-					<dict>
-						<key>Color</key>
-						<dict>
-							<key>space</key>
-							<string>gg22</string>
-							<key>w</key>
-							<string>0</string>
-						</dict>
-						<key>Font</key>
-						<string>KievitOT-Bold</string>
-						<key>Size</key>
-						<real>8</real>
-					</dict>
-					<key>Head</key>
-					<dict>
-						<key>ID</key>
-						<integer>850</integer>
-						<key>Info</key>
-						<integer>2</integer>
-					</dict>
-					<key>ID</key>
-					<integer>887</integer>
-					<key>LogicalPath</key>
-					<dict>
-						<key>elements</key>
-						<array>
-							<dict>
-								<key>element</key>
-								<string>MOVETO</string>
-								<key>point</key>
-								<string>{63, 144}</string>
-							</dict>
-							<dict>
-								<key>control1</key>
-								<string>{63, 180}</string>
-								<key>control2</key>
-								<string>{252, 234}</string>
-								<key>element</key>
-								<string>CURVETO</string>
-								<key>point</key>
-								<string>{252, 342}</string>
-							</dict>
-						</array>
-					</dict>
-					<key>Points</key>
-					<array>
-						<string>{63, 144}</string>
-						<string>{252, 342}</string>
-					</array>
-					<key>Style</key>
-					<dict>
-						<key>fill</key>
-						<dict>
-							<key>Draws</key>
-							<string>NO</string>
-						</dict>
-						<key>shadow</key>
-						<dict>
-							<key>Draws</key>
-							<string>NO</string>
-						</dict>
-						<key>stroke</key>
-						<dict>
-							<key>Bezier</key>
-							<true/>
-							<key>Color</key>
-							<dict>
-								<key>space</key>
-								<string>gg22</string>
-								<key>w</key>
-								<real>0.0</real>
-							</dict>
-							<key>HeadArrow</key>
-							<string>StickArrow</string>
-							<key>HeadScale</key>
-							<real>0.5</real>
-							<key>Legacy</key>
-							<false/>
-							<key>LineType</key>
-							<integer>1</integer>
-						</dict>
-					</dict>
-					<key>Tail</key>
-					<dict>
-						<key>ID</key>
-						<integer>835</integer>
 						<key>Info</key>
 						<integer>1</integer>
 					</dict>
@@ -22297,7 +22991,7 @@ sevice to run on JRE 11}</string>
 					<array>
 						<dict>
 							<key>Bounds</key>
-							<string>{{300, 198}, {12, 12}}</string>
+							<string>{{300, 252}, {12, 12}}</string>
 							<key>Class</key>
 							<string>ShapedGraphic</string>
 							<key>FontInfo</key>
@@ -22348,7 +23042,7 @@ sevice to run on JRE 11}</string>
 {\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
 \pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc\partightenfactor0
 
-\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 9}</string>
+\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 7}</string>
 								<key>VerticalPad</key>
 								<real>0.0</real>
 							</dict>
@@ -22362,7 +23056,7 @@ sevice to run on JRE 11}</string>
 							<array>
 								<dict>
 									<key>Bounds</key>
-									<string>{{210, 201}, {12, 12}}</string>
+									<string>{{210, 255}, {12, 12}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -22512,7 +23206,7 @@ sevice to run on JRE 11}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{207, 198}, {90, 36}}</string>
+									<string>{{207, 252}, {90, 36}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -22607,342 +23301,6 @@ bytecode/language level}</string>
 					</array>
 					<key>ID</key>
 					<integer>904</integer>
-					<key>Scaling</key>
-					<integer>-1</integer>
-					<key>Style</key>
-					<dict>
-						<key>fill</key>
-						<dict>
-							<key>Draws</key>
-							<string>NO</string>
-						</dict>
-						<key>shadow</key>
-						<dict>
-							<key>Draws</key>
-							<string>NO</string>
-						</dict>
-						<key>stroke</key>
-						<dict>
-							<key>Draws</key>
-							<string>NO</string>
-						</dict>
-					</dict>
-				</dict>
-				<dict>
-					<key>Class</key>
-					<string>Group</string>
-					<key>Graphics</key>
-					<array>
-						<dict>
-							<key>Bounds</key>
-							<string>{{489, 108}, {12, 12}}</string>
-							<key>Class</key>
-							<string>ShapedGraphic</string>
-							<key>FontInfo</key>
-							<dict>
-								<key>Color</key>
-								<dict>
-									<key>b</key>
-									<string>0</string>
-									<key>g</key>
-									<string>0</string>
-									<key>r</key>
-									<string>0</string>
-									<key>space</key>
-									<string>srgb</string>
-								</dict>
-								<key>Font</key>
-								<string>KievitOT-Bold</string>
-								<key>Size</key>
-								<real>9</real>
-							</dict>
-							<key>ID</key>
-							<integer>884</integer>
-							<key>Magnets</key>
-							<array>
-								<string>{0, 1}</string>
-								<string>{0, -1}</string>
-								<string>{1, 0}</string>
-								<string>{-1, 0}</string>
-							</array>
-							<key>Shape</key>
-							<string>Circle</string>
-							<key>Style</key>
-							<dict>
-								<key>shadow</key>
-								<dict>
-									<key>Draws</key>
-									<string>NO</string>
-								</dict>
-							</dict>
-							<key>Text</key>
-							<dict>
-								<key>Pad</key>
-								<real>0.0</real>
-								<key>Text</key>
-								<string>{\rtf1\ansi\ansicpg1252\cocoartf1561\cocoasubrtf600
-{\fonttbl\f0\fnil\fcharset0 KievitOT-Bold;}
-{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
-{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
-\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc\partightenfactor0
-
-\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 6}</string>
-								<key>VerticalPad</key>
-								<real>0.0</real>
-							</dict>
-							<key>Wrap</key>
-							<string>NO</string>
-						</dict>
-						<dict>
-							<key>Class</key>
-							<string>Group</string>
-							<key>Graphics</key>
-							<array>
-								<dict>
-									<key>Bounds</key>
-									<string>{{399, 111}, {12, 12}}</string>
-									<key>Class</key>
-									<string>ShapedGraphic</string>
-									<key>FontInfo</key>
-									<dict>
-										<key>Color</key>
-										<dict>
-											<key>space</key>
-											<string>gg22</string>
-											<key>w</key>
-											<string>0</string>
-										</dict>
-										<key>Font</key>
-										<string>KievitOT-Regular</string>
-										<key>Size</key>
-										<real>8</real>
-									</dict>
-									<key>ID</key>
-									<integer>800</integer>
-									<key>Scaling</key>
-									<integer>4</integer>
-									<key>Shape</key>
-									<string>Bezier</string>
-									<key>ShapeData</key>
-									<dict>
-										<key>AdditionalUnitPoints</key>
-										<array>
-											<array>
-												<string>{-0.45161290322580655, 0.08064516129032262}</string>
-												<string>{-0.45161290322580655, 0.08064516129032262}</string>
-												<string>{-0.18133266129032261, 0.08064516129032262}</string>
-												<string>{-0.18133266129032261, 0.08064516129032262}</string>
-												<string>{-0.13822379032258064, 0.08064516129032262}</string>
-												<string>{-0.11663508064516132, 0.13276411290322587}</string>
-												<string>{-0.147116935483871, 0.16324798387096773}</string>
-												<string>{-0.147116935483871, 0.16324798387096773}</string>
-												<string>{-0.23129032258064519, 0.24742137096774197}</string>
-												<string>{-0.23129032258064519, 0.24742137096774197}</string>
-												<string>{-0.16826209677419357, 0.30643951612903242}</string>
-												<string>{-0.08646169354838712, 0.33879032258064523}</string>
-												<string>{0.00031451612903221626, 0.33871169354838715}</string>
-												<string>{0.15639919354838716, 0.3385705645161291}</string>
-												<string>{0.29127217741935485, 0.23156653225806445}</string>
-												<string>{0.32851411290322585, 0.082967741935483841}</string>
-												<string>{0.33122379032258065, 0.072155241935483838}</string>
-												<string>{0.34085685483870976, 0.064520161290322564}</string>
-												<string>{0.35200403225806454, 0.064520161290322564}</string>
-												<string>{0.35200403225806454, 0.064520161290322564}</string>
-												<string>{0.46753629032258082, 0.064520161290322564}</string>
-												<string>{0.46753629032258082, 0.064520161290322564}</string>
-												<string>{0.48265322580645176, 0.064520161290322564}</string>
-												<string>{0.49413709677419371, 0.078243951612903317}</string>
-												<string>{0.49134072580645183, 0.093100806451612894}</string>
-												<string>{0.44771572580645169, 0.32475000000000009}</string>
-												<string>{0.24432862903225816, 0.50000000000000011}</string>
-												<string>{0, 0.50000000000000011}</string>
-												<string>{-0.13396774193548389, 0.50000000000000011}</string>
-												<string>{-0.25562701612903233, 0.44730645161290328}</string>
-												<string>{-0.34539314516129038, 0.36152217741935488}</string>
-												<string>{-0.34539314516129038, 0.36152217741935488}</string>
-												<string>{-0.41739919354838717, 0.43352822580645178}</string>
-												<string>{-0.41739919354838717, 0.43352822580645178}</string>
-												<string>{-0.44788104838709686, 0.46401008064516136}</string>
-												<string>{-0.50000000000000011, 0.44242137096774203}</string>
-												<string>{-0.50000000000000011, 0.39931250000000018}</string>
-												<string>{-0.50000000000000011, 0.39931250000000018}</string>
-												<string>{-0.50000000000000011, 0.12903225806451613}</string>
-												<string>{-0.50000000000000011, 0.12903225806451613}</string>
-												<string>{-0.50000000000000011, 0.10230846774193547}</string>
-												<string>{-0.4783366935483872, 0.08064516129032262}</string>
-											</array>
-										</array>
-										<key>UnitPoints</key>
-										<array>
-											<string>{0.2312903225806453, -0.24741935483870975}</string>
-											<string>{0.16826209677419368, -0.30643548387096781}</string>
-											<string>{0.08646774193548401, -0.33878629032258067}</string>
-											<string>{-0.00030645161290321354, -0.33870967741935487}</string>
-											<string>{-0.15647177419354841, -0.33857258064516138}</string>
-											<string>{-0.29129032258064519, -0.23149596774193554}</string>
-											<string>{-0.32851411290322585, -0.082963709677419339}</string>
-											<string>{-0.33122379032258065, -0.072151209677419337}</string>
-											<string>{-0.3408568548387097, -0.064516129032258007}</string>
-											<string>{-0.35200403225806454, -0.064516129032258007}</string>
-											<string>{-0.35200403225806454, -0.064516129032258007}</string>
-											<string>{-0.46753427419354848, -0.064516129032258007}</string>
-											<string>{-0.46753427419354848, -0.064516129032258007}</string>
-											<string>{-0.48265120967741942, -0.064516129032258007}</string>
-											<string>{-0.49413508064516137, -0.07823991935483865}</string>
-											<string>{-0.49133870967741944, -0.093096774193548337}</string>
-											<string>{-0.44771572580645169, -0.32475000000000004}</string>
-											<string>{-0.2443286290322581, -0.50000000000000011}</string>
-											<string>{0, -0.50000000000000011}</string>
-											<string>{0.13396774193548389, -0.50000000000000011}</string>
-											<string>{0.25562701612903227, -0.44730645161290333}</string>
-											<string>{0.34539314516129038, -0.36152217741935488}</string>
-											<string>{0.34539314516129038, -0.36152217741935488}</string>
-											<string>{0.41739919354838728, -0.43352822580645167}</string>
-											<string>{0.41739919354838728, -0.43352822580645167}</string>
-											<string>{0.44788104838709686, -0.46401008064516136}</string>
-											<string>{0.50000000000000011, -0.44242137096774203}</string>
-											<string>{0.50000000000000011, -0.39931250000000007}</string>
-											<string>{0.50000000000000011, -0.39931250000000007}</string>
-											<string>{0.50000000000000011, -0.12903225806451613}</string>
-											<string>{0.50000000000000011, -0.12903225806451613}</string>
-											<string>{0.50000000000000011, -0.10230846774193553}</string>
-											<string>{0.47833669354838715, -0.08064516129032262}</string>
-											<string>{0.45161290322580649, -0.08064516129032262}</string>
-											<string>{0.45161290322580649, -0.08064516129032262}</string>
-											<string>{0.18133266129032266, -0.08064516129032262}</string>
-											<string>{0.18133266129032266, -0.08064516129032262}</string>
-											<string>{0.1382237903225807, -0.08064516129032262}</string>
-											<string>{0.11663508064516126, -0.13276411290322582}</string>
-											<string>{0.14711693548387106, -0.16324798387096778}</string>
-											<string>{0.14711693548387106, -0.16324798387096778}</string>
-											<string>{0.2312903225806453, -0.24741935483870975}</string>
-										</array>
-									</dict>
-									<key>Style</key>
-									<dict>
-										<key>fill</key>
-										<dict>
-											<key>Color</key>
-											<dict>
-												<key>b</key>
-												<real>0.0</real>
-												<key>g</key>
-												<real>0.0</real>
-												<key>r</key>
-												<real>0.0</real>
-												<key>space</key>
-												<string>srgb</string>
-											</dict>
-										</dict>
-										<key>shadow</key>
-										<dict>
-											<key>Draws</key>
-											<string>NO</string>
-										</dict>
-										<key>stroke</key>
-										<dict>
-											<key>Draws</key>
-											<string>NO</string>
-											<key>Width</key>
-											<real>0.024193548387096774</real>
-										</dict>
-									</dict>
-								</dict>
-								<dict>
-									<key>Bounds</key>
-									<string>{{396, 108}, {90, 36}}</string>
-									<key>Class</key>
-									<string>ShapedGraphic</string>
-									<key>FontInfo</key>
-									<dict>
-										<key>Color</key>
-										<dict>
-											<key>space</key>
-											<string>gg22</string>
-											<key>w</key>
-											<string>0</string>
-										</dict>
-										<key>Font</key>
-										<string>KievitOT-Bold</string>
-										<key>Size</key>
-										<real>8</real>
-									</dict>
-									<key>ID</key>
-									<integer>801</integer>
-									<key>Magnets</key>
-									<array>
-										<string>{0, 1}</string>
-										<string>{0, -1}</string>
-										<string>{1, 0}</string>
-										<string>{-1, 0}</string>
-									</array>
-									<key>Style</key>
-									<dict>
-										<key>shadow</key>
-										<dict>
-											<key>Draws</key>
-											<string>NO</string>
-										</dict>
-										<key>stroke</key>
-										<dict>
-											<key>Color</key>
-											<dict>
-												<key>space</key>
-												<string>gg22</string>
-												<key>w</key>
-												<real>0.0</real>
-											</dict>
-										</dict>
-									</dict>
-									<key>Text</key>
-									<dict>
-										<key>Align</key>
-										<integer>2</integer>
-										<key>Pad</key>
-										<real>4</real>
-										<key>Text</key>
-										<string>{\rtf1\ansi\ansicpg1252\cocoartf1561\cocoasubrtf600
-{\fonttbl\f0\fnil\fcharset0 KievitOT-Bold;}
-{\colortbl;\red255\green255\blue255;}
-{\*\expandedcolortbl;;}
-\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qr\partightenfactor0
-
-\f0\b\fs16 \AppleTypeServices\AppleTypeServicesF1376257 \cf0 Jenkins  build\
-sets version / build #\
-in POM }</string>
-										<key>VerticalPad</key>
-										<real>2</real>
-									</dict>
-									<key>TextPlacement</key>
-									<integer>0</integer>
-								</dict>
-							</array>
-							<key>ID</key>
-							<integer>799</integer>
-							<key>Scaling</key>
-							<integer>-1</integer>
-							<key>Style</key>
-							<dict>
-								<key>fill</key>
-								<dict>
-									<key>Draws</key>
-									<string>NO</string>
-								</dict>
-								<key>shadow</key>
-								<dict>
-									<key>Draws</key>
-									<string>NO</string>
-								</dict>
-								<key>stroke</key>
-								<dict>
-									<key>Draws</key>
-									<string>NO</string>
-								</dict>
-							</dict>
-						</dict>
-					</array>
-					<key>ID</key>
-					<integer>907</integer>
 					<key>Scaling</key>
 					<integer>-1</integer>
 					<key>Style</key>
@@ -23305,341 +23663,6 @@ and/or fixes to master}</string>
 					</array>
 					<key>ID</key>
 					<integer>912</integer>
-					<key>Scaling</key>
-					<integer>-1</integer>
-					<key>Style</key>
-					<dict>
-						<key>fill</key>
-						<dict>
-							<key>Draws</key>
-							<string>NO</string>
-						</dict>
-						<key>shadow</key>
-						<dict>
-							<key>Draws</key>
-							<string>NO</string>
-						</dict>
-						<key>stroke</key>
-						<dict>
-							<key>Draws</key>
-							<string>NO</string>
-						</dict>
-					</dict>
-				</dict>
-				<dict>
-					<key>Class</key>
-					<string>Group</string>
-					<key>Graphics</key>
-					<array>
-						<dict>
-							<key>Bounds</key>
-							<string>{{363, 108}, {12, 12}}</string>
-							<key>Class</key>
-							<string>ShapedGraphic</string>
-							<key>FontInfo</key>
-							<dict>
-								<key>Color</key>
-								<dict>
-									<key>b</key>
-									<string>0</string>
-									<key>g</key>
-									<string>0</string>
-									<key>r</key>
-									<string>0</string>
-									<key>space</key>
-									<string>srgb</string>
-								</dict>
-								<key>Font</key>
-								<string>KievitOT-Bold</string>
-								<key>Size</key>
-								<real>9</real>
-							</dict>
-							<key>ID</key>
-							<integer>882</integer>
-							<key>Magnets</key>
-							<array>
-								<string>{0, 1}</string>
-								<string>{0, -1}</string>
-								<string>{1, 0}</string>
-								<string>{-1, 0}</string>
-							</array>
-							<key>Shape</key>
-							<string>Circle</string>
-							<key>Style</key>
-							<dict>
-								<key>shadow</key>
-								<dict>
-									<key>Draws</key>
-									<string>NO</string>
-								</dict>
-							</dict>
-							<key>Text</key>
-							<dict>
-								<key>Pad</key>
-								<real>0.0</real>
-								<key>Text</key>
-								<string>{\rtf1\ansi\ansicpg1252\cocoartf1561\cocoasubrtf600
-{\fonttbl\f0\fnil\fcharset0 KievitOT-Bold;}
-{\colortbl;\red255\green255\blue255;\red0\green0\blue0;}
-{\*\expandedcolortbl;;\cssrgb\c0\c0\c0;}
-\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qc\partightenfactor0
-
-\f0\b\fs18 \AppleTypeServices\AppleTypeServicesF1376257 \cf2 3}</string>
-								<key>VerticalPad</key>
-								<real>0.0</real>
-							</dict>
-							<key>Wrap</key>
-							<string>NO</string>
-						</dict>
-						<dict>
-							<key>Class</key>
-							<string>Group</string>
-							<key>Graphics</key>
-							<array>
-								<dict>
-									<key>Bounds</key>
-									<string>{{273, 111}, {12, 12}}</string>
-									<key>Class</key>
-									<string>ShapedGraphic</string>
-									<key>FontInfo</key>
-									<dict>
-										<key>Color</key>
-										<dict>
-											<key>space</key>
-											<string>gg22</string>
-											<key>w</key>
-											<string>0</string>
-										</dict>
-										<key>Font</key>
-										<string>KievitOT-Regular</string>
-										<key>Size</key>
-										<real>8</real>
-									</dict>
-									<key>ID</key>
-									<integer>825</integer>
-									<key>Scaling</key>
-									<integer>4</integer>
-									<key>Shape</key>
-									<string>Bezier</string>
-									<key>ShapeData</key>
-									<dict>
-										<key>AdditionalUnitPoints</key>
-										<array>
-											<array>
-												<string>{-0.45161290322580655, 0.08064516129032262}</string>
-												<string>{-0.45161290322580655, 0.08064516129032262}</string>
-												<string>{-0.18133266129032261, 0.08064516129032262}</string>
-												<string>{-0.18133266129032261, 0.08064516129032262}</string>
-												<string>{-0.13822379032258064, 0.08064516129032262}</string>
-												<string>{-0.11663508064516132, 0.13276411290322587}</string>
-												<string>{-0.147116935483871, 0.16324798387096773}</string>
-												<string>{-0.147116935483871, 0.16324798387096773}</string>
-												<string>{-0.23129032258064519, 0.24742137096774197}</string>
-												<string>{-0.23129032258064519, 0.24742137096774197}</string>
-												<string>{-0.16826209677419357, 0.30643951612903242}</string>
-												<string>{-0.08646169354838712, 0.33879032258064523}</string>
-												<string>{0.00031451612903221626, 0.33871169354838715}</string>
-												<string>{0.15639919354838716, 0.3385705645161291}</string>
-												<string>{0.29127217741935485, 0.23156653225806445}</string>
-												<string>{0.32851411290322585, 0.082967741935483841}</string>
-												<string>{0.33122379032258065, 0.072155241935483838}</string>
-												<string>{0.34085685483870976, 0.064520161290322564}</string>
-												<string>{0.35200403225806454, 0.064520161290322564}</string>
-												<string>{0.35200403225806454, 0.064520161290322564}</string>
-												<string>{0.46753629032258082, 0.064520161290322564}</string>
-												<string>{0.46753629032258082, 0.064520161290322564}</string>
-												<string>{0.48265322580645176, 0.064520161290322564}</string>
-												<string>{0.49413709677419371, 0.078243951612903317}</string>
-												<string>{0.49134072580645183, 0.093100806451612894}</string>
-												<string>{0.44771572580645169, 0.32475000000000009}</string>
-												<string>{0.24432862903225816, 0.50000000000000011}</string>
-												<string>{0, 0.50000000000000011}</string>
-												<string>{-0.13396774193548389, 0.50000000000000011}</string>
-												<string>{-0.25562701612903233, 0.44730645161290328}</string>
-												<string>{-0.34539314516129038, 0.36152217741935488}</string>
-												<string>{-0.34539314516129038, 0.36152217741935488}</string>
-												<string>{-0.41739919354838717, 0.43352822580645178}</string>
-												<string>{-0.41739919354838717, 0.43352822580645178}</string>
-												<string>{-0.44788104838709686, 0.46401008064516136}</string>
-												<string>{-0.50000000000000011, 0.44242137096774203}</string>
-												<string>{-0.50000000000000011, 0.39931250000000018}</string>
-												<string>{-0.50000000000000011, 0.39931250000000018}</string>
-												<string>{-0.50000000000000011, 0.12903225806451613}</string>
-												<string>{-0.50000000000000011, 0.12903225806451613}</string>
-												<string>{-0.50000000000000011, 0.10230846774193547}</string>
-												<string>{-0.4783366935483872, 0.08064516129032262}</string>
-											</array>
-										</array>
-										<key>UnitPoints</key>
-										<array>
-											<string>{0.2312903225806453, -0.24741935483870975}</string>
-											<string>{0.16826209677419368, -0.30643548387096781}</string>
-											<string>{0.08646774193548401, -0.33878629032258067}</string>
-											<string>{-0.00030645161290321354, -0.33870967741935487}</string>
-											<string>{-0.15647177419354841, -0.33857258064516138}</string>
-											<string>{-0.29129032258064519, -0.23149596774193554}</string>
-											<string>{-0.32851411290322585, -0.082963709677419339}</string>
-											<string>{-0.33122379032258065, -0.072151209677419337}</string>
-											<string>{-0.3408568548387097, -0.064516129032258007}</string>
-											<string>{-0.35200403225806454, -0.064516129032258007}</string>
-											<string>{-0.35200403225806454, -0.064516129032258007}</string>
-											<string>{-0.46753427419354848, -0.064516129032258007}</string>
-											<string>{-0.46753427419354848, -0.064516129032258007}</string>
-											<string>{-0.48265120967741942, -0.064516129032258007}</string>
-											<string>{-0.49413508064516137, -0.07823991935483865}</string>
-											<string>{-0.49133870967741944, -0.093096774193548337}</string>
-											<string>{-0.44771572580645169, -0.32475000000000004}</string>
-											<string>{-0.2443286290322581, -0.50000000000000011}</string>
-											<string>{0, -0.50000000000000011}</string>
-											<string>{0.13396774193548389, -0.50000000000000011}</string>
-											<string>{0.25562701612903227, -0.44730645161290333}</string>
-											<string>{0.34539314516129038, -0.36152217741935488}</string>
-											<string>{0.34539314516129038, -0.36152217741935488}</string>
-											<string>{0.41739919354838728, -0.43352822580645167}</string>
-											<string>{0.41739919354838728, -0.43352822580645167}</string>
-											<string>{0.44788104838709686, -0.46401008064516136}</string>
-											<string>{0.50000000000000011, -0.44242137096774203}</string>
-											<string>{0.50000000000000011, -0.39931250000000007}</string>
-											<string>{0.50000000000000011, -0.39931250000000007}</string>
-											<string>{0.50000000000000011, -0.12903225806451613}</string>
-											<string>{0.50000000000000011, -0.12903225806451613}</string>
-											<string>{0.50000000000000011, -0.10230846774193553}</string>
-											<string>{0.47833669354838715, -0.08064516129032262}</string>
-											<string>{0.45161290322580649, -0.08064516129032262}</string>
-											<string>{0.45161290322580649, -0.08064516129032262}</string>
-											<string>{0.18133266129032266, -0.08064516129032262}</string>
-											<string>{0.18133266129032266, -0.08064516129032262}</string>
-											<string>{0.1382237903225807, -0.08064516129032262}</string>
-											<string>{0.11663508064516126, -0.13276411290322582}</string>
-											<string>{0.14711693548387106, -0.16324798387096778}</string>
-											<string>{0.14711693548387106, -0.16324798387096778}</string>
-											<string>{0.2312903225806453, -0.24741935483870975}</string>
-										</array>
-									</dict>
-									<key>Style</key>
-									<dict>
-										<key>fill</key>
-										<dict>
-											<key>Color</key>
-											<dict>
-												<key>b</key>
-												<real>0.0</real>
-												<key>g</key>
-												<real>0.0</real>
-												<key>r</key>
-												<real>0.0</real>
-												<key>space</key>
-												<string>srgb</string>
-											</dict>
-										</dict>
-										<key>shadow</key>
-										<dict>
-											<key>Draws</key>
-											<string>NO</string>
-										</dict>
-										<key>stroke</key>
-										<dict>
-											<key>Draws</key>
-											<string>NO</string>
-											<key>Width</key>
-											<real>0.024193548387096774</real>
-										</dict>
-									</dict>
-								</dict>
-								<dict>
-									<key>Bounds</key>
-									<string>{{270, 108}, {90, 36}}</string>
-									<key>Class</key>
-									<string>ShapedGraphic</string>
-									<key>FontInfo</key>
-									<dict>
-										<key>Color</key>
-										<dict>
-											<key>space</key>
-											<string>gg22</string>
-											<key>w</key>
-											<string>0</string>
-										</dict>
-										<key>Font</key>
-										<string>KievitOT-Bold</string>
-										<key>Size</key>
-										<real>8</real>
-									</dict>
-									<key>ID</key>
-									<integer>826</integer>
-									<key>Magnets</key>
-									<array>
-										<string>{0, 1}</string>
-										<string>{0, -1}</string>
-										<string>{1, 0}</string>
-										<string>{-1, 0}</string>
-									</array>
-									<key>Style</key>
-									<dict>
-										<key>shadow</key>
-										<dict>
-											<key>Draws</key>
-											<string>NO</string>
-										</dict>
-										<key>stroke</key>
-										<dict>
-											<key>Color</key>
-											<dict>
-												<key>space</key>
-												<string>gg22</string>
-												<key>w</key>
-												<real>0.0</real>
-											</dict>
-										</dict>
-									</dict>
-									<key>Text</key>
-									<dict>
-										<key>Align</key>
-										<integer>2</integer>
-										<key>Pad</key>
-										<real>4</real>
-										<key>Text</key>
-										<string>{\rtf1\ansi\ansicpg1252\cocoartf1561\cocoasubrtf600
-{\fonttbl\f0\fnil\fcharset0 KievitOT-Bold;}
-{\colortbl;\red255\green255\blue255;}
-{\*\expandedcolortbl;;}
-\pard\tx560\tx1120\tx1680\tx2240\tx2800\tx3360\tx3920\tx4480\tx5040\tx5600\tx6160\tx6720\pardirnatural\qr\partightenfactor0
-
-\f0\b\fs16 \AppleTypeServices\AppleTypeServicesF1376257 \cf0 dev sets JDK 11\
-in Jenkins build}</string>
-										<key>VerticalPad</key>
-										<real>2</real>
-									</dict>
-									<key>TextPlacement</key>
-									<integer>0</integer>
-								</dict>
-							</array>
-							<key>ID</key>
-							<integer>824</integer>
-							<key>Scaling</key>
-							<integer>-1</integer>
-							<key>Style</key>
-							<dict>
-								<key>fill</key>
-								<dict>
-									<key>Draws</key>
-									<string>NO</string>
-								</dict>
-								<key>shadow</key>
-								<dict>
-									<key>Draws</key>
-									<string>NO</string>
-								</dict>
-								<key>stroke</key>
-								<dict>
-									<key>Draws</key>
-									<string>NO</string>
-								</dict>
-							</dict>
-						</dict>
-					</array>
-					<key>ID</key>
-					<integer>909</integer>
 					<key>Scaling</key>
 					<integer>-1</integer>
 					<key>Style</key>
@@ -24434,18 +24457,18 @@ on Travis}</string>
 								<key>control1</key>
 								<string>{189, 162}</string>
 								<key>control2</key>
-								<string>{252, 153}</string>
+								<string>{252, 207}</string>
 								<key>element</key>
 								<string>CURVETO</string>
 								<key>point</key>
-								<string>{252, 198}</string>
+								<string>{252, 252}</string>
 							</dict>
 						</array>
 					</dict>
 					<key>Points</key>
 					<array>
 						<string>{189, 144}</string>
-						<string>{252, 198}</string>
+						<string>{252, 252}</string>
 					</array>
 					<key>Style</key>
 					<dict>
@@ -24529,24 +24552,24 @@ on Travis}</string>
 								<key>element</key>
 								<string>MOVETO</string>
 								<key>point</key>
-								<string>{441, 144}</string>
+								<string>{450, 198}</string>
 							</dict>
 							<dict>
 								<key>control1</key>
-								<string>{441, 171}</string>
+								<string>{450, 225}</string>
 								<key>control2</key>
-								<string>{252, 162}</string>
+								<string>{252, 216}</string>
 								<key>element</key>
 								<string>CURVETO</string>
 								<key>point</key>
-								<string>{252, 198}</string>
+								<string>{252, 252}</string>
 							</dict>
 						</array>
 					</dict>
 					<key>Points</key>
 					<array>
-						<string>{441, 144}</string>
-						<string>{252, 198}</string>
+						<string>{450, 198}</string>
+						<string>{252, 252}</string>
 					</array>
 					<key>Style</key>
 					<dict>
@@ -24636,18 +24659,18 @@ on Travis}</string>
 								<key>control1</key>
 								<string>{315, 162}</string>
 								<key>control2</key>
-								<string>{252, 153}</string>
+								<string>{252, 207}</string>
 								<key>element</key>
 								<string>CURVETO</string>
 								<key>point</key>
-								<string>{252, 198}</string>
+								<string>{252, 252}</string>
 							</dict>
 						</array>
 					</dict>
 					<key>Points</key>
 					<array>
 						<string>{315, 144}</string>
-						<string>{252, 198}</string>
+						<string>{252, 252}</string>
 					</array>
 					<key>Style</key>
 					<dict>
@@ -24731,24 +24754,24 @@ on Travis}</string>
 								<key>element</key>
 								<string>MOVETO</string>
 								<key>point</key>
-								<string>{252, 234}</string>
+								<string>{252, 288}</string>
 							</dict>
 							<dict>
 								<key>control1</key>
-								<string>{252, 270}</string>
+								<string>{252, 324}</string>
 								<key>control2</key>
-								<string>{351, 234}</string>
+								<string>{378, 288}</string>
 								<key>element</key>
 								<string>CURVETO</string>
 								<key>point</key>
-								<string>{351, 270}</string>
+								<string>{378, 324}</string>
 							</dict>
 						</array>
 					</dict>
 					<key>Points</key>
 					<array>
-						<string>{252, 234}</string>
-						<string>{351, 270}</string>
+						<string>{252, 288}</string>
+						<string>{378, 324}</string>
 					</array>
 					<key>Style</key>
 					<dict>
@@ -24832,24 +24855,24 @@ on Travis}</string>
 								<key>element</key>
 								<string>MOVETO</string>
 								<key>point</key>
-								<string>{351, 306}</string>
+								<string>{378, 360}</string>
 							</dict>
 							<dict>
 								<key>control1</key>
-								<string>{351, 342}</string>
+								<string>{378, 396}</string>
 								<key>control2</key>
-								<string>{441, 306}</string>
+								<string>{504, 360}</string>
 								<key>element</key>
 								<string>CURVETO</string>
 								<key>point</key>
-								<string>{441, 342}</string>
+								<string>{504, 396}</string>
 							</dict>
 						</array>
 					</dict>
 					<key>Points</key>
 					<array>
-						<string>{351, 306}</string>
-						<string>{441, 342}</string>
+						<string>{378, 360}</string>
+						<string>{504, 396}</string>
 					</array>
 					<key>Style</key>
 					<dict>
@@ -24933,24 +24956,24 @@ on Travis}</string>
 								<key>element</key>
 								<string>MOVETO</string>
 								<key>point</key>
-								<string>{252, 378}</string>
+								<string>{252, 504}</string>
 							</dict>
 							<dict>
 								<key>control1</key>
-								<string>{252, 414}</string>
+								<string>{252, 540}</string>
 								<key>control2</key>
-								<string>{441, 414}</string>
+								<string>{378, 504}</string>
 								<key>element</key>
 								<string>CURVETO</string>
 								<key>point</key>
-								<string>{441, 450}</string>
+								<string>{378, 540}</string>
 							</dict>
 						</array>
 					</dict>
 					<key>Points</key>
 					<array>
-						<string>{252, 378}</string>
-						<string>{441, 450}</string>
+						<string>{252, 504}</string>
+						<string>{378, 540}</string>
 					</array>
 					<key>Style</key>
 					<dict>
@@ -25034,24 +25057,24 @@ on Travis}</string>
 								<key>element</key>
 								<string>MOVETO</string>
 								<key>point</key>
-								<string>{252, 450}</string>
+								<string>{252, 576}</string>
 							</dict>
 							<dict>
 								<key>control1</key>
-								<string>{252, 486}</string>
+								<string>{252, 612}</string>
 								<key>control2</key>
-								<string>{189, 468}</string>
+								<string>{189, 576}</string>
 								<key>element</key>
 								<string>CURVETO</string>
 								<key>point</key>
-								<string>{189, 504}</string>
+								<string>{189, 612}</string>
 							</dict>
 						</array>
 					</dict>
 					<key>Points</key>
 					<array>
-						<string>{252, 450}</string>
-						<string>{189, 504}</string>
+						<string>{252, 576}</string>
+						<string>{189, 612}</string>
 					</array>
 					<key>Style</key>
 					<dict>
@@ -25133,24 +25156,24 @@ on Travis}</string>
 								<key>element</key>
 								<string>MOVETO</string>
 								<key>point</key>
-								<string>{441, 144}</string>
+								<string>{450, 198}</string>
 							</dict>
 							<dict>
 								<key>control1</key>
-								<string>{441, 186}</string>
+								<string>{450, 240}</string>
 								<key>control2</key>
-								<string>{441, 300}</string>
+								<string>{504, 354}</string>
 								<key>element</key>
 								<string>CURVETO</string>
 								<key>point</key>
-								<string>{441, 342}</string>
+								<string>{504, 396}</string>
 							</dict>
 						</array>
 					</dict>
 					<key>Points</key>
 					<array>
-						<string>{441, 144}</string>
-						<string>{441, 342}</string>
+						<string>{450, 198}</string>
+						<string>{504, 396}</string>
 					</array>
 					<key>Style</key>
 					<dict>
@@ -25232,24 +25255,24 @@ on Travis}</string>
 								<key>element</key>
 								<string>MOVETO</string>
 								<key>point</key>
-								<string>{252, 378}</string>
+								<string>{252, 504}</string>
 							</dict>
 							<dict>
 								<key>control1</key>
-								<string>{252, 402}</string>
+								<string>{252, 528}</string>
 								<key>control2</key>
-								<string>{252, 390}</string>
+								<string>{252, 516}</string>
 								<key>element</key>
 								<string>CURVETO</string>
 								<key>point</key>
-								<string>{252, 414}</string>
+								<string>{252, 540}</string>
 							</dict>
 						</array>
 					</dict>
 					<key>Points</key>
 					<array>
-						<string>{252, 378}</string>
-						<string>{252, 414}</string>
+						<string>{252, 504}</string>
+						<string>{252, 540}</string>
 					</array>
 					<key>Style</key>
 					<dict>
@@ -25329,24 +25352,24 @@ on Travis}</string>
 								<key>element</key>
 								<string>MOVETO</string>
 								<key>point</key>
-								<string>{441, 486}</string>
+								<string>{378, 576}</string>
 							</dict>
 							<dict>
 								<key>control1</key>
-								<string>{441, 492}</string>
+								<string>{378, 582}</string>
 								<key>control2</key>
-								<string>{441, 498}</string>
+								<string>{378, 606}</string>
 								<key>element</key>
 								<string>CURVETO</string>
 								<key>point</key>
-								<string>{441, 504}</string>
+								<string>{378, 612}</string>
 							</dict>
 						</array>
 					</dict>
 					<key>Points</key>
 					<array>
-						<string>{441, 486}</string>
-						<string>{441, 504}</string>
+						<string>{378, 576}</string>
+						<string>{378, 612}</string>
 					</array>
 					<key>Style</key>
 					<dict>
@@ -25394,7 +25417,7 @@ on Travis}</string>
 					<string>LineGraphic</string>
 					<key>ControlPoints</key>
 					<array>
-						<string>{0, 24}</string>
+						<string>{0, 180}</string>
 						<string>{-0, -24}</string>
 					</array>
 					<key>FontInfo</key>
@@ -25414,7 +25437,9 @@ on Travis}</string>
 					<key>Head</key>
 					<dict>
 						<key>ID</key>
-						<integer>811</integer>
+						<integer>814</integer>
+						<key>Info</key>
+						<integer>2</integer>
 					</dict>
 					<key>ID</key>
 					<integer>763</integer>
@@ -25426,24 +25451,24 @@ on Travis}</string>
 								<key>element</key>
 								<string>MOVETO</string>
 								<key>point</key>
-								<string>{441, 378}</string>
+								<string>{504, 432}</string>
 							</dict>
 							<dict>
 								<key>control1</key>
-								<string>{441, 402}</string>
+								<string>{504, 612}</string>
 								<key>control2</key>
-								<string>{441, 426}</string>
+								<string>{378, 588}</string>
 								<key>element</key>
 								<string>CURVETO</string>
 								<key>point</key>
-								<string>{441, 450}</string>
+								<string>{378, 612}</string>
 							</dict>
 						</array>
 					</dict>
 					<key>Points</key>
 					<array>
-						<string>{441, 378}</string>
-						<string>{441, 450}</string>
+						<string>{504, 432}</string>
+						<string>{378, 612}</string>
 					</array>
 					<key>Style</key>
 					<dict>
@@ -25568,7 +25593,7 @@ on Travis}</string>
 					<array>
 						<dict>
 							<key>Bounds</key>
-							<string>{{540, 27}, {58, 12}}</string>
+							<string>{{477, 27}, {58, 12}}</string>
 							<key>Class</key>
 							<string>ShapedGraphic</string>
 							<key>FontInfo</key>
@@ -25650,7 +25675,7 @@ on Travis}</string>
 							<array>
 								<dict>
 									<key>Bounds</key>
-									<string>{{542.00000000000023, 121}, {8.0000482274150215, 5.1111332575480137}}</string>
+									<string>{{479.00000000000023, 121}, {8.0000482274150215, 5.1111332575480137}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -25781,7 +25806,7 @@ on Travis}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{554, 119}, {58, 8}}</string>
+									<string>{{491, 119}, {58, 8}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -25860,7 +25885,7 @@ on Travis}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{540, 117}, {72, 12}}</string>
+									<string>{{477, 117}, {72, 12}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -25954,7 +25979,7 @@ on Travis}</string>
 							<array>
 								<dict>
 									<key>Bounds</key>
-									<string>{{554, 44}, {58, 8}}</string>
+									<string>{{491, 44}, {58, 8}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -26033,7 +26058,7 @@ on Travis}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{542, 45}, {7.9999766732705258, 6.3990001678466797}}</string>
+									<string>{{479, 45}, {7.9999766732705258, 6.3990001678466797}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -26197,7 +26222,7 @@ on Travis}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{540, 42}, {72, 12}}</string>
+									<string>{{477, 42}, {72, 12}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -26291,7 +26316,7 @@ on Travis}</string>
 							<array>
 								<dict>
 									<key>Bounds</key>
-									<string>{{554, 59}, {58, 8}}</string>
+									<string>{{491, 59}, {58, 8}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -26370,7 +26395,7 @@ on Travis}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{542.00000000000023, 59}, {8.0000005683901669, 8}}</string>
+									<string>{{479.00000000000023, 59}, {8.0000005683901669, 8}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -26478,7 +26503,7 @@ on Travis}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{540, 57}, {72, 12}}</string>
+									<string>{{477, 57}, {72, 12}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -26572,7 +26597,7 @@ on Travis}</string>
 							<array>
 								<dict>
 									<key>Bounds</key>
-									<string>{{554, 89}, {58, 8}}</string>
+									<string>{{491, 89}, {58, 8}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -26651,7 +26676,7 @@ on Travis}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{542, 89}, {8, 8}}</string>
+									<string>{{479, 89}, {8, 8}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -26801,7 +26826,7 @@ on Travis}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{540, 87}, {72, 12}}</string>
+									<string>{{477, 87}, {72, 12}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -26895,7 +26920,7 @@ on Travis}</string>
 							<array>
 								<dict>
 									<key>Bounds</key>
-									<string>{{541.99999427423484, 74}, {8.0000057257649928, 8.0000000000000018}}</string>
+									<string>{{478.99999427423484, 74}, {8.0000057257649928, 8.0000000000000018}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -27018,7 +27043,7 @@ on Travis}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{554, 74}, {58, 8}}</string>
+									<string>{{491, 74}, {58, 8}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -27097,7 +27122,7 @@ on Travis}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{540, 72}, {72, 12}}</string>
+									<string>{{477, 72}, {72, 12}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -27191,7 +27216,7 @@ on Travis}</string>
 							<array>
 								<dict>
 									<key>Bounds</key>
-									<string>{{554, 104}, {58, 8}}</string>
+									<string>{{491, 104}, {58, 8}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -27270,7 +27295,7 @@ on Travis}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{544, 104}, {6, 8}}</string>
+									<string>{{481, 104}, {6, 8}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -27442,7 +27467,7 @@ on Travis}</string>
 								</dict>
 								<dict>
 									<key>Bounds</key>
-									<string>{{540, 102}, {72, 12}}</string>
+									<string>{{477, 102}, {72, 12}}</string>
 									<key>Class</key>
 									<string>ShapedGraphic</string>
 									<key>FontInfo</key>
@@ -27592,24 +27617,24 @@ on Travis}</string>
 								<key>element</key>
 								<string>MOVETO</string>
 								<key>point</key>
-								<string>{252, 234}</string>
+								<string>{252, 288}</string>
 							</dict>
 							<dict>
 								<key>control1</key>
-								<string>{252, 240}</string>
+								<string>{252, 294}</string>
 								<key>control2</key>
-								<string>{252, 336}</string>
+								<string>{252, 462}</string>
 								<key>element</key>
 								<string>CURVETO</string>
 								<key>point</key>
-								<string>{252, 342}</string>
+								<string>{252, 468}</string>
 							</dict>
 						</array>
 					</dict>
 					<key>Points</key>
 					<array>
-						<string>{252, 234}</string>
-						<string>{252, 342}</string>
+						<string>{252, 288}</string>
+						<string>{252, 468}</string>
 					</array>
 					<key>Style</key>
 					<dict>
@@ -28031,10 +28056,10 @@ on Travis}</string>
 		<key>Sidebar_Tab</key>
 		<integer>0</integer>
 		<key>VisibleRegion</key>
-		<string>{{-117.72698412698412, -34.25}, {991.50000000000011, 622.5}}</string>
+		<string>{{-117.75, 53.75}, {991.5, 622.5}}</string>
 		<key>WindowInfo_InspectorTab</key>
 		<array>
-			<string>com.omnigroup.OmniGraffle.inspectorGroup.object</string>
+			<string>com.omnigroup.OmniGraffle.inspectorGroup.canvas</string>
 		</array>
 		<key>ZoomValues</key>
 		<array>
