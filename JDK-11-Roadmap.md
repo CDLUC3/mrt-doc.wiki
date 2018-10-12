@@ -109,5 +109,5 @@ will be repeated as we work through the process.)
 17. Developer or ops checks build number against Jenkins config to get compiler version, language
     level etc, confirming we're not only running on Java 11, but built on Java 11; the Java 11 migration
     for this service is officially done.
-18. &#127881;&#127882;&#127880;&#127867;&#127829;&#127874;&#127870;&#129347;&#8252;&#65039;
+18. &#127881;&#127882;&#127880;&#127867;&#127829;&#127874;&#127870;&#129347;:bangbang:
 
