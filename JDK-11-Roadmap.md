@@ -25,6 +25,8 @@
      - use Travis to upload the upstream build artifacts to
        [S3](https://docs.travis-ci.com/user/uploading-artifacts/), and
        modifying the Travis build to pull those artifacts into its local `~/.m2`
+     - just putting our (public) artifacts on [Maven Central](https://maven.apache.org/repository/guide-central-repository-upload.html)
+       and/or [Bintray](https://jfrog.com/knowledge-base/how-do-i-upload-my-stuff-to-bintray/)
    - private config repos present a similar problem (probably also solvable
      with Travis encrypted values in one way or another)
 4. Travis builds current (Java 8) source with JDK 11 compiler
