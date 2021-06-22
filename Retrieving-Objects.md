@@ -1,8 +1,8 @@
+## User Interface
+
 If you used the Merritt metadata options to provide a title, creator, date or local identifier, you will be able to search within the collection for any of those terms. Terms typed in the search box will be found in any of these fields, as well as in the primary identifier assigned by Merritt.
 
 The **Display Object** screen shows the complete metadata provided by the curator as well as system-generated metadata such as primary identifier, file size, date added (created) and date last modified.
-
--- Screen shot --
 
 If there are multiple versions of an object, information about the most recent version will display on the **Display Object** page.
 
@@ -14,8 +14,77 @@ The **Download Object** button on the **Display Object** page will download a .z
 
 The **Display Version** screen provides links to each component file you supplied for the object, along with system-derived metadata.
 
--- Screen shot --
-
 The **Display Version** screen also provides access to the files that Merritt generates to facilitate object management.
 
 The **Download Version** button will provide you with a .zip file of the version you are viewing. The download will include the system files Merritt generated.
+
+## Programmatic Retrieval of Merritt Objects
+
+Merritt Object/Version download requests are handled by creating a [presigned URL](https://docs.aws.amazon.com/AmazonS3/latest/userguide/ShareObjectPreSignedURL.html) to an assembled container in cloud storage.  
+
+The Object/version retrieval buttons in the Merritt User Interface make use of this retrieval mechanism.
+
+Presigned URL's have an expiration time.  Once the expiration time has passed, a new presigned URL will need to be generated for access. Assembled objects and versions have a finite existence in Merritt.  These objects/versions need to be reassembed for subsequent requests.
+
+## Object assembly request
+```
+GET https://merritt.cdlib.org/api/assemble-obj/{ObjectArk}
+  {ObjectArk} - Url-encoded representation of the Object Ark containing the file to be retrieved
+  {ObjectVersion} - Version number containing the file to be retrieved
+
+```
+
+## Version assembly request
+```
+GET https://merritt.cdlib.org/api/assemble-obj/{ObjectArk}/{ObjectVersion}
+  {ObjectArk} - Url-encoded representation of the Object Ark containing the file to be retrieved
+  {ObjectVersion} - Version number containing the file to be retrieved
+```
+
+## Assembly response
+
+The response contains a **token** that will be utilized to retrieve an object once it has been assembled.  The **anticipated-availability-time** suggests when the user should attempt to retrieve the assembled object (base on object size and server capacity).
+
+```
+Response Status: 200
+{
+  status: 200,
+  token: 'uuid',
+  cloud-content-byte: 12345,
+  anticipated-availability-time: '2019-11-05T08:15:30-08:00',
+  message: 'Request queued, use token to check status'
+}
+```
+
+## Retrieve Assembled Object/Version Request
+
+```
+GET https://merritt.cdlib.org/api/presign-obj-by-token/{token}
+  {token} - returned by the assembly request
+```
+
+## Retrieve Assembled Object/Version Response
+
+The following responses may be returned from this request: 200, 202, 410
+### Response 200: Assembled Object is Available
+
+The **url** field contains a presigned url that can be used to retrieve the assembled object.  This presigned url is valid for a limited time.
+
+```
+Response Status: 200
+{
+  status: 200,
+  message: "Payload contains token info",
+  token: 'uuid',
+  cloud-content-byte: 12345,
+  url: _presigned url_
+}
+```
+
+### Response 200: Assembled Object is Not Ready
+
+Try the _Retrieve Assembled Object/Version Request_ request again in a few seconds.  If this response occurs frequently, increase the time between requests.
+
+### Response 410: Assembed Object has Expired
+
+The assembed object is no longer available.  You will need to repeat the _Object/Version assembly request_.

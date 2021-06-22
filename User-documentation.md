@@ -1,6 +1,7 @@
 * [[About Merritt|About Merritt]]
 * [[Frequently Asked Questions|FAQ]]
 * [[Adding Objects|Adding Objects]]
+* [[Retrieving Files|Retrieving Files]]
 * [[Retrieving Objects|Retrieving Objects]]
 * [[Merritt and metadata|Metadata]]
 * [[Using a manifest|Manifests]]
