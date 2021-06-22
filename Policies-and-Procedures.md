@@ -59,7 +59,7 @@ By contributing to Merritt or Dryad, content owners and curators are acknowledgi
 
 Merritt and Dryad are not appropriate repositories for managing content including clinical or personally identifiable information (PII) whose disclosure would constitute a violation of HIPAA/HITECH, FERPA, or other similar statutory, regulatory, or ethical regimes. Content containing PII must be redacted or anonymized prior to submission to Merritt or Dryad.
 
-Merritt and Dryad are operated on a partial cost-recovery basis, as described in the Pricing section below. Content that is not paid for on a timely basis will be considered abandoned and may be subject to being de-accessioned.
+Merritt operates on a partial cost-recovery basis, as described in the Pricing section below. Content that is not paid for on a timely basis will be considered abandoned and may be subject to being de-accessioned.
 
 Contributors may request a bulk export of their content, for which CDL may impose a one-time fee to cover the reasonable costs of the export.
 
