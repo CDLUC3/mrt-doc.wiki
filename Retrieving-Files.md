@@ -4,7 +4,7 @@ File retrieval links in the Merritt User Interface make use of this retrieval me
 
 Presigned URL's have an expiration time.  Once the expiration time has passed, a new presigned URL will need to be generated for access.
 
-## File $etrieval request
+## File Retrieval request
 ```
 GET https://merritt.cdlib.org/api/presign-file/{ObjectArk}/{ObjectVersion}/{FilePath}
 ```
@@ -18,16 +18,10 @@ GET https://merritt.cdlib.org/api/presign-file/{ObjectArk}/{ObjectVersion}/{File
 - __contentDisposition=attachement (optional)__
   - This flag controls whether to display the retrieved file in the browser or download the file as an attachment.
 
-
 ## File retrieval response
 
-### Response Status
-```
-Response Status: 303
-```
-
-### Response Headers
+The request should return a 303 or 200 response.
+### Response Status 303, Redirect user to presigned URL
 The value of the __location__ response header can be used to redirect the user to the presigned url to access the file.
-```
-location: presigned url that will retrieve a copy of the file directly from cloud storage
-```
+
+### Response Status 200, Presigned URL in response payload
