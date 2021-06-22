@@ -8,6 +8,6 @@ integration point Merritt Express uses a stripped-down architecture that
 bypasses the UI and Storage services to stream content directly from Amazon
 S3 or SDSC.
 
-(click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-express-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/Merritt-Express.pdf))
+(click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-express-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/Merritt-Express.pdf))
 
-[![Merritt Express](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-express-1440.png)](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-express-1440.png)
+[![Merritt Express](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-express-1440.png)](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-express-1440.png)

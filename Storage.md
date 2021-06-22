@@ -10,7 +10,7 @@ Supercomputer Center](http://www.sdsc.edu/), and (for
 
 ## Diagram
 
-(click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-storage-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/Merritt-Storage.pdf))
+(click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-storage-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/Merritt-Storage.pdf))
 
-[![Merritt Storage](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-storage-1440.png)](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-storage-1440.png)
+[![Merritt Storage](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-storage-1440.png)](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-storage-1440.png)
 

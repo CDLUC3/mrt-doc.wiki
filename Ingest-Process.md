@@ -59,6 +59,6 @@ storage (15), and then uploaded to the secondary node (16).
 
 ## Diagram
 
-(click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-ingest-process-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/Merritt-Ingest-Process.pdf))
+(click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-ingest-process-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/Merritt-Ingest-Process.pdf))
 
-[![Merritt Ingest Process](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-ingest-process-1440.png)](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-ingest-process-1440.png)
+[![Merritt Ingest Process](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-ingest-process-1440.png)](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-ingest-process-1440.png)

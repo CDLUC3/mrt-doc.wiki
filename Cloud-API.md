@@ -11,7 +11,7 @@ cloud object store.
 
 ## Diagram
 
-(click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-cloud-api-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/Merritt-Cloud-API.pdf))
+(click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-cloud-api-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/Merritt-Cloud-API.pdf))
 
-[![Merritt Cloud-Api](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-cloud-api-1440.png)](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-cloud-api-1440.png)
+[![Merritt Cloud-Api](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-cloud-api-1440.png)](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-cloud-api-1440.png)
 

@@ -43,6 +43,6 @@ updated audit status to the database.
 
 ## Diagram
 
-(click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-dataflow-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/Merritt-Dataflow.pdf))
+(click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-dataflow-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/Merritt-Dataflow.pdf))
 
-[![Merritt Dataflow](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-dataflow-1440.png)](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-dataflow-1440.png)
+[![Merritt Dataflow](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-dataflow-1440.png)](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-dataflow-1440.png)

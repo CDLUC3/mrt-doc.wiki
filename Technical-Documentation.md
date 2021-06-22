@@ -8,7 +8,7 @@
 - [Ingest (pdf)](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm55t8dtz/0/producer%2FMerritt-ingest-service-latest.pdf) (v 1.0.0 2016-10-25) 
 - [Inventory (pdf)](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm50p5vt8/0/producer%2FMerritt-inventory-latest.pdf) (v 1.0.0 2012-11-27)
 - [Storage (pdf)](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm54f6mfn/0/producer%2FMerritt-storage-service-latest.pdf) (v 1.0.0 2013-02-04)
-- [Replication (pdf)](https://github.com/CDLUC3/mrt-doc/blob/master/doc/Merritt-replication-service-latest.pdf) (v 1.0 2018-03-05) 
+- [Replication (pdf)](https://github.com/CDLUC3/mrt-doc/blob/main/doc/Merritt-replication-service-latest.pdf) (v 1.0 2018-03-05) 
 
 ## Other documentation
 
@@ -16,7 +16,7 @@
 
 - LDAP-based access
   [(pdf)](https://merritt.cdlib.org/d/ark%3A%2F13030%252Fm5fb9x7k/0/producer%2FMerritt-LDAP-based-access-control-latest.pdf)
-  [(markdown)](https://github.com/CDLUC3/mrt-doc/blob/master/doc/Merritt_LDAP_Based_Access_Control.md)
+  [(markdown)](https://github.com/CDLUC3/mrt-doc/blob/main/doc/Merritt_LDAP_Based_Access_Control.md)
   [(google doc)](https://docs.google.com/document/d/1IqrnFf6SZPzlmdPLOUa3BPD-TP7qLgs1Tc_Sb3t2tVU/edit?usp=sharing)
   (v 0.9 2012-06-04)
 

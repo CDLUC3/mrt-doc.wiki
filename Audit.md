@@ -11,7 +11,7 @@ reported for investigation by Merritt administrators.
 
 ## Diagram
 
-(click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-audit-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/Merritt-Audit.pdf))
+(click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-audit-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/Merritt-Audit.pdf))
 
-[![Merritt Audit](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-audit-1440.png)](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-audit-1440.png)
+[![Merritt Audit](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-audit-1440.png)](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-audit-1440.png)
 

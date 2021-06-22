@@ -7,9 +7,9 @@ various files in the `producer` directory with the `mrt-` prefix, if
 present). The information in these files is used to populate the Inventory
 database.
 
-(click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-inventory-build-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/Merritt-Inventory-Build.pdf))
+(click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-inventory-build-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/Merritt-Inventory-Build.pdf))
 
-[![Merritt Inventory Build](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-inventory-build-1440.png)](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-inventory-build-1440.png)
+[![Merritt Inventory Build](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-inventory-build-1440.png)](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-inventory-build-1440.png)
 
 ## Relationships
 
@@ -31,8 +31,8 @@ Note that the Dublin Core and user metadata are stored as system files with
 the object along with its data files, but they are also cached in the database
 for quick access.
 
-(click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-inventory-relationships-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/Merritt-Inventory-Relationships.pdf))
+(click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-inventory-relationships-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/Merritt-Inventory-Relationships.pdf))
 
-[![Merritt Inventory Relationships](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-inventory-relationships-1440.png)](https://github.com/CDLUC3/mrt-doc/raw/master/img/diagrams/merritt-inventory-relationships-1440.png)
+[![Merritt Inventory Relationships](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-inventory-relationships-1440.png)](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-inventory-relationships-1440.png)
 
 
