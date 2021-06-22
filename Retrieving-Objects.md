@@ -29,17 +29,28 @@ Presigned URL's have an expiration time.  Once the expiration time has passed, a
 ## Object assembly request
 ```
 GET https://merritt.cdlib.org/api/assemble-obj/{ObjectArk}
-  {ObjectArk} - Url-encoded representation of the Object Ark containing the file to be retrieved
-  {ObjectVersion} - Version number containing the file to be retrieved
-
 ```
+- __{ObjectArk}__ - Url-encoded representation of the Object Ark containing the file to be retrieved
+
+### Optional Parameters
+- __format__: (zip|tar|targz) default is zip
+  - Container file format
+- __content__: (producer|full) default is full
+  - __full__ includes all Merritt system files. __producer__ only contains deposited content files.
 
 ## Version assembly request
 ```
 GET https://merritt.cdlib.org/api/assemble-obj/{ObjectArk}/{ObjectVersion}
-  {ObjectArk} - Url-encoded representation of the Object Ark containing the file to be retrieved
-  {ObjectVersion} - Version number containing the file to be retrieved
 ```
+- __{ObjectArk}__ - Url-encoded representation of the Object Ark containing the file to be retrieved
+- __{ObjectVersion}__ - Version number containing the file to be retrieved
+
+### Optional Parameters
+- __format__: (zip|tar|targz) default is zip
+  - Container file format
+- __content__: (producer|full) default is full
+  - __full__ includes all Merritt system files. __producer__ only contains deposited content files.
+
 
 ## Assembly response
 
@@ -63,10 +74,19 @@ GET https://merritt.cdlib.org/api/presign-obj-by-token/{token}
   {token} - returned by the assembly request
 ```
 
+### Optional Parameters
+- __no_redirect__
+  - if "true", the presigned url will be sent in a json payload rather than in a redirect header
+- __filename__
+  - name to assign to downloaded file
+
 ## Retrieve Assembled Object/Version Response
 
-The following responses may be returned from this request: 200, 202, 410
-### Response 200: Assembled Object is Available
+The following responses may be returned from this request: 303, 200, 202, 410
+
+### Response 303: Assembled Object is Available, location header contains presigned URL redirect
+
+### Response 200: Assembled Object is Available (no redirect)
 
 The **url** field contains a presigned url that can be used to retrieve the assembled object.  This presigned url is valid for a limited time.
 
