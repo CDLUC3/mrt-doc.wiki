@@ -148,7 +148,7 @@ The billing year is aligned with the University of California fiscal year, July 
 
 Merritt’s external partnerships are shown this diagram:
 
-[Merritt external partnerships](images/merritt_wasabi_mrt-doc.png)
+![Merritt external partnerships](images/merritt_wasabi_mrt-doc.png)
 
 Merritt uses CDL’s [EZID](http://ezid.cdlib.org) for assigning, managing,
 and resolving object ARK identifiers. Dash DOIs for datasets come from
