@@ -3,30 +3,28 @@ the [University of California](http://www.universityofcalifornia.edu/)
 community’s pursuit of scholarship and extend the University’s public
 service mission. The [Merritt curation
 repository](http://merritt.cdlib.org/) and its companion research data
-publication portal, [Dash](http://dash.cdlib.org/), are core CDL services
+publication portal, [Dryad](https://datadryad.org/), are core CDL services
 available for use by all members of the UC community for managing,
 preserving, publishing, and sharing the University’s valuable digital
-content.  While Dash gives the appearance of being a repository in its own
-right, it actually is just a thin overlay layer integrated with Merritt and
-providing alternative self-service interfaces and scholar-focused views of
-selected research data collections. All data managed in Dash is
+content.  While Dryad gives the appearance of being a standalone repository, it is instead directly integrate with Merritt. Dryad provides a self-service interface and scholar-focused views of
+selected research data collections. However, all data managed in Dryad is
 automatically preserved in Merritt.
 
-Merritt and Dash comply with the general CDL [terms of
+Merritt and Dryad comply with the general CDL [terms of
 service](http://www.cdlib.org/about/terms.html) as well as the following
 policy terms.
 
 ## Contact
 
-Merritt and Dash administrators may be contacted at <uc3@ucop.edu>, which
+Merritt and Dryad administrators may be contacted at <uc3@ucop.edu>, which
 automatically opens in a new issue in CDL's internal ticketing system.  To
 report an urgent problem, call the CDL [Help
 Line](http://www.cdlib.org/contact/report_problem.html) at (510) 987-0555.
 
 ## Availability
 
-Merritt and Dash are available on a nominal 24x7x52 basis.  The current
-status of Merritt and Dash availability can be found on the CDL [system
+Merritt and Dryad are available on a nominal 24x7x52 basis.  The current
+status of Merritt and Dryad availability can be found on the CDL [system
 status](http://www.cdlib.org/contact/system.html) page.
 
 Whenever possible, major service outages for purposes of preventative
@@ -41,171 +39,78 @@ without any service interruption.
 
 ## Privacy
 
-Merritt and Dash comply with the CDL's [privacy
-policy](http://www.cdlib.org/about/privacy.html), under which the privacy
+Merritt and Dryad comply with the CDL's [privacy
+policy](https://cdlib.org/about/policies-and-guidelines/privacy-policy/), under which the privacy
 of all users will be respected and protected in compliance with federal and
 state laws and [University of California
-Policies](http://www.ucop.edu/ucophome/policies/bfb/bfbrmp.html).
+Policies](https://policy.ucop.edu/policies-by-subject-area/index.html).
 
 ## Accessibility
 
 Merritt and Dash comply with UC's [accessibility
-policy](https://www.ucop.edu/electronic-accessibility/index.htmll)[](http://www.ucop.edu/electronic-accessibility/initiative/policy.html),
+policy](https://cdlib.org/about/policies-and-guidelines/accessibility/),
 which promotes an accessible IT environment at the University of California
 to help ensure that as broad a population as possible may access, benefit
 from, and contribute to the University’s electronic programs and services.
 
 ## Contributor Responsibilities
 
-By contributing to Merritt or Dash, content owners and curators are
-acknowledging that they have followed all applicable laws, regulations,
-policies, ethical concerns, and disciplinary best practices regarding the
-creation and acquisition of that content, including obligations regarding
-intellectual property rights, privacy, IRB review, and accepted norms of
-scholarly discourse, and that they assign to CDL the non-exclusive,
-perpetual, revocable right to save, copy, enhance, federate, create
-derivatives for purposes of long-term preservation, and provide access to
-contributed content, subject to curatorially-designated access controls.
- Contributors exhibiting inappropriate behavior will be subject to loss of
-user privileges.
+By contributing to Merritt or Dryad, content owners and curators are acknowledging that they have followed all applicable laws, regulations, policies, ethical concerns, and disciplinary best practices regarding the creation and acquisition of that content, including obligations regarding intellectual property rights, privacy, IRB review, and accepted norms of scholarly discourse, and that they assign to CDL the non-exclusive, perpetual, revocable right to save, copy, enhance, federate, create derivatives for purposes of long-term preservation, and provide access to contributed content, subject to curatorially-designated access controls. Contributors exhibiting inappropriate behavior will be subject to loss of user privileges.
 
-Merritt and Dash are not appropriate repositories for managing content
-including clinical or personally identifiable information (PII) whose
-disclosure would constitute a violation of HIPAA/HITECH, FERPA, or other
-similar statutory, regulatory, or ethical regimes.  Content containing PII
-must be redacted or anonymized prior to submission to Merritt or Dash.
+Merritt and Dryad are not appropriate repositories for managing content including clinical or personally identifiable information (PII) whose disclosure would constitute a violation of HIPAA/HITECH, FERPA, or other similar statutory, regulatory, or ethical regimes. Content containing PII must be redacted or anonymized prior to submission to Merritt or Dryad.
 
-Merritt and Dash are operated on a partial cost-recovery basis, as
-described in the Pricing section below.  Content that is not paid for on a
-timely basis will be considered abandoned and may be subject to being
-de-accessioned.
+Merritt and Dryad are operated on a partial cost-recovery basis, as described in the Pricing section below. Content that is not paid for on a timely basis will be considered abandoned and may be subject to being de-accessioned.
 
-Contributors may request a bulk export of their content, for which CDL may
-impose a one-time fee to cover the reasonable costs of the export.
+Contributors may request a bulk export of their content, for which CDL may impose a one-time fee to cover the reasonable costs of the export.
 
 ## User Responsibilities
 
-By using Merritt and Dash to search for, find, or retrieve managed content,
-users are acknowledging that they will follow all applicable laws,
-regulations, policies, ethical concerns, and disciplinary best practices
-regarding the use of that content, including obligations regarding
-intellectual property rights, privacy, and accepted norms of scholarly
-discourse.  The latter includes an obligation to provide complete citation
-to Merritt or Dash in any redistribution of the content or publications and
-presentations incorporating an analysis of or substantively based upon the
-content.  Users exhibiting inappropriate behavior will be subject to loss
-of user privileges.
+By using Merritt and Dryad to search for, find, or retrieve managed content, users are acknowledging that they will follow all applicable laws, regulations, policies, ethical concerns, and disciplinary best practices regarding the use of that content, including obligations regarding intellectual property rights, privacy, and accepted norms of scholarly discourse. The latter includes an obligation to provide complete citation to Merritt or Dryad in any redistribution of the content or publications and presentations incorporating an analysis of or substantively based upon the content. Users exhibiting inappropriate behavior will be subject to loss of user privileges.
 
 ## CDL Responsibilities
 
-The CDL accepts, manages, and provides access to digital content in in
-order to support the University's research, teaching, learning, and public
-service mission.  The CDL will not exploit managed content in
-profit-generating activity without express permission of its legal owners.
+The CDL accepts, manages, and provides access to digital content in in order to support the University’s research, teaching, learning, and public service mission. The CDL will not exploit managed content in profit-generating activity without express permission of its legal owners.
 
-The CDL makes reasonable efforts to provide managed content with the
-highest level of preservation assurance that is consistent with the form,
-structure, and packaging of the content, the degree to which that it is
-accompanied by authoritative and comprehensive metadata, the availability
-of appropriate tools, and other organizational priorities. Note that this
-implies a continuum of preservation outcomes dependent upon the nature of
-the content.  At a minimum, however, CDL is committed to providing
-bit-level preservation of all content.  CDL offers consultation and
-guidance on ways to acquire or create digital content in a manner that is
-most amenable to the highest level of future preservation service.
+The CDL makes reasonable efforts to provide managed content with the highest level of preservation assurance that is consistent with the form, structure, and packaging of the content, the degree to which that it is accompanied by authoritative and comprehensive metadata, the availability of appropriate tools, and other organizational priorities. Note that this implies a continuum of preservation outcomes dependent upon the nature of the content. At a minimum, however, CDL is committed to providing bit-level preservation of all content. CDL offers consultation and guidance on ways to acquire or create digital content in a manner that is most amenable to the highest level of future preservation service.
 
-Merritt maintains a complete change history of managed content as it may
-evolve over time.  The repository relies upon a primary preservation
-strategy of replication of content to geographically-dispersed sites and
-technological heterogeneity.  Merritt incorporates a process of continual
-verification of cryptographic message digests of all content replicas to
-detect and correct any bit-level damage.  The design, implementation, and
-operation of Merritt are consistent with the community-accepted standard
-ISO [14721](http://www.iso.org/iso/catalogue_detail.htm?csnumber=57284)
-Open Archive Information System (OAIS) [reference
-model](https://public.ccsds.org/pubs/650x0m2.pdf).
+Merritt maintains a complete change history of managed content as it may evolve over time. The repository relies upon a primary preservation strategy of replication of content to geographically-dispersed sites and technological heterogeneity. Merritt incorporates a process of continual verification of cryptographic message digests of all content replicas to detect and correct any bit-level damage. The design, implementation, and operation of Merritt are consistent with the community-accepted standard [ISO 14721](https://www.iso.org/standard/57284.html) Open Archive Information System (OAIS) reference model.
 
-Any changes to the Merritt fee structure will be provided to content owners
-at least 60 days prior to the effective date of the change.
+Any changes to the Merritt fee structure will be provided to content owners at least 60 days prior to the effective date of the change.
 
-Merritt and Dash rely on browser-based cookies to maintain online session
-information for streamlining the user experience of those systems.  All
-access log information and other personally-identifying evidence of use is
-collected and dispositioned in a manner consistent with the CDL [privacy
-policy](http://www.cdlib.org/about/privacy.html).
+Merritt and Dryad rely on browser-based cookies to maintain online session information for streamlining the user experience of those systems. All access log information and other personally-identifying evidence of use is collected and dispositioned in a manner consistent with the CDL privacy policy.
 
-In the event that CDL is unable or unwilling to continue operation of
-Merritt, it will make reasonable efforts to find another curatorial
-organization, within or outside the UC system, willing to take on custodial
-responsibility for all managed content.  If that is not possible, CDL will
-return all content to its contributors at no added expense.
+In the event that CDL is unable or unwilling to continue operation of Merritt, it will make reasonable efforts to find another curatorial organization, within or outside the UC system, willing to take on custodial responsibility for all managed content. If that is not possible, CDL will return all content to its contributors at no added expense.
 
 ## Format Guidelines
 
-Merritt and Dash will accept submissions in any genre, format, and package.
- CDL believes that the most significant impediment to the future use of
-managed content is not insufficiently-complete curation, but the lack of
-collection and management under an appropriate and proactive stewardship
-regime.   Consequently, Merritt and Dash have been designed and are
-operated so as to maximize opportunities for self-service deposit of
-digital content. Once under secure management, this content is susceptible
-to ongoing review and enrichment by campus-based curators, collection
-managers, and RDM specialists to maintain and increase its curatorial value
-and provide a higher level of assurance of its ongoing availability and
-usability.
+Merritt and Dryad will accept submissions in any genre, format, and package. CDL believes that the most significant impediment to the future use of managed content is not insufficiently-complete curation, but the lack of collection and management under an appropriate and proactive stewardship regime. Consequently, Merritt and Dryad have been designed and are operated so as to maximize opportunities for self-service deposit of digital content. Once under secure management, this content is susceptible to ongoing review and enrichment by campus-based curators, collection managers, and RDM specialists to maintain and increase its curatorial value and provide a higher level of assurance of its ongoing availability and usability.
 
-Dash data contributors are encouraged to follow the UK Data Service
-[recommendations on
-formats](https://www.ukdataservice.ac.uk/manage-data/format/recommended-formats)
-and the DataONE
-[recommendations](https://www.dataone.org/sites/all/documents/DataONE_BP_Primer_020212.pdf)
-regarding the form, structure, and description of data. CDL provides
-general [guidelines](https://www.cdlib.org/gateways/docs/GDO.pdf) for
-material contributed to Merritt.
+Dryad data contributors are encouraged to follow the UK Data Service
+[recommendations on formats](https://www.ukdataservice.ac.uk/manage-data/format/recommended-formats). CDL provides
+general [guidelines](https://www.cdlib.org/gateways/docs/GDO.pdf) for material contributed to Merritt.
 
 ## Persistent Identification and Citation
 
 All objects managed in Merritt are assigned unique, persistent Archival
 Resource Key ([ARK)](https://tools.ietf.org/html/draft-kunze-ark-18)
-identifiers using CDL’s [EZID](http://ezid.cdlib.org) service.  All Dash
+identifiers using CDL’s [EZID](http://ezid.cdlib.org) service.  All Dryad
 datasets and Merritt content in curatorially-designated collections also
-receive Digital Obect Identifiers (DOIs) from 
-[DataCite](http://www.cdlib.org/).  All Merritt and Dash object landing
+receive Digital Object Identifiers (DOIs) from 
+[DataCite](http://www.cdlib.org/).  All Merritt and Dryad object landing
 pages prominently display the object’s actionable persistent identifier(s)
-for use in citations.  Landing pages in Dash feature pre-formatted
+for use in citations.  Landing pages in Dryad feature pre-formatted
 citations conforming to the 2014 [FORCE11](https://www.force11.org/) [Joint
 Declaration on Data Citation
 Principles](https://www.force11.org/group/joint-declaration-data-citation-principles-final).
 
 ## Versioning
 
-Merritt and Dash are strongly versioned.  Any changes to data or metadata
-automatically results in the creation of a new version of the data object.
- Versioning relies on file-level backwards deltas to minimize duplicative
-file storage. Individual file-level components are never edited or
-replaced; new versions of files are added as components of the new dataset
-version.  All previous versions can be retrieved through the Merritt and
-Dash UI and API.
+Merritt and Dryad are strongly versioned. Any changes to data or metadata automatically results in the creation of a new version of the data object. Versioning relies on file-level backwards deltas to minimize duplicative file storage. Individual file-level components are never edited or replaced; new versions of files are added as components of the new dataset version. All previous versions can be retrieved through the Merritt and Dryad UI and API.
 
 ## Federation and Internet Search
 
-Content submitted to curatorially-designated collections may be federated
-with external systems and services to enhance long-term preservation and
-accessibility.  The Merritt collections underlying
-[ONE*Share*](https://oneshare.cdlib.org/), a public data repository for the
-earth and environmental sciences open for public submission by UC- or
-non-UC-affiliated researchers, are federated with the
-[DataONE](http://dataone.org/) network, an NSF-funded data grid promoting
-preservation of scientific data.  Descriptive metadata associated with
-datasets that have been assigned DOIs by Merritt or Dash is registered with
-[DataCite](http://www.datacite.org/), where it is indexed for [online
-search](http://search.datacite.org/).  The Dash research portal implements
-affirmative search engine optimization (SEO) techniques to ensure that
-managed content is indexed by well-known search engines, such as
-[Bing](http://www.bing.com/), [Google](http://www.google.com/), and
-[Yahoo](https://www.yahoo.com/), for enhanced opportunities for internet
-search and discovery.  Merritt is also open to indexing by these search
-engines.
+Content submitted to curatorially-designated collections may be federated with external systems and services to enhance long-term preservation and accessibility. Descriptive metadata associated with datasets that have been assigned DOIs by Merritt or Dryad is registered with
+[DataCite](http://www.datacite.org/), where it is indexed for [online search](http://search.datacite.org/). The Dryad research portal implements affirmative search engine optimization (SEO) techniques to ensure that managed content is indexed by well-known search engines, such as[Google](http://www.google.com/) and [Yahoo](https://www.yahoo.com/), for enhanced opportunities for internet search and discovery. Merritt is also open to indexing by these search engines.
 
 ## Submission Agreements and Licensing Terms
 
