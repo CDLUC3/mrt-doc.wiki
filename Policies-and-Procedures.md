@@ -114,7 +114,7 @@ Content submitted to curatorially-designated collections may be federated with e
 
 ## Submission Agreements and Licensing Terms
 
-Data submitted to Dash are associated with standard [Creative
+Data submitted to Dryad are associated with standard [Creative
 Commons](https://creativecommons.org/) [CC-BY](https://creativecommons.org/licenses/by/4.0/) licenses
 or [CC0](https://creativecommons.org/publicdomain/zero/1.0/) public domain
 dedications covering terms of access and acceptable use.  Material
@@ -130,38 +130,19 @@ restricted set of individuals, or unconstrained public access and use.
 
 ## Restricted Access During Peer Review
 
-Dash datasets underlying articles being peer-reviewed may be designated for
-access restrictions for up to a six month period.  During that time, no
-public data downloads are allowed, although certain minimal descriptive
-information - contributor(s), title, and date - will be presented on
-dataset landing page.
+Dryad datasets underlying articles being peer-reviewed may be designated for access restrictions for up to a six month period. During that time, no public data downloads are allowed, although certain minimal descriptive information — contributor(s), title, and date — will be presented on dataset landing page.
 
 ## Take-down Requests
 
 The procedures for responding to DMCA-compliant take-down requests are
 defined as part of the CDL's general [terms of
-service](http://www.cdlib.org/about/terms.html).
+service](https://cdlib.org/about/terms-conditions/).
 
 ## Pricing
 
-Merritt and Dash operate on a partial cost-recovery basis.  There is no
-service fee for their use , but CDL recoups its costs for provisioning
-preservation storage, which is typically billed at the campus level.  The
-current nominal pricing is $650/TB/year, but this is pro-rated to reflect
-actual daily storage usage.  Usage accounting is based on the sum total of
-byte-days of usage over the year, assessed at $0.00000000000178 per
-byte-day ($650/TB/year ÷ 1,000,000,000,000 bytes/TB ÷ 365
-days/year).  The reliance on byte-day accounting means that contributors do
-not need to be concerned about the timing of their deposits.  1 TB
-deposited on the first day of a billing year and saved for the entire year
-will accrue a cost of $650 (1 TB × 365 days × 1,000,000,000,000 bytes/TB
-× $0.00000000000178/byte-day).  That same 1 TB deposited on the last day
-of the billing year will cost only $1.78 (1 TB × 1 day ×
-1,000,000,000,000 bytes/TB × $0.00000000000178/byte-day).
+Merritt and Dryad operate on a partial cost-recovery basis. There is no service fee for their use , but CDL recoups its costs for provisioning preservation storage, which is typically billed at the campus level. The current nominal pricing is $150/TB/year, but this is pro-rated to reflect actual daily storage usage. Usage accounting is based on the sum total of byte-days of usage over the year, assessed at $0.000000000000411 per byte-day ($150/TB/year ÷ 1,000,000,000,000 bytes/TB ÷ 365 days/year). The reliance on byte-day accounting means that contributors do not need to be concerned about the timing of their deposits. 1 TB deposited on the first day of a billing year and saved for the entire year will accrue a cost of $150 (1 TB * 365 days * 1,000,000,000,000 bytes/TB * $0.000000000000411/byte-day). That same 1 TB deposited on the last day of the billing year will cost only $0.41 (1 TB * 1 day * 1,000,000,000,000 bytes/TB * $0.000000000000411/byte-day).
 
-The billing year is aligned with the University of California fiscal year,
-July through June.  Billing for the previous year's storage usage is billed
-early in the subsequent year, and is payable within 60 days of billing.
+The billing year is aligned with the University of California fiscal year, July through June. Billing for the previous year’s storage usage is billed early in the subsequent year, and is payable within 60 days of billing.
 
 ## Third-party Service Providers
 
@@ -175,86 +156,57 @@ and resolving object ARK identifiers. Dash DOIs for datasets come from
 membership organization, of which CDL is a founding member, for assigning,
 managing, and resolving DOIs.
 
-Merritt relies on third-party service providers for preservation storage.
+Merritt relies on external storage providers for primary and replication storage in its preservation system. **The content of all collections in Merritt benefits from three object copies, maintained across three different cloud storage providers. These copies are distributed across two geographic regions (US West Coast, and US East Coast) with differing disaster threats in order to mitigate risk.**
+
 Though external to the CDL, the [San Diego Supercomputer Center (SDSC)’s
-cloud storage](http://www.sdsc.edu/services/it/cloud.html) is internal to
+cloud storage](https://www.sdsc.edu/services/ci/universal_scale_storage.html) is internal to
 the University of California system. The service level agreement defining
 the terms of the contractual arrangements is available at:
 
-- [SDSC Cloud Storage service level agreement](files/SDSC-cloud-storage-SLA.pdf)
+- [SDSC Cloud Storage service level agreement](https://cdlib.org/wp-content/uploads/2020/10/SDSC_Service_Agreement_CDL_USS.pdf)
 
 SDSC’s cloud storage is routinely subject to scans by
 [Nessus](http://www.tenable.com/products/nessus-vulnerability-scanner), a
 professional auditing service that probes for vulnerabilities and malware.
 
-Merritt relies on the University of New Mexico (UNM) for preservation
-storage for ONEShare collections, providing open data sharing.  The
-memorandum of understanding defining the terms of the relationship between
-CDL and UNM is available at:
+Merritt also relies on two non-UC commercial service providers – Amazon Web Services (AWS) and Wasabi Hot Cloud Storage.
 
-- [UC3/UNM memorandum of understanding](files/UC3-UNM-ONEShare-MOU-v2.pdf)
-
-Merritt also relies on a non-UC commercial service provider, Amazon web
-services (AWS), for preservation storage, using
-[S3](https://aws.amazon.com/s3/) and
-[Glacier](https://aws.amazon.com/glacier/), database hosting, using
-[RDS](https://aws.amazon.com/rds/), and virtual server hosting, using
-[EC2](https://aws.amazon.com/ec2/). The service level agreements defining
-the terms of the contractual relationship between CDL and Amazon are
+[AWS S3](https://aws.amazon.com/s3/) and [Glacier](https://aws.amazon.com/glacier/), database hosting, using [RDS](https://aws.amazon.com/rds/), and virtual server hosting, using [EC2](https://aws.amazon.com/ec2/). All of these services are located on the West coast (Oregon). The service level agreements defining the terms of the contractual relationship between CDL and Amazon are
 available at:
 
 - [Amazon AWS customer agreement](https://aws.amazon.com/agreement/) 
 - [Amazon AWS S3/Glacier service level
     agreement ](https://aws.amazon.com/s3/sla/)
-- [Amazon AWS EC2 service level agreeme](https://aws.amazon.com/ec2/sla/)nt
+- [Amazon AWS EC2 service level agreement](https://aws.amazon.com/ec2/sla/)
 
 AWS [complies](https://aws.amazon.com/compliance/ with a number of regulatory and professional [IT standards and
-certification programs](files/AWS_Risk_and_Compliance_Whitepaper.pdf),
+certification programs](https://aws.amazon.com/compliance/),
 including CSA, FERPA, FISMA, HIPAA, ISO 9001, 27001, 27017, SOC 1, 2, 3,
 and others.
 
-Dash relies on [ORCID](http://www.orcid.org/), an international non-profit
+[Wasabi Hot Cloud Storage](https://wasabi.com/) is used as preservation storage for an additional object copy and is located on the East coast (Virginia). The customer agreement that defines the terms of the contractual relationship between the University of California Office of the President and Wasabi, and the Wasabi privacy policy are available here:
+
+- [Wasabi Technologies Customer Agreement](https://cdlib.org/wp-content/uploads/2020/10/Wasabi_Univ_of_CA_Customer_Agreement_17Jan2020_fully-executed.pdf)
+- [Wasabi Privacy Policy](https://wasabi.com/legal/privacy-policy/)
+
+Wasabi complies with number of regulatory and professional IT standards and certification programs including HIPAA, FERPA, SOC 2, ISO 27001 and PCI-DSS: [Wasabi Compliance](https://wasabi.com/compliance/)
+
+Typical collection storage configurations:
+- The Dryad collection – The primary object copy is stored in AWS S3, while the secondary copy is stored in SDSC Qumulo, and the third copy exists in Glacier.
+- The majority of all other Merritt collections – The primary object copy resides in SDSC Qumulo, while the secondary copy is stored with Wasabi, and the third copy exists in Glacier.
+
+Dryad relies on [ORCID](http://www.orcid.org/), an international non-profit
 membership organization, of which CDL is a member, for managing unique,
 persistent research identifiers, and Crossref's
 [Fundref](http://www.crossref.org/fundingdata/), for funding agency
 identifiers. The membership agreement defining the terms of the
 relationship between CDL and ORCID is available at:
 
-- [ORCID membership license
-    agreement](files/ORCID_Membership_Agreement_20151222.pdf)
+- [ORCID membership license agreement](files/ORCID_Membership_Agreement_20151222.pdf)
 
-Fundref data is available via an open public API requiring no prior
-contractual relationship.
-
-Curatorially-selected Merritt content, including all Dash managed datasets,
-are contributed to the [Digital Preservation Network
-(DPN)](http://dpn.org/), of which CDL is a founding member, where it is
-subject to additional replication to three geographically-dispersed and
-technologically heterogeneous repository nodes on the DPN network, selected
-from [Academic Preservation Trust (APT)](http://aptrust.org/);, [Duracloud
-Vault](http://duracloudvault.org/), [HathiTrust
-(HT)](https://www.hathitrust.org/), [Stanford Digital Repository
-(SDR)](https://library.stanford.edu/research/stanford-digital-repository),
-and [Texas Preservation Node (TPN)](https://www.tdl.org/dpn/). (All Merritt
-and Dash content is already subject to Merritt-managed replication to two
-independent storage locations as described in response to Requirement R7.)
-The membership agreement defining the terms of the relationship between CDL
-and DPN is available at:
-
-- [DPN 2018 deposit agreement](files/dpn_depositagreement__cdl_2018.pdf)
+The Funder Registry data are available as [CC0 Public Domain](https://creativecommons.org/publicdomain/zero/1.0/) via an open public API requiring no prior contractual relationship.
 
 ## Indemnification
 
-CDL makes no representations or warranties with respect to Merritt or Dash,
-and disclaims any liability arising out of their use. Neither the CDL nor
-Merritt or Dash users shall be liable for any indirect, special,
-incidental, punitive or consequential damages arising out of that use.
-Liability for direct damages is limited to the dollar amount of the fee
-paid for the service.  By making use of Merritt or Dash, users are
-indemnifying, defending, and holding harmless CDL, its officers, employees,
-and agents from and against any liability and damages, including any
-reasonable attorney’s fees, that arise from that use.  No limitation of
-liability set forth elsewhere in these terms applies to this
-indemnification; further, this indemnification shall survive the
-termination of these terms.
+CDL makes no representations or warranties with respect to Merritt or Dryad, and disclaims any liability arising out of their use. Neither the CDL nor Merritt or Dryad users shall be liable for any indirect, special, incidental, punitive or consequential damages arising out of that use. Liability for direct damages is limited to the dollar amount of the fee paid for the service. By making use of Merritt or Dryad, users are indemnifying, defending, and holding harmless CDL, its officers, employees, and agents from and against any liability and damages, including any reasonable attorney’s fees, that arise from that use. No limitation of liability set forth elsewhere in these terms applies to this indemnification; further, this indemnification shall survive the termination of these terms.
 
