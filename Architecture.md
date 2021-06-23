@@ -76,7 +76,7 @@ providing additional redundancy.)
 
 ## Diagram
 
-[Merritt Architecture](https://github.com/CDLUC3/mrt-doc/#core-microservices)
+[Merritt Microservice Architecture](https://github.com/CDLUC3/mrt-doc/#core-microservices)
 
 
 
