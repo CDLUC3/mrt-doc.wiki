@@ -7,7 +7,7 @@ various files in the `producer` directory with the `mrt-` prefix, if
 present). The information in these files is used to populate the Inventory
 database.
 
-[Merritt Inventory Diagram](https://github.com/CDLUC3/mrt-inventory#component-diagram)
+[Merritt Inventory Component Diagram](https://github.com/CDLUC3/mrt-inventory#component-diagram)
 
 ## Relationships
 
