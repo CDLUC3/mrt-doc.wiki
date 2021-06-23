@@ -6,7 +6,7 @@ You may submit digital objects to Merritt several different ways, based on whatâ
 
 The **Add Object** screen allows you to submit digital objects one-by-one or in batches. Single objects can be uploaded directly from your local drive. Batches must be submitted via a manifest file, which you prepare and upload from your local drive.
 
--- Screen shot --
+![Merritt Add Object Screen](images/add_object_border.png)
 
 The following is a brief description of the options for adding objects. For any option involving a manifest, consult the detailed Using a Manifest guide.
 
