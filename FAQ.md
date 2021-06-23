@@ -12,7 +12,7 @@ The UC Curation Center provides digital library services to the University of Ca
 * **Who provides support for Merritt?**  
 Merritt was developed and is supported by the UC Curation Center (UC3).
 * **What is the UC Curation Center?**  
-UC3 is a creative partnership bringing together the expertise and resources of the California Digital Library (CDL), the ten UC campuses, and the broader international curation community. See [http://www.cdlib.org/uc3](https://cdlib.org/services/uc3/).
+UC3 is a creative partnership bringing together the expertise and resources of the California Digital Library (CDL), the ten UC campuses, and the broader international curation community. See [https://cdlib.org/services/uc3/](https://cdlib.org/services/uc3/).
 * **What is the technical infrastructure behind Merritt?**  
 The Merritt infrastructure, based on the micro-services concept, was developed by UC3 in consultation with the UC libraries and the international curation community. The infrastructure enables enhanced responsiveness to the ever increasing number, size, and diversity of content, partners, and stakeholder expectations, while simultaneously accommodating an ever changing technical environment. 
 * **Why is it called Merritt?**  
