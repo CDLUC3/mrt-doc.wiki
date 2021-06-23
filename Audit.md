@@ -11,5 +11,5 @@ reported for investigation by Merritt administrators.
 
 ## Diagram
 
-[Audit Diagram](https://github.com/CDLUC3/mrt-audit/#component-diagram)
+[Audit Component Diagram](https://github.com/CDLUC3/mrt-audit/#component-diagram)
 
