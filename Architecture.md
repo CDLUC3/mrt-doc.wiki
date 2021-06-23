@@ -50,7 +50,7 @@ onto Amazon ALBs.
 
 Several **secondary services** facilitate access to the digital content
 stored in Merritt, including the Local ID service, SWORD server, OAI-PMH
-server, UI, and Merritt Express.
+server and UI.
 
 - The **Local ID** maps external secondary ("local") identifiers such as
   [DOIs](http://www.doi.org/) to the [ARKs](https://confluence.ucop.edu/display/Curation/ARK)
@@ -62,28 +62,16 @@ server, UI, and Merritt Express.
   allowing external systems to harvest metadata from Merritt collections.
 - The **UI** is a [Ruby on Rails](http://rubyonrails.org/) application that provides
   the primary user interface to Merritt.
-- **Merritt Express** is a lightweight, high-performance, file-level
-  download service based on the Apache web server and various Apache
-  modules, used primarily by [eScholarship](https://escholarship.org/).
-
-## External systems
-
-Merritt is a [DataONE](https://www.dataone.org/) [Member
-Node](https://www.dataone.org/benefits-becoming-member-node), and publishes
-metadata to DataONE using an installation of the DataONE [Generic Member
-Node](http://dataone-python.readthedocs.io/en/latest/gmn/index.html)
-software package.
 
 ## Remote storage
 
 All digital content deposited in Merritt is written to remote external
 storage for preservation, either in [Amazon
 S3](https://aws.amazon.com/s3/), at the [San Diego Supercomputer
-Center](http://www.sdsc.edu/), or (for DataONE) at the University of New
-Mexico. The primary copies are then replicated to secondary storage locations
+Center](http://www.sdsc.edu/), or at [Wasabi](https://wasabi.com/). The primary copies are then replicated to secondary storage locations
 for redundancy.
 
-(Content in S3 and at SDSC is transparently replicated on multiple servers,
+(Content in S3, at SDSC and Wasabi is transparently replicated on multiple servers,
 providing additional redundancy.)
 
 ## Diagram
