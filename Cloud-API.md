@@ -1,13 +1,6 @@
 The Merritt Cloud API ([mrt-cloud](https://github.com/CDLUC3/mrt-cloud))
-abstracts away the differences between [Amazon S3](https://aws.amazon.com/s3/)
-and the OpenStack [Swift](https://wiki.openstack.org/wiki/Swift) object store,
-allowing Merritt's Replication, Audit, and Storage services to operate against
-a unified API. 
-
-In addition, it can present this same network API atop disk storage that
-uses the [Pairtree](https://pypi.python.org/pypi/Pairtree) filesystem
-hierarchy, allowing Merritt to treat traditional storage as if it were a
-cloud object store.
+abstracts away the differences between [Amazon S3](https://aws.amazon.com/s3/), the SDSC Universal Scale Storage [Qumulo QF2](https://www.sdsc.edu/services/ci/universal_scale_storage.html) object store, and the [Wasabi](https://wasabi.com/) object store
+allowing Merritt's Replication, Audit, and Storage services to operate against a unified API. 
 
 ## Diagram
 
