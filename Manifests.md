@@ -29,7 +29,7 @@ You can also submit a batch manifest that points to object manifests for complex
 ## The Excel Macro
 The **[merrittManifest.xls](https://github.com/CDLUC3/mrt-doc/blob/main/doc/merrittManifest.xls?raw=true)** Excel file contains four macros that allow you to create manifests for individual objects and batches of single files, container files or manifest files. This spreadsheet also includes sample worksheets showing the information needed for the batch and object manifests.
 
-When you open the merrittManifest.xls file, you may see a security warning to let you know that the file contains macros, and that they have been disabled. Click **Options**, select **Enable this content**, then click **OK**.
+NOTE: When you open the merrittManifest.xls file, you may see a security warning to let you know that the file contains macros, and that they have been disabled. Click **Options**, select **Enable this content**, then click **OK**.
 
 You can use this Excel file directly and simply create a new worksheet for each object or each batch. It's important that each worksheet includes exactly the same columns in exactly the same order, so you may want to copy and paste the column headings from a sample worksheet into your own worksheet. (If you are only entering the bare minimum elements, you will still need headers for the columns you don't use). Note that the macro will ignore any text that is bold, so the header row must be in bold, and no other text should be bold. The headings for required columns are highlighted in orange.
 
