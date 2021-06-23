@@ -59,4 +59,4 @@ storage (15), and then uploaded to the secondary node (16).
 
 ## Diagram
 
-[Merritt Ingest](https://github.com/CDLUC3/mrt-ingest#component-diagram)
+[Merritt Ingest Component Diagram](https://github.com/CDLUC3/mrt-ingest#component-diagram)
