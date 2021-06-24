@@ -1,13 +1,8 @@
 Merritt uses [Maven](https://maven.apache.org/) for project configuration
 and dependency management, and [Jenkins](https://jenkins.io/) as a build
-server. Source code is stored in public (open) git repositories, while
-private (closed) repositories are used for configuration information with
-security requirements (e.g. database passwords).
+server. Source code is stored in public (open) git repositories.
 
-The build process uses the configuration files in the private repositories
-to produce a configuration JAR, which is incorporated into the WAR built
-from the public source code.
+Deployment specific configuration values are retrieved using the [AWS System Manager Parameter Store](https://docs.aws.amazon.com/systems-manager/latest/userguide/systems-manager-parameter-store.html).
 
-(click image to view [full size](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-maven-jenkins-1440.png); or download [PDF](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/Merritt-Maven-Jenkins.pdf))
+The UC3 development team has created a Java library and a Ruby Gem to standardize access to runtime configuration values.  More information can be found [here](https://github.com/CDLUC3/uc3-ssm).
 
-[![Merritt Build Process](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-maven-jenkins-1440.png)](https://github.com/CDLUC3/mrt-doc/raw/main/img/diagrams/merritt-maven-jenkins-1440.png)
