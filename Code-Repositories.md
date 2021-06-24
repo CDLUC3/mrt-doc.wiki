@@ -1,29 +1,29 @@
 ## Project Overview
-* [mrt-doc](https://github.com/CDLUC3/mrt-doc)
+* [Merritt System Documentation and Project planning](https://github.com/CDLUC3/mrt-doc)
 
 ## Core Microservices
-* [mrt-audit](https://github.com/CDLUC3/mrt-audit)
-* [mrt-dashboard](https://github.com/CDLUC3/mrt-dashboard)
-* [mrt-ingest](https://github.com/CDLUC3/mrt-ingest)
-* [mrt-inventory](https://github.com/CDLUC3/mrt-inventory)
-* [mrt-replic](https://github.com/CDLUC3/mrt-replic)
-* [mrt-store](https://github.com/CDLUC3/mrt-store)
+* [Audit Service](https://github.com/CDLUC3/mrt-audit)
+* [User Interface Service](https://github.com/CDLUC3/mrt-dashboard)
+* [Ingest Service](https://github.com/CDLUC3/mrt-ingest)
+* [Inventory Service](https://github.com/CDLUC3/mrt-inventory)
+* [Replication Service](https://github.com/CDLUC3/mrt-replic)
+* [Store Service](https://github.com/CDLUC3/mrt-store)
 
 ## Other Microservices
-* [mrt-oai](https://github.com/CDLUC3/mrt-oai)
-* [mrt-sword](https://github.com/CDLUC3/mrt-sword)
-* [mrt-zoo](https://github.com/CDLUC3/mrt-zoo)
+* [OAI-PMH Service](https://github.com/CDLUC3/mrt-oai)
+* [SWORD Service](https://github.com/CDLUC3/mrt-sword)
+* [Zookeeper Service](https://github.com/CDLUC3/mrt-zoo)
 
 ## Libraries
-* [mrt-cloud](https://github.com/CDLUC3/mrt-cloud)
-* [mrt-core](https://github.com/CDLUC3/mrt-core2)
-* [cdl-zk-queue](https://github.com/CDLUC3/cdl-zk-queue)
-* [mrt-ingest-ruby](https://github.com/CDLUC3/mrt-ingest-ruby)
-* [uc3-ssm](https://github.com/CDLUC3/uc3-ssm)
+* [Merritt Cloud Library](https://github.com/CDLUC3/mrt-cloud)
+* [Merritt Core Library](https://github.com/CDLUC3/mrt-core2)
+* [Zookeeper Queue Library](https://github.com/CDLUC3/cdl-zk-queue)
+* [Merritt Ingest Gem](https://github.com/CDLUC3/mrt-ingest-ruby)
+* [Merritt SSM Configuration Gem](https://github.com/CDLUC3/uc3-ssm)
 
 ## Supporting Services
-* [mrt-admin-lambda](https://github.com/CDLUC3/mrt-admin-lambda)
-* [mrt-integ-tests](https://github.com/CDLUC3/mrt-integ-tests)
-* [merritt-docker](https://github.com/CDLUC3/merritt-docker)
-* [mrt-cron](https://github.com/CDLUC3/mrt-cron)
-* [merritt-manifest](https://github.com/CDLUC3/merritt-manifest)
+* [Merritt Admin Tool](https://github.com/CDLUC3/mrt-admin-lambda)
+* [Merritt Integration Tests - End to End Tests](https://github.com/CDLUC3/mrt-integ-tests)
+* [Merritt Docker Stack for Development Testing](https://github.com/CDLUC3/merritt-docker)
+* [Merritt Cron Scripts](https://github.com/CDLUC3/mrt-cron)
+* [Merritt Manifest Builder](https://github.com/CDLUC3/merritt-manifest)
