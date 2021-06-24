@@ -42,7 +42,7 @@ object files from the Ingest service and stages them in its own attached
 local storage. The files are characterized using Apache Tika, and a
 storage manifest is created. The content and storage manifest are then
 uploaded to the primary storage node and verified. Large files are split
-into 1 GB chunks, with each chunk stored as a separate bitstream.
+into 5 GB chunks, with each chunk stored as a separate bitstream.
 
 After the content has been successfully stored, the Ingest service adds a
 job to the Inventory service queue, giving the URL for the storage
