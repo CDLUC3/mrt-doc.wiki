@@ -36,7 +36,7 @@ from EZID, and uses the Local ID service to map it to the local ID.
 
 ## Storage and inventory
 
-When the object is assembled, Ingest pushes a manifest to the Storage
+When the object is assembled, Ingest pushes a _retrieval manifest_ to the Storage
 service (8). Based on the manifest, the Storage service retrieves the
 object files from the Ingest service and stages them in its own attached
 local storage (9). The files are characterized using Apache Tika, and a
