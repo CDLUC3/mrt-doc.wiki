@@ -6,9 +6,11 @@
 * [mrt-dashboard](https://github.com/CDLUC3/mrt-dashboard)
 * [mrt-ingest](https://github.com/CDLUC3/mrt-ingest)
 * [mrt-inventory](https://github.com/CDLUC3/mrt-inventory)
-* [mrt-oai](https://github.com/CDLUC3/mrt-oai)
 * [mrt-replic](https://github.com/CDLUC3/mrt-replic)
 * [mrt-store](https://github.com/CDLUC3/mrt-store)
+
+## Other Microservices
+* [mrt-oai](https://github.com/CDLUC3/mrt-oai)
 * [mrt-sword](https://github.com/CDLUC3/mrt-sword)
 * [mrt-zoo](https://github.com/CDLUC3/mrt-zoo)
 
