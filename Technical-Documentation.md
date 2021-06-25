@@ -22,7 +22,6 @@ Merritt System documentation is maintained within the Merritt [[Code Repositorie
 
 - LDAP-based access
   [(pdf)](https://merritt.cdlib.org/d/ark%3A%2F13030%252Fm5fb9x7k/0/producer%2FMerritt-LDAP-based-access-control-latest.pdf)
-  [(markdown)](https://github.com/CDLUC3/mrt-doc/blob/main/doc/Merritt_LDAP_Based_Access_Control.md)
   [(google doc)](https://docs.google.com/document/d/1IqrnFf6SZPzlmdPLOUa3BPD-TP7qLgs1Tc_Sb3t2tVU/edit?usp=sharing)
   (v 0.9 2012-06-04)
 
