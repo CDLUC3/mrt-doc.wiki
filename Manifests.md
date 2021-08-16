@@ -88,7 +88,7 @@ You can use this Excel file directly and simply create a new worksheet for each 
 15. You will receive an email to acknowledge that the batch submission has been received. You will receive another email when the submission has been processed. You will receive another email to tell you whether the object was added successfully or not.
 
 ## The Object Manifest
-The object manifest contains a separate row for each file that is considered part of a single object. Each object worksheet or manifest should only include information about one object. Object components can include files of metadata pertaining to the object in any format (METS, marc etc.). The [Object Manifest Specification](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm5mh2k9z/0/producer%2FCheckmSpec.pdf) for Merritt is available in a plain text file (to make columns and rows more clear).
+The object manifest contains a separate row for each file that is considered part of a single object. Each object worksheet or manifest should only include information about one object. Object components can include files of metadata pertaining to the object in any format (METS, marc etc.). The [Object Manifest Specification](https://github.com/CDLUC3/mrt-doc/blob/main/doc/CheckmSpec.pdf) for Merritt is available in a plain text file (to make columns and rows more clear).
 
 The information you can provide in an object manifest is:
 fileURL | hashAlgorithm | hashValue | fileSize | filename
@@ -102,7 +102,7 @@ The **fileSize** column contains the file size in bytes, and can be left blank.
 There are no columns for object-level metadata such as title, creator etc. These can be supplied when you upload the manifest by filling out the form on the **Add Object** screen, or by also submitting a batch manifest.
 
 ## Workflow: The Batch Manifest
-The batch manifest contains a separate row for each object, and can contain only one row for any complex, multi-file object. Rows for complex object should point either to container (.zip or .tar) files or to object manifest files. The [Batch Manifest Specification](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm5mh2k9z/0/producer%2FCheckmSpec.pdf) for Merritt is available in a plain text file (to make columns and rows more clear).
+The batch manifest contains a separate row for each object, and can contain only one row for any complex, multi-file object. Rows for complex object should point either to container (.zip or .tar) files or to object manifest files. The [Batch Manifest Specification](https://github.com/CDLUC3/mrt-doc/blob/main/doc/CheckmSpec.pdf) for Merritt is available in a plain text file (to make columns and rows more clear).
 
 The information you can provide in a batch manifest is:
 
