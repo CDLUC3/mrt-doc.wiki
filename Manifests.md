@@ -1,21 +1,22 @@
-There are a variety of ways to submit digital objects to Merritt; the method you choose will depend on the nature of the digital objects and how many objects you have to submit. One option is to use a manifest to add either complex objects consisting of many files or a large batch of objects. A manifest is a simple pipe-delimited text file containing basic information about the files being submitted; just post the objects to a web server and use the Add Object page to submit the manifest that points to them.
+There are a variety of ways to submit digital objects to Merritt. The method you choose will depend on the nature of the digital objects and how many objects you have to submit. One option is to use a manifest to add either complex objects consisting of many files or a large batch of objects. A manifest is a simple pipe-delimited text file containing basic information about the files being submitted. It enables you to post objects to a web server and use the Add Object page to submit the manifest that points to them. Once the manifest is submitted, Merritt accesses the URLs to download and ingest each object.
 
-CDL has created Excel macros that will transform an Excel worksheet into a properly formatted checkm manifest file. The **[merrittManifest.xls](
-https://github.com/CDLUC3/mrt-doc/blob/main/doc/merrittManifest.xls?raw=true)** file contains the macros for generating a manifest as well as worksheets with sample data.
+Using an online **[manifest tool](https://cdluc3.github.io/mrt-doc/manifest/index.html)**, this guide will walk you through how to prepare manifest files to submit objects to Merritt, either individually or in batches. 
 
-This guide will show you how to prepare manifest files to submit objects to Merritt, either individually or in batches. The guide assumes that you are using MS Excel 2007 to record information about the objects you're submitting, and running a macro to produce a manifest.
+The most common workflow for creating a manifest is:
+1. Create a CSV with columns according to the type of manifest you would like to submit. The columns allow you to add information about each object that will be ingested, including a URL, file name, checksum, etc.
+2. Convert the CSV into a manifest file (a .checkm file) that is then submitted to Merritt.
 
-You can also use a text editor to create manifest files if you prefer; details are included in the Tips for Creating Text-based Manifests section of this guide.
+You can also use a text editor to create manifest files if you prefer. Details are included in the Tips for Creating Text-based Manifests section of this guide. The [Batch Manifest Specification](https://github.com/CDLUC3/mrt-doc/blob/main/doc/CheckmSpec.pdf) for Merritt is available as a PDF.
+
 
 ## Why Use a Manifest?
 | IF YOU HAVE: | THE BEST SUBMISSION OPTION IS: |
 |--------------|--------------------------------|
-| Just a few simple objects, each consisting of a single file | Upload directly from the **Add Objects** page |
+| Just a few simple objects, each consisting of a single file | Upload directly from the **Add Objects** page in Merritt's user interface |
 | Just a few complex objects, each consisting of multiple files (these may include metadata files | Create a container file (.zip or .tar) for each object, then upload each one directly from the **Add Object** page. When you upload a .zip or .tar file, the object's component files will be extracted and made accessible through the **Display Object** and **Display Version** pages.<br/>**OR**<br/> Create an object manifest file, then upload the manifest from the *Add Object* page. When you use an object manifest, every component file must be posted on a web server; the manifest must include each file's URL.|
 | A large number of either simple or complex objects | Create a batch manifest file, then upload that file from the **Add Object** page.<br/><br/>A batch manifest can point to either single-file simple objects, container files, or to object manifest files--but not to all three. If you have all of these, you will need to create three manifests--one for each type of object.<br/><br/>All of the files in your manifest must be posted on a web server; the manifest must include each file's URL. |
 
-
-**For a single object**: In most cases it will be easiest to submit single objects via the Merritt user interface rather than using an object manifest. There are two reasons you might prefer to use an object manifest to submit a single object to Merritt:
+**For a single object**: There are two reasons you might prefer to use an object manifest to submit a single object to Merritt:
 
 1. You have checksum values for every file in a complex object, and you would like each file-level checksum to be verified by Merritt upon ingest.
 2. You have a complex object consisting of many files, but do not have access to a utility to create a .zip or .tar container file.
@@ -24,70 +25,87 @@ You can also use a text editor to create manifest files if you prefer; details a
 
 A batch manifest will be an especially good option if you already have information about the objects available in a spreadsheet format, or can easily export a spreadsheet report from another system.
 
-You can also submit a batch manifest that points to object manifests for complex objects. This is a good option if you have in-house scripting expertise and a way to derive object metadata. This is also the option to choose if you have checksum values for every individual component file of every object, and you want Merritt to validate each checksum upon ingest.
+## Merritt Manifest Creator and Validator
+To assist with the creation and validation of manifests, CDL provides an online **[manifest tool](https://cdluc3.github.io/mrt-doc/manifest/index.html)** that allows you to accomplish several tasks: 
+* Validate an existing .checkm manifest file
+* Import a CSV and generate a .checkm manifest file
+* Create a manifest file from a CSV template
+* Create a manifest CSV from a list of URLs
 
-## The Excel Macro
-The **[merrittManifest.xls](https://github.com/CDLUC3/mrt-doc/blob/main/doc/merrittManifest.xls?raw=true)** Excel file contains four macros that allow you to create manifests for individual objects and batches of single files, container files or manifest files. This spreadsheet also includes sample worksheets showing the information needed for the batch and object manifests.
+### Validate an existing .checkm manifest file
+This option allows you to validate the contents of an existing checkm manifest file. 
+1. Select the "Validate CheckM Manifest" radio button.
+2. Click the **Load Your Own CheckM File** button.
+3. Locate a checkm file on your local computer to import.
+4. Click the **Parse Manifest** button.
+A CheckM Analysis pane opens and displays validation line items. A status is recorded for each line: Pass, Warn or Error. Any warnings or errors will call out a line number in the checkm file to inspect. If desired, click to open the subsequent "CheckM Data" pane to view a subet of rows from your checkm file in table format.
 
-NOTE: When you open the merrittManifest.xls file, you may see a security warning to let you know that the file contains macros, and that they have been disabled. Click **Options**, select **Enable this content**, then click **OK**.
+### Import a CSV and generate a .checkm manifest
+This option assumes you are familiar with the configuration of a CSV that has the correct columns for the type of manifest being created. To use this option:
+1. Select the "Import Manifest CSV and Generate CheckM Manifest" radio button.
+2. Click the **Load Your Own CSV File** button.
+3. Locate the CSV file on your computer and click Open. The contents of your CSV file is displayed in the dialog.
+4. Click **Parse CSV**. The content of a corresponding Checkm file is displayed. 
+5. Click **Parse Manifest**. The manifest file content is validated. If no errors are encountered, up to 20 rows will be displayed in a table. If errors are found, they will be highlighted in red and include descriptive information about the nature of the issue(s).
+6. Click **Download CheckM**. A link will be provided that enables you to download the final checkm file.
+Once you have the .checkm file on your local computer, log in to Merritt and navigate to the collection you wish to submit new content to. Click the **Add Object** tab and then **Choose File** to select your new manifest. Once it is loaded, click the **Submit** button. Merritt will return a batch identifier (this ID is referenced in the ingest notification messages you will receive). Merritt then proceeds to download each file or container noted via URL in your manifest and ingests the associated content into the repository.
 
-You can use this Excel file directly and simply create a new worksheet for each object or each batch. It's important that each worksheet includes exactly the same columns in exactly the same order, so you may want to copy and paste the column headings from a sample worksheet into your own worksheet. (If you are only entering the bare minimum elements, you will still need headers for the columns you don't use). Note that the macro will ignore any text that is bold, so the header row must be in bold, and no other text should be bold. The headings for required columns are highlighted in orange.
+### Create a manifest from a CSV template
+There are four primary types of manifest. This option in the tool allows you to download a template for each type:
+* Object manifest: Ingest multiple files into a single object.
+* Single file batch manifest: Ingest multiple files into Merritt – each file becomes an individual object.
+* Container batch manifest: Ingest the contents of one or more container file (.zip or .tar) into Merritt – the contents of each container becomes an individual object.
+* Batch manifest, otherwise know as a "manifest-of-manifests" – Ingest the contents of one or more checkm files – one object is created with files referenced in each checkm.
+Click the link for the CSV template you would like to download. Reference the following **Manifest Workflow** sections for assistance with adding information to each CSV template. 
 
-## Workflow: A Single Object
-1. Place the object file(s) on a web server.
-2. Download the **[merrittManifest.xls](https://github.com/CDLUC3/mrt-doc/blob/main/doc/merrittManifest.xls?raw=true)** file.
-3. Create a new worksheet for the object manifest. There can be only one object per object manifest.
-4. Provide a URL and file name for each file in the object. You may optionally provide checksum and file size information; object manifest section of this guide for details.
-5. Choose **View** > **Macros** > **View Macros** > **ThisWorkbook.CreateObjectManifest** > **Run**
-6. Name your object manifest file. A file extension of .checkm will automatically be added to the file.
-7. Login to Merritt. If you work with multiple collections, choose the collection this object will be submitted to.
-8. Choose **Add Object**.
-9. Choose **Select File**, and browse to select the object manifest you just created.
+### Create a CSV from a list of URLs
+This option allows you to simply copy a list of URLs that lead to your objects on a web server and paste them into the tool. It will then generate a CSV that can subsequently be made into a checkm manifest.
+1. Select the "Create Manifest CSV from a List of URLs" radio button.
+2. Choose one of the following two radio buttons: Ingest Manifest, or Batch Manifest. The Ingest Manifest option allows you to incorporate all files or containers at the URLs you provide into a single object. While the Batch Manifest option allows you to generate a manifest that creates a single object per URL.
+3. Paste your list of URLs into the *URL file* dialog.
+4. Click the **Generate CSV for URLs** button. A CSV's contents are created. Note how the file name is detected in each URL and added as a subsequent file name field. If you chose the Batch Manifest option, a title field is introduced as well. To add a title to the line item in the CSV, add a comma and title text after it to each line.
+5. Click the **Parse CSV** button. The contents of a checkm file are now generated and displayed in the next dialog. Note that the fifth line in either manifest type ("#%fields") declares the fields that can be filled out to add additional information to the manifest, such as a hash algorithm (md5, sha-256, sha-512) or a file size. Filling out these additional fields per line is optional.
+6. Click the **Parse Manifest** button to validate the manifest's contents.
+7. Click to open the **Download CheckM** pane, where a link is provided to download the final checkm manifest file.
+
+
+## Manifest Workflows
+### A Single Object
+To ingest many files into a single object, start with the "mrt-ingest-template" CSV file that is made available via the "Choose CSV Template to Generate Manifest" option in the manifest tool. This CSV includes columns that allow you to specify required and optional fields. 
+* Required fields: File URL, File Name
+* Optional fields: Hash algorithm ("md5" or "sha-256"), Hash value, File size, File last modified date, MIME type
+Fill out the manifest template so each line entry in the CSV includes information about one of the files you would like to include in your digital object. Ensure the corresponding files are on a web server from which Merritt can download them. Once the CSV is complete:
+1. Use the "Import CSV" option of the manifest tool to import your CSV by clicking the "Load Your Own CSV File" button. Locate your CSV file and click Open.
+2. Click the "Parse CSV" button. The next pane in the manifest tool opens.
+3. Now click the "Parse Manifest" button. Your manifest file is analyzed. If the tool finds errors, these are displayed in a table.
+4. Optionally, click to open the "CheckM Data" pane to view your manifest's data.
+5. Then open the "Donwload CheckM" pane, where a link to your manifest is provided. Click the link to download your new .checkm manifest file.
+6. Login to Merritt. If you work with multiple collections, choose the collection this object will be submitted to.
+7. Choose **Add Object**.
+8. Choose **Select File**, and browse to select the object manifest you just created.
 10. You will receive an email to acknowledge that the object submission has been received. You will receive another email to tell you whether the object was added successfully or not.
 
-## Workflow: A Batch of Container Files
-1. If your digital objects are composed of many files, create a container (.zip or .tar) file for each object.
-2. Place the container files on a web server.
-3. Download the **[merrittManifest.xls](https://github.com/CDLUC3/mrt-doc/blob/main/doc/merrittManifest.xls?raw=true)** file.
-4. Create a new worksheet for your batch manifest.
-5. Provide a URL and file name for each container file in the batch. Provide any optional metadata (details in The Batch Manifest section).
-6. Choose **View** > **Macros** > **View Macros** > **ThisWorkbook.BatchOfContainerFiles** > **Run**
-7. Name your batch manifest file. A file extension of .checkm will automatically be added to the file.
-8. Login to Merritt. If you work with multiple collections, choose the collection this batch will be submitted to.
-9. Choose **Add Object**.
-10. Choose **Select File**, and browse to select the batch manifest you just created.
-11. You will receive an email to acknowledge that the batch submission has been received. You will receive another email to tell you whether the object was added successfully or not.
 
-## Workflow: A Batch of Single Files
-1. Place the files on a web server.
-2. Download the **[merrittManifest.xls](https://github.com/CDLUC3/mrt-doc/blob/main/doc/merrittManifest.xls?raw=true)** file.
-3. Create a new worksheet for your batch manifest.
-4. Provide a URL and file name for each file in the batch. Provide any optional metadata (details in the **Batch Manifest** section).
-5. Choose **View** > **Macros** > **View Macros** > **ThisWorkbook.BatchOfSingleFiles** > **Run**
-6. Name your batch manifest file. A file extension of .checkm will automatically be added to the file.
-7. Login to Merritt. If you work with multiple collections, choose the collection this batch will be submitted to.
-8. Choose **Add Object**.
-9. Choose **Select File**, and browse to select the batch manifest you just created.
-10. You will receive an email to acknowledge that the batch submission has been received. You will receive another email to tell you whether the object was added successfully or not.
+### A Batch of Single Files
+To ingest a batch of files such that each file creates its own object, start with the "mrt-single-file-batch-manifest" CSV file that is made available via the "Choose CSV Template to Generate Manifest" option in the manifest tool. This CSV includes columns that allow you to specify required and optional fields. 
+* Required fields: File URL, File Name
+* Optional fields: Hash algorithm ("md5" or "sha-256"), Hash value, File size, File last modified date, MIME type
 
-## Workflow: A Batch of Object Manifest Files
-1. Place the object files on a web server.
-2. Download the **[merrittManifest.xls](https://github.com/CDLUC3/mrt-doc/blob/main/doc/merrittManifest.xls?raw=true)** file.
-3. Create a new worksheet for each object manifest. There can be only one object per object manifest.
-4. Provide a URL and file name for each file in the object. You may optionally provide checksum and file size information; see the Object Manifest section for details.
-5. Choose **View** > **Macros** > **View Macros** > **ThisWorkbook.CreateObjectManifest** > **Run**
-6. Name your object manifest file. A file extension of .checkm will automatically be added to the file.
-7. Post each resulting object manifest to a web server.
-8. Create a new worksheet for your batch manifest.
-9. Provide a URL and file name for each object manifest you created. Provide any optional metadata (details in the Batch Manifest section).
-10. Choose **View** > **Macros** > **View Macros** > **ThisWorkbook.BatchOfManifestFiles** > **Run**
-11. Name your batch manifest file. A file extension of .checkm will automatically be added to the file.
-12. Login to Merritt. If you work with multiple collections, choose the collection this batch will be submitted to.
-13. Choose **Add Object**.
-14. Choose **Select File**, and browse to select the batch manifest you just created.
-15. You will receive an email to acknowledge that the batch submission has been received. You will receive another email when the submission has been processed. You will receive another email to tell you whether the object was added successfully or not.
 
-## The Object Manifest
+### A Batch of Container Files
+To ingest the contents of one or more container file such that each container file's content is expanded into its own object, start with the "mrt-container-batch-manifest" CSV file that is made available via the "Choose CSV Template to Generate Manifest" option in the manifest tool. This CSV includes columns that allow you to specify required and optional fields. 
+* Required fields: File URL, File Name
+* Optional fields: Hash algorithm ("md5" or "sha-256"), Hash value, File size, File last modified date, MIME type
+
+
+### A Batch of Object Manifest Files
+To ingest the contents of one or more checkm manifest files such that each manifest creates its own object, start with the "mrt-batch-manifest" CSV file that is made available via the "Choose CSV Template to Generate Manifest" option in the manifest tool. This CSV includes columns that allow you to specify required and optional fields. 
+* Required fields: File URL, File Name
+* Optional fields: Hash algorithm ("md5" or "sha-256"), Hash value, File size, File last modified date, MIME type
+
+
+## More on Manifest Types
+### The Object Manifest
 The object manifest contains a separate row for each file that is considered part of a single object. Each object worksheet or manifest should only include information about one object. Object components can include files of metadata pertaining to the object in any format (METS, marc etc.). The [Object Manifest Specification](https://github.com/CDLUC3/mrt-doc/blob/main/doc/CheckmSpec.pdf) for Merritt is available in a plain text file (to make columns and rows more clear).
 
 The information you can provide in an object manifest is:
@@ -101,8 +119,8 @@ The **fileSize** column contains the file size in bytes, and can be left blank.
 
 There are no columns for object-level metadata such as title, creator etc. These can be supplied when you upload the manifest by filling out the form on the **Add Object** screen, or by also submitting a batch manifest.
 
-## Workflow: The Batch Manifest
-The batch manifest contains a separate row for each object, and can contain only one row for any complex, multi-file object. Rows for complex object should point either to container (.zip or .tar) files or to object manifest files. The [Batch Manifest Specification](https://github.com/CDLUC3/mrt-doc/blob/main/doc/CheckmSpec.pdf) for Merritt is available in a plain text file (to make columns and rows more clear).
+### The Batch Manifest
+The batch manifest contains a separate row for each object, and can contain only one row for any complex, multi-file object. Rows for complex objects should point either to container (.zip or .tar) files or to object manifest files. 
 
 The information you can provide in a batch manifest is:
 
@@ -124,8 +142,11 @@ The **fileSize** column is optional and is expressed in bytes.
 
 **date** is the publication date of the object itself. If you provide the date in a standard excel format, it will be submitted to in Web UTC datetime format. If you enter a non-standard date format, the date will be submitted as plain text. Merritt will display the date exactly as entered. This column will be searchable in Merritt.
 
+## Special Considerations
+* If you are using either the spreadsheet or a text editor to produce a manifest, you cannot use a pipe (vertical bar) character "|" in any of your fields. If you need a pipe character to appear anywhere in an object record, replace it with: %7C
+
 ## Tips for Creating Text-based Manifests
-* You do not have to use Excel to create a manifest file; you can also use a text editor or create a script to write manifest files. You can use the [sample batch and object manifests](https://github.com/CDLUC3/mrt-doc/wiki/Sample-data) and simply edit the area for conveying rows of object information.
+* You can also use a text editor or create a script to write manifest files. You can use the [sample batch and object manifests](https://github.com/CDLUC3/mrt-doc/wiki/Sample-data) and simply edit the area for conveying rows of object information.
 * The contents of the manifest are listed on separate lines, with each column delimited by " | " [space] [pipe] [space]. Empty columns are indicated by a space between column delineators: " | | ". (There may be one or two blank spaces in the column).
 * The column heading text in the excel spreadsheet is slightly different than in the manifest files. The meaning and order of the columns is the same, but the headings in the text of a manifest file will begin with either "nfo:" or "mrt:" (example: nfo:fileUrl).
 * Merritt manifests contain placeholders for two columns that do not appear in the spreadsheet described above: nfo:fileLastModified and mrt:mimetype. These columns are not yet implemented in Merritt, but they do need to be included in any manifest that you type by hand, with the columns left empty.
@@ -146,25 +167,6 @@ Batch of object manifests:
 #%profile | http://uc3.cdlib.org/registry/ingest/manifest/mrt-batch-manifest
 ```
 
-When you've finished editing a sample manifest, be sure to save it with a unique name and a ".checkm" file extension.
-In any batch manifest, empty cells up to the nfo:fileName column must be identified with " | | ". After the nfo:fileName column, empty cells should be identified ONLY if they are followed by another cell that has a value. Examples:
+When you've finished editing a sample manifest, be sure to save it with a unique name and a ".checkm" file extension. In any batch manifest, empty cells up to the nfo:fileName column must be identified with " | | ". After the nfo:fileName column, empty cells should be identified ONLY if they are followed by another cell that has a value. 
 
-## Special Considerations
-* If you are using the Excel spreadsheet, any text in bold will be ignored. Make sure that all of your content is in plain text.
-* If you are using the Excel spreadsheet, and if you need to delete a row, use the [right click] [delete] approach. You need to delete the entire row, rather than just the text in the row cells.
-* If you are using either the spreadsheet or a text editor to produce a manifest, you cannot use a pipe (vertical bar) character "|" in any of your fields. If you need a pipe character to appear anywhere in an object record, replace it with: %7C
-
-## Optimizing the Macro: Create a Trusted Location (Optional for PC)
-If you plan to create lot of Merritt manifests, you may want to create a trusted location for the merrittManifest.xls file on your computer. This will allow you to run the macro without having to chose enable this content when you open the excel file. It will also enable you to run the macro from other excel files as long as you have the merrittManifest.xls file open. The following instructions are taken from Microsoft documentation for Office 2007 users (http://office.microsoft.com/en-us/excel-help/create-remove-or-change-a-trusted-location-for-your-files-HA010031999.aspx)
-
-1. Open MS Excel.
-2. Click the Microsoft Office Button , and then click Excel Options.
-3. Click Trust Center, click Trust Center Settings, and then click Trusted Locations.
-4. Click Add new location. Important: We recommended that you do not make your entire Documents or My Documents folder a trusted location; doing so increases your security risk.
-Create a subfolder within Documents or My Documents, and make only that folder a trusted location.
-5. In the Path box, type the name of the folder that you want to use as a trusted location, or click Browse to locate the folder.
-6. If you want to include subfolders as trusted locations, select the Subfolders of this location are also trusted check box.
-7. In the Description box, type what you want to describe the purpose of the trusted location.
-8. Click OK.
-9. Store the merrittManifest.xls spreadsheet in this directory.
-10. When you open the merrittManifest.xls file, the macros will be accessible to any other excel file you open in the trusted directory.
+To validate the manifest, use the "Validate Checkm Manifest" option in the manifest tool.
