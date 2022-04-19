@@ -85,7 +85,8 @@ Fill out the manifest template so each line entry in the CSV includes informatio
 5. Then open the "Download CheckM" pane, where a link to your manifest is provided. Click the link to download your new .checkm manifest file.
 6. With the .checkm file on your local computer, log in to Merritt and navigate to the collection you wish to submit new content to. 
 7. Click the **Add Object** tab and then **Choose File** to select your new manifest. 
-8. Once it is loaded, click the **Submit** button. Merritt will return a batch identifier (this ID is referenced in the ingest notification messages you will receive). Merritt then proceeds to download each file or container noted via URL in your manifest and ingests the associated content into the repository.
+8. Once it is loaded, supply object-level metadata such as title, creator etc.
+9. Click the **Submit** button. Merritt will return a batch identifier (this ID is referenced in the ingest notification messages you will receive). Merritt then proceeds to download each file or container noted via URL in your manifest and ingests the associated content into the repository.
 
 
 ### A Batch of Single Files
