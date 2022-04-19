@@ -59,7 +59,7 @@ There are four primary types of manifest. This option in the tool allows you to 
 * Single file batch manifest: Ingest multiple files into Merritt – each file becomes an individual object.
 * Container batch manifest: Ingest the contents of one or more container file (.zip or .tar) into Merritt – the contents of each container becomes an individual object.
 * Batch manifest, otherwise know as a "manifest-of-manifests" – Ingest the contents of one or more checkm files – one object is created with files referenced in each checkm.
-Click the link for the CSV template you would like to download. Reference the following **Manifest Workflow** sections for assistance with adding information to each CSV template. 
+Click the link for the CSV template you would like to download. Reference the following **Manifest Workflows** sections for assistance with adding information to each CSV template. 
 
 ### Create a CSV from a list of URLs
 This option allows you to simply copy a list of URLs that lead to your objects on a web server and paste them into the tool. It will then generate a CSV that can subsequently be made into a checkm manifest.
@@ -76,7 +76,7 @@ This option allows you to simply copy a list of URLs that lead to your objects o
 ### A Single Object
 To ingest many files into a single object, start with the "mrt-ingest-template" CSV file that is made available via the "Choose CSV Template to Generate Manifest" option in the manifest tool. This CSV includes columns that allow you to specify required and optional fields. 
 * Required fields: File URL, File Name
-* Optional fields: Hash algorithm ("md5" or "sha-256"), Hash value, File size, File last modified date, MIME type
+* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, MIME type
 Fill out the manifest template so each line entry in the CSV includes information about one of the files you would like to include in your digital object. Ensure the corresponding files are on a web server from which Merritt can download them. Once the CSV is complete:
 1. Use the "Import CSV" option of the manifest tool to import your CSV by clicking the "Load Your Own CSV File" button. Locate your CSV file and click Open.
 2. Click the "Parse CSV" button. The next pane in the manifest tool opens.
@@ -91,19 +91,19 @@ Fill out the manifest template so each line entry in the CSV includes informatio
 ### A Batch of Single Files
 To ingest a batch of files such that each file creates its own object, start with the "mrt-single-file-batch-manifest" CSV file that is made available via the "Choose CSV Template to Generate Manifest" option in the manifest tool. This CSV includes columns that allow you to specify required and optional fields. 
 * Required fields: File URL, File Name
-* Optional fields: Hash algorithm ("md5" or "sha-256"), Hash value, File size, File last modified date, MIME type
+* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, Primary Identifier (enter an ARK if updating an existing object), Local Identifier, Creator, Title, Date
 
 
 ### A Batch of Container Files
 To ingest the contents of one or more container file such that each container file's content is expanded into its own object, start with the "mrt-container-batch-manifest" CSV file that is made available via the "Choose CSV Template to Generate Manifest" option in the manifest tool. This CSV includes columns that allow you to specify required and optional fields. 
 * Required fields: File URL, File Name
-* Optional fields: Hash algorithm ("md5" or "sha-256"), Hash value, File size, File last modified date, MIME type
+* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, Primary Identifier (enter an ARK if updating an existing object), Local Identifier, Creator, Title, Date
 
 
 ### A Batch of Object Manifest Files
 To ingest the contents of one or more checkm manifest files such that each manifest creates its own object, start with the "mrt-batch-manifest" CSV file that is made available via the "Choose CSV Template to Generate Manifest" option in the manifest tool. This CSV includes columns that allow you to specify required and optional fields. 
 * Required fields: File URL, File Name
-* Optional fields: Hash algorithm ("md5" or "sha-256"), Hash value, File size, File last modified date, MIME type
+* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, Primary Identifier (enter an ARK if updating an existing object), Local Identifier, Creator, Title, Date
 
 
 ## More on Manifest Types
