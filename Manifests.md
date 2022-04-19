@@ -38,7 +38,7 @@ This option allows you to validate the contents of an existing checkm manifest f
 2. Click the **Load Your Own CheckM File** button.
 3. Locate a checkm file on your local computer to import.
 4. Click the **Parse Manifest** button.
-A CheckM Analysis pane opens and displays validation line items. A status is recorded for each line: Pass, Warn or Error. Any warnings or errors will call out a line number in the checkm file to inspect. If desired, click to open the subsequent "CheckM Data" pane to view a subet of rows from your checkm file in table format.
+A CheckM Analysis pane opens and displays validation line items. A status is recorded for each line: Pass, Warn or Error. Any warnings or errors will call out a line number in the checkm file to inspect. If desired, click to open the subsequent "CheckM Data" pane to view a subset of rows from your checkm file in table format.
 
 ### Import a CSV and generate a .checkm manifest
 This option assumes you are familiar with the configuration of a CSV that has the correct columns for the type of manifest being created. To use this option:
@@ -46,9 +46,12 @@ This option assumes you are familiar with the configuration of a CSV that has th
 2. Click the **Load Your Own CSV File** button.
 3. Locate the CSV file on your computer and click Open. The contents of your CSV file is displayed in the dialog.
 4. Click **Parse CSV**. The content of a corresponding Checkm file is displayed. 
-5. Click **Parse Manifest**. The manifest file content is validated. If no errors are encountered, up to 20 rows will be displayed in a table. If errors are found, they will be highlighted in red and include descriptive information about the nature of the issue(s).
+5. Click **Parse Manifest**. The manifest file content is analyzed. If no errors are encountered, up to 20 rows will be displayed in a table. If errors are found, they will be highlighted in red and include descriptive information about the nature of the issue(s).
+6. Optionally, click to open the "CheckM Data" pane to view your manifest's data.
 6. Click **Download CheckM**. A link will be provided that enables you to download the final checkm file.
-Once you have the .checkm file on your local computer, log in to Merritt and navigate to the collection you wish to submit new content to. Click the **Add Object** tab and then **Choose File** to select your new manifest. Once it is loaded, click the **Submit** button. Merritt will return a batch identifier (this ID is referenced in the ingest notification messages you will receive). Merritt then proceeds to download each file or container noted via URL in your manifest and ingests the associated content into the repository.
+7. Once you have the .checkm file on your local computer, log in to Merritt and navigate to the collection you wish to submit new content to. 
+8. Click the **Add Object** tab and then **Choose File** to select your new manifest. 
+9. Once it is loaded, click the **Submit** button. Merritt will return a batch identifier (this ID is referenced in the ingest notification messages you will receive). Merritt then proceeds to download each file or container noted via URL in your manifest and ingests the associated content into the repository.
 
 ### Create a manifest from a CSV template
 There are four primary types of manifest. This option in the tool allows you to download a template for each type:
@@ -79,11 +82,10 @@ Fill out the manifest template so each line entry in the CSV includes informatio
 2. Click the "Parse CSV" button. The next pane in the manifest tool opens.
 3. Now click the "Parse Manifest" button. Your manifest file is analyzed. If the tool finds errors, these are displayed in a table.
 4. Optionally, click to open the "CheckM Data" pane to view your manifest's data.
-5. Then open the "Donwload CheckM" pane, where a link to your manifest is provided. Click the link to download your new .checkm manifest file.
-6. Login to Merritt. If you work with multiple collections, choose the collection this object will be submitted to.
-7. Choose **Add Object**.
-8. Choose **Select File**, and browse to select the object manifest you just created.
-10. You will receive an email to acknowledge that the object submission has been received. You will receive another email to tell you whether the object was added successfully or not.
+5. Then open the "Download CheckM" pane, where a link to your manifest is provided. Click the link to download your new .checkm manifest file.
+6. With the .checkm file on your local computer, log in to Merritt and navigate to the collection you wish to submit new content to. 
+7. Click the **Add Object** tab and then **Choose File** to select your new manifest. 
+8. Once it is loaded, click the **Submit** button. Merritt will return a batch identifier (this ID is referenced in the ingest notification messages you will receive). Merritt then proceeds to download each file or container noted via URL in your manifest and ingests the associated content into the repository.
 
 
 ### A Batch of Single Files
