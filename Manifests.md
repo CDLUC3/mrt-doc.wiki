@@ -59,7 +59,7 @@ There are four primary types of manifest. This option in the tool allows you to 
 * Single file batch manifest: Ingest multiple files into Merritt – each file becomes an individual object.
 * Container batch manifest: Ingest the contents of one or more container file (.zip or .tar) into Merritt – the contents of each container becomes an individual object.
 * Batch manifest, otherwise know as a "manifest-of-manifests" – Ingest the contents of one or more checkm files – one object is created with files referenced in each checkm.
-Click the link for the CSV template you would like to download. Reference the following **Manifest Workflows** sections for assistance with adding information to each CSV template. 
+Click the link for the CSV template you would like to download. Reference the following **Manifest Workflows** sections for assistance with adding information to each CSV template. Once you completed filling out the template, make sure to delete line 2, which is only present for the purpose of indicating which values are required or optional.
 
 ### Create a CSV from a list of URLs
 This option allows you to simply copy a list of URLs that lead to your objects on a web server and paste them into the tool. It will then generate a CSV that can subsequently be made into a checkm manifest.
