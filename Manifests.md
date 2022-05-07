@@ -38,7 +38,6 @@ This option allows you to validate the contents of an existing checkm manifest f
 2. Click the **Load Your Own CheckM File** button.
 3. Locate a checkm file on your local computer to import.
 4. Click the **Parse Manifest** button.
-A CheckM Analysis pane opens and displays validation line items. A status is recorded for each line: Pass, Warn or Error. Any warnings or errors will call out a line number in the checkm file to inspect. If desired, click to open the subsequent "CheckM Data" pane to view a subset of rows from your checkm file in table format.
 
 ### Import a CSV and generate a .checkm manifest
 This option assumes you are familiar with the configuration of a CSV that has the correct columns for the type of manifest being created. To use this option:
@@ -47,7 +46,7 @@ This option assumes you are familiar with the configuration of a CSV that has th
 3. Locate the CSV file on your computer and click Open. The contents of your CSV file is displayed in the dialog.
 4. Click **Parse CSV**. The content of a corresponding Checkm file is displayed. 
 5. Click **Parse Manifest**. The manifest file content is analyzed. If no errors are encountered, up to 20 rows will be displayed in a table. If errors are found, they will be highlighted in red and include descriptive information about the nature of the issue(s).
-6. Optionally, click to open the "CheckM Data" pane to view your manifest's data.
+6. Optionally, click to open the "CheckM Data" panel to view your manifest's data.
 6. Click **Download CheckM**. A link will be provided that enables you to download the final checkm file.
 7. Once you have the .checkm file on your local computer, log in to Merritt and navigate to the collection you wish to submit new content to. 
 8. Click the **Add Object** tab and then **Choose File** to select your new manifest. 
@@ -59,7 +58,7 @@ There are four primary types of manifest. This option in the tool allows you to 
 * Single file batch manifest: Ingest multiple files into Merritt – each file becomes an individual object.
 * Container batch manifest: Ingest the contents of one or more container file (.zip or .tar) into Merritt – the contents of each container becomes an individual object.
 * Batch manifest, otherwise know as a "manifest-of-manifests" – Ingest the contents of one or more checkm files – one object is created with files referenced in each checkm.
-Click the link for the CSV template you would like to download. Reference the following **Manifest Workflows** sections for assistance with adding information to each CSV template. Once you have completed filling out the template, make sure to delete line 2, which is only present for the purpose of indicating which values are required or optional.
+Click the link for the CSV template you would like to download. Reference the following **Manifest Workflows** sections for assistance with adding information to each CSV template. 
 
 ### Create a CSV from a list of URLs
 This option allows you to simply copy a list of URLs that lead to your objects on a web server and paste them into the tool. It will then generate a CSV that can subsequently be made into a checkm manifest.
@@ -69,7 +68,7 @@ This option allows you to simply copy a list of URLs that lead to your objects o
 4. Click the **Generate CSV for URLs** button. A CSV's contents are created. Note how the file name is detected in each URL and added as a subsequent file name field. If you chose the Batch Manifest option, a title field is introduced as well. To add a title to the line item in the CSV, add a comma and title text after it to each line.
 5. Click the **Parse CSV** button. The contents of a checkm file are now generated and displayed in the next dialog. Note that the fifth line in either manifest type ("#%fields") declares the fields that can be filled out to add additional information to the manifest, such as a hash algorithm (md5, sha-256, sha-512) or a file size. Filling out these additional fields per line is optional.
 6. Click the **Parse Manifest** button to validate the manifest's contents.
-7. Click to open the **Download CheckM** pane, where a link is provided to download the final checkm manifest file.
+7. Click to open the **Download CheckM** panel, where a link is provided to download the final checkm manifest file.
 
 
 ## Manifest Workflows
@@ -79,10 +78,10 @@ To ingest many files into a single object, start with the "mrt-ingest-template" 
 * Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, MIME type
 Fill out the manifest template so each line entry in the CSV includes information about one of the files you would like to include in your digital object. Ensure the corresponding files are on a web server from which Merritt can download them. Once the CSV is complete:
 1. Use the "Import CSV" option of the manifest tool to import your CSV by clicking the "Load Your Own CSV File" button. Locate your CSV file and click Open.
-2. Click the "Parse CSV" button. The next pane in the manifest tool opens.
+2. Click the "Parse CSV" button. The next panel in the manifest tool opens.
 3. Now click the "Parse Manifest" button. Your manifest file is analyzed. If the tool finds errors, these are displayed in a table.
-4. Optionally, click to open the "CheckM Data" pane to view your manifest's data.
-5. Then open the "Download CheckM" pane, where a link to your manifest is provided. Click the link to download your new .checkm manifest file.
+4. Optionally, click to open the "CheckM Data" panel to view your manifest's data.
+5. Then open the "Download CheckM" panel, where a link to your manifest is provided. Click the link to download your new .checkm manifest file.
 6. With the .checkm file on your local computer, log in to Merritt and navigate to the collection you wish to submit new content to. 
 7. Click the **Add Object** tab and then **Choose File** to select your new manifest. 
 8. Once it is loaded, supply object-level metadata such as title, creator etc.
