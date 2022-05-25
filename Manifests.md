@@ -54,11 +54,14 @@ This option assumes you are familiar with the configuration of a CSV that has th
 
 ### Create a manifest from a CSV template
 There are four primary types of manifest. This option in the tool allows you to download a template for each type:
-* Object manifest: Ingest multiple files into a single object.
-* Single file batch manifest: Ingest multiple files into Merritt – each file becomes an individual object.
-* Container batch manifest: Ingest the contents of one or more container file (.zip or .tar) into Merritt – the contents of each container is unpacked and becomes an individual object. Note that Merritt only unpacks the container that is submitted. Additional containers within the submitted container are not unpacked.
-* Batch manifest, otherwise know as a "manifest-of-manifests" – Ingest the contents of one or more checkm files – one object is created with the files or containers referenced in each checkm.
+* **Object manifest:** Ingest multiple files into a single object.
+* **Single file batch manifest:** Ingest multiple files into Merritt – each file becomes an individual object.
+* **Container batch manifest:** Ingest the contents of one or more container file (.zip or .tar) into Merritt – the contents of each container is unpacked and becomes an individual object. Note that Merritt only unpacks the container that is submitted. Additional containers within the submitted container are not unpacked.
+* **Batch manifest** otherwise known as a "manifest-of-manifests": – Ingest the contents of one or more .checkm files – one object is created with the files or containers referenced in each .checkm.
+
 Click the link for the CSV template you would like to download. Reference the following **Manifest Workflows** sections for assistance with adding information to each CSV template. 
+
+**NB** Regardless of which template you use, make sure to delete line 2 of the template before submitting it to Merritt. This line is simply meant to provide information about whether a field is required or optional.
 
 ### Create a CSV from a list of URLs
 This option allows you to simply copy a list of URLs that lead to your objects on a web server and paste them into the tool. It will then generate a CSV that can subsequently be made into a checkm manifest.
@@ -77,7 +80,7 @@ To ingest many files into a single object, start with the "mrt-ingest-template" 
 * Required fields: File URL, File Name
 * Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, MIME type. For more information, see the **More on Manifest Types** section of this guide.
 
-Fill out the manifest template so each line entry in the CSV specifies information about one of the files you would like to include in your digital object. Note that each line must record the File URL and the File Name. Other field information is optional. Ensure the corresponding files are on a web server from which Merritt can download them.
+Fill out the manifest template so each line entry in the CSV specifies information about one of the files you would like to include in your digital object. Be sure to delete line 2 from the template entirely (the descriptive "Required" or "Optional" information). Note that each line must record the File URL and the File Name. Other field information is optional. Ensure the corresponding files are on a web server from which Merritt can download them.
 
 Once the CSV is complete:
 1. Use the "Import CSV" option of the manifest tool to import your CSV by clicking the "Load Your Own CSV File" button. Locate your CSV file and click Open.
@@ -96,7 +99,7 @@ To ingest a batch of files such that each file creates its own object, start wit
 * Required fields: File URL, File Name
 * Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, Primary Identifier (enter an ARK if updating an existing object), Local Identifier, Creator, Title, Date. For more information, see the **More on Manifest Types** section of this guide.
 
-Fill out the manifest template so each line entry in the CSV specifies information about a file that will comprise a digital object. Note that each line must record the File URL and the File Name. Other field information is optional. However, it is recommended that at least minimal metadata about the object be entered (Creator, Title, Date). Do not enter a Primary Identifier unless updating an existing object in the repository. Ensure the corresponding files are on a web server from which Merritt can download them.
+Fill out the manifest template so each line entry in the CSV specifies information about a file that will comprise a digital object. Be sure to delete line 2 from the template entirely (the descriptive "Required" or "Optional" information). Note that each line must record the File URL and the File Name. Other field information is optional. However, it is recommended that at least minimal metadata about the object be entered (Creator, Title, Date). Do not enter a Primary Identifier unless updating an existing object in the repository. Ensure the corresponding files are on a web server from which Merritt can download them.
 
 Once the CSV is complete:
 1. Use the "Import CSV" option of the manifest tool to import your CSV by clicking the "Load Your Own CSV File" button. Locate your CSV file and click Open.
@@ -114,7 +117,7 @@ To ingest the contents of one or more container file such that each container fi
 * Required fields: File URL, File Name
 * Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, Primary Identifier (enter an ARK if updating an existing object), Local Identifier, Creator, Title, Date. For more information, see the **More on Manifest Types** section of this guide.
 
-Fill out the manifest template so each line entry in the CSV specifies information about a container (.zip or .tar) whose unpacked contents will comprise a digital object. Note that each line must record the container File URL and File Name. Other field information is optional. However, it is recommended that at least minimal metadata about the object be entered (Creator, Title, Date). Do not enter a Primary Identifier unless updating an existing object in the repository. Ensure the corresponding files are on a web server from which Merritt can download them.
+Fill out the manifest template so each line entry in the CSV specifies information about a container (.zip or .tar) whose unpacked contents will comprise a digital object. Be sure to delete line 2 from the template entirely (the descriptive "Required" or "Optional" information). Note that each line must record the container File URL and File Name. Other field information is optional. However, it is recommended that at least minimal metadata about the object be entered (Creator, Title, Date). Do not enter a Primary Identifier unless updating an existing object in the repository. Ensure the corresponding files are on a web server from which Merritt can download them.
 
 Once the CSV is complete:
 1. Use the "Import CSV" option of the manifest tool to import your CSV by clicking the "Load Your Own CSV File" button. Locate your CSV file and click Open.
@@ -132,7 +135,7 @@ To ingest the contents of one or more checkm manifest files such that each manif
 * Required fields: File URL, File Name
 * Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, Primary Identifier (enter an ARK if updating an existing object), Local Identifier, Creator, Title, Date. For more information, see the **More on Manifest Types** section of this guide.
 
-Fill out the manifest template so each line entry in the CSV specifies information about the object that will be generated when the corresponding object manifest (.checkm) is processed by Merritt. Note that each line must record the .checkm File URL and File Name. Other field information is optional. However, it is recommended that at least minimal metadata about the resulting object be entered (Creator, Title, Date). Do not enter a Primary Identifier unless updating an existing object in the repository. Ensure the corresponding manifest files and the files these object manifests point to are on a web server from which Merritt can download them.
+Fill out the manifest template so each line entry in the CSV specifies information about the object that will be generated when the corresponding object manifest (.checkm) is processed by Merritt. Be sure to delete line 2 from the template entirely (the descriptive "Required" or "Optional" information). Note that each line must record the .checkm File URL and File Name. Other field information is optional. However, it is recommended that at least minimal metadata about the resulting object be entered (Creator, Title, Date). Do not enter a Primary Identifier unless updating an existing object in the repository. Ensure the corresponding manifest files and the files these object manifests point to are on a web server from which Merritt can download them.
 
 Once the CSV is complete:
 1. Use the "Import CSV" option of the manifest tool to import your CSV by clicking the "Load Your Own CSV File" button. Locate your CSV file and click Open.
@@ -168,13 +171,13 @@ fileUrl | hashAlgorithm | hashValue | fileSize | fileName | primaryIdentifier | 
 
 Only **fileURL** and **fileName** are required.
 
-The **hashAlgorithm** and **hashValue** columns refer to the checksum of whatever file is referenced in the **fileUrl** column. If you provide URLs pointing to object manifest files, the hashValue would be the checksum of the object manifest itself. The hashAlgorithm column specifies what kind of checksum you are providing, if you have a checksum value for a component file in the object. (Accepted checksum algorithms are: Adler-32, CRC-32, MD2, MD5,SHA-1, SHA-256, SHA-384, and SHA-512). If you provide a hashAlgorithm, you must also provide a hashValue, and vice-versa. If provided, Merritt will validate any checksum values provided for each file. If the value provided does not match the value that Merritt calculates, the object submission will fail. You will be notified by email that the object did not pass a fixity check.
+The **hashAlgorithm** and **hashValue** columns refer to the checksum of whatever file is referenced in the **fileUrl** column. If you provide URLs pointing to object manifest files, the hashValue would be the checksum of the object manifest itself. The hashAlgorithm column specifies what kind of checksum you are providing, if you have a checksum value for a component file in the object. (Accepted checksum algorithms are: Adler-32, CRC-32, MD2, MD5,SHA-1, SHA-256, SHA-384, and SHA-512). If you provide a hashAlgorithm, you must also provide a hashValue, and vice-versa. If supplied, Merritt will validate any checksum values provided for each file. If the value provided does not match the value that Merritt calculates, the object submission will fail. You will be notified by email that the object did not pass a fixity check.
 
 The **fileSize** column is optional and is expressed in bytes.
 
 **primaryIdentifier** is the identifier that Merritt uses to track the object. If you are submitting new objects, you will very likely not have a primary identifier. Primary identifiers must be ARK format identifiers. You will generally only use this column if you are using a manifest to edit an existing object. You will be able to see the Merritt-supplied primary identifier for any object in Merritt when you browse to it.
 
-**localIdentifier** is any identifier you already use to refer to the object. You can provide multiple local identifiers by separating them with a semicolon. The contents of this column will be searchable in Merritt. You will also be able to edit the object by referring to the local identifier in a manifest. This identifier must be unique among all of the objects in all of your collections.
+**localIdentifier** is any identifier you already use to refer to the object. You can provide multiple local identifiers by separating them with a semicolon. The contents of this column will be searchable in Merritt. You will also be able to edit the object by referring to the local identifier in a manifest. This identifier _must be unique among all of the objects in all of your collections._
 
 **creator** is the author or creator of the object itself. There are no format requirements for expressing named persons or entities. Merritt will display the creator exactly as entered. This column will be searchable in Merritt.
 
@@ -210,4 +213,4 @@ Batch of object manifests:
 
 When you've finished editing a sample manifest, be sure to save it with a unique name and a ".checkm" file extension. In any batch manifest, empty cells up to the nfo:fileName column must be identified with " | | ". After the nfo:fileName column, empty cells should be identified ONLY if they are followed by another cell that has a value. 
 
-To validate the manifest, use the "Validate Checkm Manifest" option in the manifest tool.
+To validate the manifest, use the "Validate Checkm Manifest" option in the [manifest tool](https://cdluc3.github.io/mrt-doc/manifest/index.html).
