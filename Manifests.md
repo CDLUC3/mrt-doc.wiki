@@ -75,9 +75,10 @@ This option allows you to simply copy a list of URLs that lead to your objects o
 ### I. A Single Object
 To ingest many files into a single object, start with the "mrt-ingest-template" CSV file that is made available via the "Choose CSV Template to Generate Manifest" option in the manifest tool. This CSV includes columns that allow you to specify required and optional fields. 
 * Required fields: File URL, File Name
-* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, MIME type. For more information, see the **Manifest Fields** section of this guide.
+* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, MIME type. For more information, see the **More on Manifest Types** section of this guide.
 
-Fill out the manifest template so each line entry in the CSV specifies information about one of the files you would like to include in your digital object. Note that each line must record the File URL and the File Name. Other field information is optional. Ensure the corresponding files are on a web server from which Merritt can download them. 
+Fill out the manifest template so each line entry in the CSV specifies information about one of the files you would like to include in your digital object. Note that each line must record the File URL and the File Name. Other field information is optional. Ensure the corresponding files are on a web server from which Merritt can download them.
+
 Once the CSV is complete:
 1. Use the "Import CSV" option of the manifest tool to import your CSV by clicking the "Load Your Own CSV File" button. Locate your CSV file and click Open.
 2. Click the "Parse CSV" button. The next panel in the manifest tool opens.
@@ -93,22 +94,55 @@ Once the CSV is complete:
 ### II. A Batch of Single Files
 To ingest a batch of files such that each file creates its own object, start with the "mrt-single-file-batch-manifest" CSV file that is made available via the "Choose CSV Template to Generate Manifest" option in the manifest tool. This CSV includes columns that allow you to specify required and optional fields. 
 * Required fields: File URL, File Name
-* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, Primary Identifier (enter an ARK if updating an existing object), Local Identifier, Creator, Title, Date. For more information, see the **Manifest Fields** section of this guide.
+* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, Primary Identifier (enter an ARK if updating an existing object), Local Identifier, Creator, Title, Date. For more information, see the **More on Manifest Types** section of this guide.
 
-Fill out the manifest template so each line entry in the CSV specifies information about a file that will comprise a digital object. Note that each line must record the File URL and the File Name. Other field information is optional. However, it is recommended that at least metadata about the object be entered (Creator, Title, Date). Do not enter a Primary Identifier unless updating an existing object in the repository. Ensure the corresponding files are on a web server from which Merritt can download them.
+Fill out the manifest template so each line entry in the CSV specifies information about a file that will comprise a digital object. Note that each line must record the File URL and the File Name. Other field information is optional. However, it is recommended that at least minimal metadata about the object be entered (Creator, Title, Date). Do not enter a Primary Identifier unless updating an existing object in the repository. Ensure the corresponding files are on a web server from which Merritt can download them.
+
+Once the CSV is complete:
+1. Use the "Import CSV" option of the manifest tool to import your CSV by clicking the "Load Your Own CSV File" button. Locate your CSV file and click Open.
+2. Click the "Parse CSV" button. The next panel in the manifest tool opens.
+3. Now click the "Parse Manifest" button. Your manifest file is analyzed. If the tool finds errors, these are displayed in a table.
+4. Optionally, click to open the "CheckM Data" panel to view your manifest's data.
+5. Then open the "Download CheckM" panel, where a link to your manifest is provided. Click the link to download your new .checkm manifest file.
+6. With the .checkm file on your local computer, log in to Merritt and navigate to the collection you wish to submit new content to. 
+7. Click the **Add Object** tab and then **Choose File** to select your new manifest. In this workflow, _do not_ supply object-level metadata in the web form, as this metadata is already present in the manifest itself.
+9. Click the **Submit** button. Merritt will return a batch identifier. This ID is referenced in the ingest notification email messages you will receive. Merritt then proceeds to download each file noted via URL in your manifest and ingests the associated content into the repository.
 
 
 ### III. A Batch of Container Files
 To ingest the contents of one or more container file such that each container file's content is expanded into its own object, start with the "mrt-container-batch-manifest" CSV file that is made available via the "Choose CSV Template to Generate Manifest" option in the manifest tool. This CSV includes columns that allow you to specify required and optional fields. 
 * Required fields: File URL, File Name
-* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, Primary Identifier (enter an ARK if updating an existing object), Local Identifier, Creator, Title, Date. For more information, see the **Manifest Fields** section of this guide.
+* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, Primary Identifier (enter an ARK if updating an existing object), Local Identifier, Creator, Title, Date. For more information, see the **More on Manifest Types** section of this guide.
+
+Fill out the manifest template so each line entry in the CSV specifies information about a container (.zip or .tar) whose unpacked contents will comprise a digital object. Note that each line must record the container File URL and File Name. Other field information is optional. However, it is recommended that at least minimal metadata about the object be entered (Creator, Title, Date). Do not enter a Primary Identifier unless updating an existing object in the repository. Ensure the corresponding files are on a web server from which Merritt can download them.
+
+Once the CSV is complete:
+1. Use the "Import CSV" option of the manifest tool to import your CSV by clicking the "Load Your Own CSV File" button. Locate your CSV file and click Open.
+2. Click the "Parse CSV" button. The next panel in the manifest tool opens.
+3. Now click the "Parse Manifest" button. Your manifest file is analyzed. If the tool finds errors, these are displayed in a table.
+4. Optionally, click to open the "CheckM Data" panel to view your manifest's data.
+5. Then open the "Download CheckM" panel, where a link to your manifest is provided. Click the link to download your new .checkm manifest file.
+6. With the .checkm file on your local computer, log in to Merritt and navigate to the collection you wish to submit new content to. 
+7. Click the **Add Object** tab and then **Choose File** to select your new manifest. In this workflow, _do not_ supply object-level metadata in the web form, as this metadata is already present in the manifest itself.
+9. Click the **Submit** button. Merritt will return a batch identifier. This ID is referenced in the ingest notification email messages you will receive. Merritt then proceeds to download each file noted via URL in your manifest and ingests the associated content into the repository.
 
 
 ### IV. A Batch of Object Manifest Files
 To ingest the contents of one or more checkm manifest files such that each manifest creates its own object, start with the "mrt-batch-manifest" CSV file that is made available via the "Choose CSV Template to Generate Manifest" option in the manifest tool. This CSV includes columns that allow you to specify required and optional fields. 
 * Required fields: File URL, File Name
-* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, Primary Identifier (enter an ARK if updating an existing object), Local Identifier, Creator, Title, Date. For more information, see the **Manifest Fields** section of this guide.
+* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, Primary Identifier (enter an ARK if updating an existing object), Local Identifier, Creator, Title, Date. For more information, see the **More on Manifest Types** section of this guide.
 
+Fill out the manifest template so each line entry in the CSV specifies information about the object that will be generated when the corresponding object manifest (.checkm) is processed by Merritt. Note that each line must record the .checkm File URL and File Name. Other field information is optional. However, it is recommended that at least minimal metadata about the resulting object be entered (Creator, Title, Date). Do not enter a Primary Identifier unless updating an existing object in the repository. Ensure the corresponding manifest files and the files these object manifests point to are on a web server from which Merritt can download them.
+
+Once the CSV is complete:
+1. Use the "Import CSV" option of the manifest tool to import your CSV by clicking the "Load Your Own CSV File" button. Locate your CSV file and click Open.
+2. Click the "Parse CSV" button. The next panel in the manifest tool opens.
+3. Now click the "Parse Manifest" button. Your manifest file is analyzed. If the tool finds errors, these are displayed in a table.
+4. Optionally, click to open the "CheckM Data" panel to view your manifest's data.
+5. Then open the "Download CheckM" panel, where a link to your manifest is provided. Click the link to download your new .checkm manifest file.
+6. With the .checkm file on your local computer, log in to Merritt and navigate to the collection you wish to submit new content to. 
+7. Click the **Add Object** tab and then **Choose File** to select your new manifest. In this workflow, _do not_ supply object-level metadata in the web form, as this metadata is already present in the manifest itself.
+9. Click the **Submit** button. Merritt will return a batch identifier. This ID is referenced in the ingest notification email messages you will receive. Merritt then proceeds to download each file noted via URL in your manifest and ingests the associated content into the repository.
 
 ## More on Manifest Types
 ### The Object Manifest (see I. above)
