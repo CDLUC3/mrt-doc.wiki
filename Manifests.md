@@ -34,14 +34,14 @@ To assist with the creation and validation of manifests, CDL provides an online 
 
 ### Validate an existing .checkm manifest file
 This option allows you to validate the contents of an existing checkm manifest file. 
-1. Select the "Validate CheckM Manifest" radio button.
+1. In the manifest tool, select the "Validate CheckM Manifest" radio button.
 2. Click the **Load Your Own CheckM File** button.
 3. Locate a checkm file on your local computer to import.
 4. Click the **Parse Manifest** button.
 
 ### Import a CSV and generate a .checkm manifest
 This option assumes you are familiar with the configuration of a CSV that has the correct columns for the type of manifest being created. To use this option:
-1. Select the "Import Manifest CSV and Generate CheckM Manifest" radio button.
+1. In the manifest tool, select the "Import Manifest CSV and Generate CheckM Manifest" radio button.
 2. Click the **Load Your Own CSV File** button.
 3. Locate the CSV file on your computer and click Open. The contents of your CSV file is displayed in the dialog.
 4. Click **Parse CSV**. The content of a corresponding Checkm file is displayed. 
@@ -56,8 +56,8 @@ This option assumes you are familiar with the configuration of a CSV that has th
 There are four primary types of manifest. This option in the tool allows you to download a template for each type:
 * Object manifest: Ingest multiple files into a single object.
 * Single file batch manifest: Ingest multiple files into Merritt – each file becomes an individual object.
-* Container batch manifest: Ingest the contents of one or more container file (.zip or .tar) into Merritt – the contents of each container becomes an individual object.
-* Batch manifest, otherwise know as a "manifest-of-manifests" – Ingest the contents of one or more checkm files – one object is created with files referenced in each checkm.
+* Container batch manifest: Ingest the contents of one or more container file (.zip or .tar) into Merritt – the contents of each container is unpacked and becomes an individual object. Note that Merritt only unpacks the container that is submitted. Additional containers within the submitted container are not unpacked.
+* Batch manifest, otherwise know as a "manifest-of-manifests" – Ingest the contents of one or more checkm files – one object is created with the files or containers referenced in each checkm.
 Click the link for the CSV template you would like to download. Reference the following **Manifest Workflows** sections for assistance with adding information to each CSV template. 
 
 ### Create a CSV from a list of URLs
@@ -72,11 +72,13 @@ This option allows you to simply copy a list of URLs that lead to your objects o
 
 
 ## Manifest Workflows
-### A Single Object
+### I. A Single Object
 To ingest many files into a single object, start with the "mrt-ingest-template" CSV file that is made available via the "Choose CSV Template to Generate Manifest" option in the manifest tool. This CSV includes columns that allow you to specify required and optional fields. 
 * Required fields: File URL, File Name
-* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, MIME type
-Fill out the manifest template so each line entry in the CSV includes information about one of the files you would like to include in your digital object. Ensure the corresponding files are on a web server from which Merritt can download them. Once the CSV is complete:
+* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, MIME type. For more information, see the **Manifest Fields** section of this guide.
+
+Fill out the manifest template so each line entry in the CSV specifies information about one of the files you would like to include in your digital object. Note that each line must record the File URL and the File Name. Other field information is optional. Ensure the corresponding files are on a web server from which Merritt can download them. 
+Once the CSV is complete:
 1. Use the "Import CSV" option of the manifest tool to import your CSV by clicking the "Load Your Own CSV File" button. Locate your CSV file and click Open.
 2. Click the "Parse CSV" button. The next panel in the manifest tool opens.
 3. Now click the "Parse Manifest" button. Your manifest file is analyzed. If the tool finds errors, these are displayed in a table.
@@ -84,31 +86,33 @@ Fill out the manifest template so each line entry in the CSV includes informatio
 5. Then open the "Download CheckM" panel, where a link to your manifest is provided. Click the link to download your new .checkm manifest file.
 6. With the .checkm file on your local computer, log in to Merritt and navigate to the collection you wish to submit new content to. 
 7. Click the **Add Object** tab and then **Choose File** to select your new manifest. 
-8. Once it is loaded, supply object-level metadata such as title, creator etc.
-9. Click the **Submit** button. Merritt will return a batch identifier (this ID is referenced in the ingest notification messages you will receive). Merritt then proceeds to download each file or container noted via URL in your manifest and ingests the associated content into the repository.
+8. Once it is loaded, supply object-level metadata such as title, creator etc. in the web form.
+9. Click the **Submit** button. Merritt will return a batch identifier. This ID is referenced in the ingest notification email messages you will receive. Merritt then proceeds to download each file noted via URL in your manifest and ingests the associated content into the repository.
 
 
-### A Batch of Single Files
+### II. A Batch of Single Files
 To ingest a batch of files such that each file creates its own object, start with the "mrt-single-file-batch-manifest" CSV file that is made available via the "Choose CSV Template to Generate Manifest" option in the manifest tool. This CSV includes columns that allow you to specify required and optional fields. 
 * Required fields: File URL, File Name
-* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, Primary Identifier (enter an ARK if updating an existing object), Local Identifier, Creator, Title, Date
+* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, Primary Identifier (enter an ARK if updating an existing object), Local Identifier, Creator, Title, Date. For more information, see the **Manifest Fields** section of this guide.
+
+Fill out the manifest template so each line entry in the CSV specifies information about a file that will comprise a digital object. Note that each line must record the File URL and the File Name. Other field information is optional. However, it is recommended that at least metadata about the object be entered (Creator, Title, Date). Do not enter a Primary Identifier unless updating an existing object in the repository. Ensure the corresponding files are on a web server from which Merritt can download them.
 
 
-### A Batch of Container Files
+### III. A Batch of Container Files
 To ingest the contents of one or more container file such that each container file's content is expanded into its own object, start with the "mrt-container-batch-manifest" CSV file that is made available via the "Choose CSV Template to Generate Manifest" option in the manifest tool. This CSV includes columns that allow you to specify required and optional fields. 
 * Required fields: File URL, File Name
-* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, Primary Identifier (enter an ARK if updating an existing object), Local Identifier, Creator, Title, Date
+* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, Primary Identifier (enter an ARK if updating an existing object), Local Identifier, Creator, Title, Date. For more information, see the **Manifest Fields** section of this guide.
 
 
-### A Batch of Object Manifest Files
+### IV. A Batch of Object Manifest Files
 To ingest the contents of one or more checkm manifest files such that each manifest creates its own object, start with the "mrt-batch-manifest" CSV file that is made available via the "Choose CSV Template to Generate Manifest" option in the manifest tool. This CSV includes columns that allow you to specify required and optional fields. 
 * Required fields: File URL, File Name
-* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, Primary Identifier (enter an ARK if updating an existing object), Local Identifier, Creator, Title, Date
+* Optional fields: Hash algorithm ("md5" or "sha-256"), hash value, file size, file last modified date, Primary Identifier (enter an ARK if updating an existing object), Local Identifier, Creator, Title, Date. For more information, see the **Manifest Fields** section of this guide.
 
 
 ## More on Manifest Types
-### The Object Manifest
-The object manifest contains a separate row for each file that is considered part of a single object. Each object worksheet or manifest should only include information about one object. Object components can include files of metadata pertaining to the object in any format (METS, marc etc.). The [Object Manifest Specification](https://github.com/CDLUC3/mrt-doc/blob/main/doc/CheckmSpec.pdf) for Merritt is available in a plain text file (to make columns and rows more clear).
+### The Object Manifest (see I. above)
+The object manifest contains a separate row for each file that is considered part of a _single_ object. Each object worksheet or manifest should only include information about one object. Object components can include files of metadata pertaining to the object in any format (METS, marc etc.).
 
 The information you can provide in an object manifest is:
 fileURL | hashAlgorithm | hashValue | fileSize | filename
@@ -121,10 +125,10 @@ The **fileSize** column contains the file size in bytes, and can be left blank.
 
 There are no columns for object-level metadata such as title, creator etc. These can be supplied when you upload the manifest by filling out the form on the **Add Object** screen, or by also submitting a batch manifest.
 
-### The Batch Manifest
+### The Batch Manifest (see II-IV. above)
 The batch manifest contains a separate row for each object, and can contain only one row for any complex, multi-file object. Rows for complex objects should point either to container (.zip or .tar) files or to object manifest files. 
 
-The information you can provide in a batch manifest is:
+The information you can provide in a manifest is:
 
 fileUrl | hashAlgorithm | hashValue | fileSize | fileName | primaryIdentifier | localIdentifier | creator | title | date
 
@@ -134,7 +138,7 @@ The **hashAlgorithm** and **hashValue** columns refer to the checksum of whateve
 
 The **fileSize** column is optional and is expressed in bytes.
 
-**primaryIdentifier** is the identifier that Merritt uses to track the object. If you are submitting new objects, you will very likely not have a primary identifier. Primary identifiers must be ARK format identifiers. You will generally only use this column if you are using a manifest to edit an existing object. You will be able to see the Merritt-supplied primary identifier for any object in Merritt when you display it.
+**primaryIdentifier** is the identifier that Merritt uses to track the object. If you are submitting new objects, you will very likely not have a primary identifier. Primary identifiers must be ARK format identifiers. You will generally only use this column if you are using a manifest to edit an existing object. You will be able to see the Merritt-supplied primary identifier for any object in Merritt when you browse to it.
 
 **localIdentifier** is any identifier you already use to refer to the object. You can provide multiple local identifiers by separating them with a semicolon. The contents of this column will be searchable in Merritt. You will also be able to edit the object by referring to the local identifier in a manifest. This identifier must be unique among all of the objects in all of your collections.
 
@@ -146,6 +150,7 @@ The **fileSize** column is optional and is expressed in bytes.
 
 ## Special Considerations
 * If you are using either the spreadsheet or a text editor to produce a manifest, you cannot use a pipe (vertical bar) character "|" in any of your fields. If you need a pipe character to appear anywhere in an object record, replace it with: %7C
+* A batch manifest cannot reference both individual files in some line entries and container files in others. Manifests must reference one or the other.
 
 ## Tips for Creating Text-based Manifests
 * You can also use a text editor or create a script to write manifest files. You can use the [sample batch and object manifests](https://github.com/CDLUC3/mrt-doc/wiki/Sample-data) and simply edit the area for conveying rows of object information.
