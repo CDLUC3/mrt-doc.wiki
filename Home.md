@@ -8,8 +8,9 @@ This wiki is the place for public documentation about **Merritt**.
 * [[Technical documentation and specifications|Technical documentation]] 
 * [[User documentation|User documentation]]
 * [[Code Repositories|Code Repositories]]
-* [Policies and Procedures|(https://cdlib.org/services/uc3/merritt/merritt-policies-and-procedures/)]
+* [Policies and User Guidelines](https://cdlib.org/services/uc3/merritt/merritt-policies-and-procedures/)
 * [[Presentations, webinars and blog posts about Merritt|Presentations]]
+
 
 
 
