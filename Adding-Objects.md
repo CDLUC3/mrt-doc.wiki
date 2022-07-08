@@ -37,7 +37,7 @@ You will receive an email with a confirmation when the object has either succeed
 Merritt allows you to provide title, creator, date and local identifier metadata either by filling out the **Optional Description** form, by providing metadata in a manifest file, or by submitting an **mrt-erc.txt** file with the object. The metadata you provide becomes searchable in Merritt; we strongly recommend that you provide at least title information. Further details are in the [[Merritt and Metadata|Metadata]] guide.
 
 ## Submitting Objects through the Merritt API
-You can programmatically submit digital objects one-by-one or in batches, using our API.  As described in the [Ingest specification document](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm55t8dtz/0/producer%2FMerritt-ingest-service-latest.pdf), the request arguments are:
+You can programmatically submit digital objects one-by-one or in batches, using our API.  As described in the [Ingest specification document](https://github.com/CDLUC3/mrt-doc/blob/main/doc/Merritt-ingest-service-latest.pdf), the request arguments are:
 
 * **filename**  
 (optional) The name of the file
