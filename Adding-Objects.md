@@ -86,6 +86,8 @@ The submission profile, which we will provide to the submitter
     * xhtml
     * xml
 
+### API Examples Using curl
+
 All of the enumerated values (file type, digest type, response form) are case-insensitive. Sample cURL:
 ```
 curl --silent -u user:password \
@@ -95,4 +97,70 @@ curl --silent -u user:password \
 -F "responseForm=xml" \
 -F "profile=merritt_demo_content" \
 https: //merritt-stage.cdlib.org/object/ingest
+```
+
+#### Merritt Stage Examples
+
+These examples require access to the Demo collection on the Merritt staging environment.
+  
+Submit a new, single-file object to the Merritt Demo collection:
+```
+curl --verbose -u username:password \
+-H "Accept: application/json" \
+-F "file=@/path/to/file/including/file/name" \
+-F "type=file" \
+-F "submitter=username" \
+-F "title=Title metadata that you wish to add" \
+-F "creator=Creator name" \
+-F "responseForm=xml" \
+-F "profile=merritt_demo_content" \
+https://merritt-stage.cdlib.org/object/update
+```
+
+Submit a new object to the Merritt Demo collection (multiple files in a zip container):
+```
+curl --verbose -u username:password \
+-H "Accept: application/json" \
+-F "file=@/path/to/container/including/file/name" \
+-F "type=container" \
+-F "submitter=username" \
+-F "title=Title metadata that you wish to add" \
+-F "creator=Creator name" \
+-F "responseForm=xml" \
+-F "profile=merritt_demo_content" \
+https://merritt-stage.cdlib.org/object/update
+```
+
+Update an object in the Merritt Demo collection with an additional file:
+```
+curl --verbose -u username:password \
+-H "Accept: application/json" \
+-F "file=@/path/to/file/including/file/name" \
+-F "type=file" \
+-F "submitter=username" \
+-F "title=Title metadata that you wish to add" \
+-F "creator=Creator name" \
+-F "responseForm=xml" \
+-F "date=2020-09-28" \
+-F "localIdentifier=A local id string you wish to add" \
+-F "primaryIdentifier=ark:/99999/xxxxxxxxxx" \
+-F "profile=merritt_demo_content" \
+https://merritt-stage.cdlib.org/object/update
+```
+
+Update an object in the Merritt Demo collection with an additional zip container:
+```
+curl --verbose -u username:password \
+-H "Accept: application/json" \
+-F "file=@/path/to/container/file/including/file/name" \
+-F "type=container" \
+-F "submitter=username" \
+-F "title=Title metadata that you wish to add" \
+-F "creator=Creator name" \
+-F "responseForm=xml" \
+-F "date=2020-09-28" \
+-F "localIdentifier=A local id string you wish to add" \
+-F "primaryIdentifier=ark:/99999/xxxxxxxxxx" \
+-F "profile=merritt_demo_content" \
+https://merritt-stage.cdlib.org/object/update
 ```
