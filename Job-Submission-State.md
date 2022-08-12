@@ -4,14 +4,14 @@ Merritt ingests content in Batches. A Batch is simply a way to describe an amoun
 
 Collections in Merritt can be configured to POST Job submission state, or status, to a user-provided endpoint. The status message takes the form of JSON and provides the following information:
 
-* **Submission Date:** Timestamp indicating when the Job began processing.
+* **Submission Date:** Timestamp indicating when the job began processing.
 * **Job Status:** FAILED, COMPLETED
 * **Version ID:** Latest version of the resulting object.
 * **Object Title:** Title of the resulting object.
 * **Persistent URL:** A persistent URL that can be used to locate the object.
 * **Job ID:** Unique job identifier internal to the Merritt system.
 * **Primary ID:** Primary identifier for the object, which takes the form of an Archival Resource Key (ARK).
-* **Completion Date:** Timestamp indicating when the Job was completed.
+* **Completion Date:** Timestamp indicating when the job was completed.
 * **Package Name:** Name of the file or container submitted.
 
 State information is posted upon failure or completion of an individual Job.
