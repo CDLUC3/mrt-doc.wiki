@@ -1,6 +1,6 @@
 ## Obtaining Submission State
 
-Merritt ingests content in Batches. A Batch is simply a way to describe an amount of work for the system to process. Batches may have one or more Jobs within them. Each Job can be considered an individual unit of this work which results in the creation of a digital object in a Merritt collection.
+Merritt ingests content in Batches. A Batch is simply a way to describe an amount of work for the system to process. Batches may have one or more Jobs within them. Each Job can be considered an individual unit of work which results in the creation of a digital object in a Merritt collection.
 
 Collections in Merritt can be configured to POST Job submission state, or status, to a user-provided endpoint. The status message takes the form of JSON and provides the following information:
 
