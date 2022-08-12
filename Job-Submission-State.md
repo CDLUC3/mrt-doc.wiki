@@ -17,11 +17,11 @@ Collections in Merritt can be configured to POST Job submission state, or status
 State information is posted upon failure or completion of an individual Job.
 
 ## User Requirements
-* A user must provide endpoint to which status can be posted. 
+* A user must provide an endpoint to which status can be posted. 
 * Expect to receive a POST with the following pathname to the endpoint for every object:
   * `<endpoint>/mc/<job ID>`
   * Example: `http://myendpoint.com/mc/jid-d16551c6-1c0f-4626-be0b-dd5ad50fa482`
-* The provided endpoint should be able to provide Basic Authentication credentials (username/password only)
+* The provided endpoint should support Basic Authentication credentials: username/password only
 * IP filter access to endpoint: Merritt has a defined set of Ingest service hosts that will contact the endpoint. IP addresses for these hosts must be allowed access through the user's firewall.
 * Interpretation of the JSON payload should be supported by the endpoint service.
 
