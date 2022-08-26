@@ -102,6 +102,8 @@ https: //merritt-stage.cdlib.org/object/ingest
 #### Merritt Stage Examples
 
 These examples require access to the Demo collection on the Merritt staging environment.
+
+NB: The "profile" entry is composed of the end of the collection home page URL (in this case 'merritt_demo') followed by the string '_content'. Addition of the '_content' convention holds true for any collection you wish to submit new content to.
   
 Submit a new, single-file object to the Merritt Demo collection:
 ```
