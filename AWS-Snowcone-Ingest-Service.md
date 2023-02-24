@@ -1,0 +1,1 @@
+The Merritt team has established a common workflow for facilitating the ingest of content that is transferred from an AWS Snowcone and resides in a staging S3 bucket.
