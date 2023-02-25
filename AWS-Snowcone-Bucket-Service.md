@@ -8,6 +8,8 @@ When a depositor has a several TB of content on portable media that cannot easil
 
 ## Overview of the Snowcone Deposit Process
 
+_The temporary storage utilized by this workflow creates incremental costs for the Merritt system. The steps within this workflow should be implemented expeditiously to reduce costs and to ensure that digital content has been properly preserved._
+
 - The Merritt Team configures a Snowcone deposit project within Merritt.  
   - The project consists of the following components
     - An S3 storage bucket for the content.
