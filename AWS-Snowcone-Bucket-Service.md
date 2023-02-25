@@ -16,7 +16,7 @@ _The temporary storage utilized by this workflow creates incremental costs for t
     - A web service that will allow the Merritt ingest service to retrieve the content.
     - A corresponding Merritt collection if one does not already exist.
 - The Merritt Team orders a Snowcone device from AWS.  The device is sent to the depositor.
-  - The depositor copies copies content to the Snowcone device by using of the [AWS OpsHub] (https://docs.aws.amazon.com/snowball/latest/developer-guide/download-opshub.html) application.
+  - The depositor copies copies content to the Snowcone device by using of the [AWS OpsHub](https://docs.aws.amazon.com/snowball/latest/developer-guide/download-opshub.html) application.
   - Note the Snowcone device must be returned to AWS after 5 days of usage, otherwise an additional daily fee is incurred.
 - The depositor must keep an inventory of the files copied to the device.  This inventory will be utilized to generate an [ingest manifest](https://github.com/CDLUC3/mrt-doc/wiki/Manifests) for Merritt.
 - The Snowcone device is returned to AWS.
