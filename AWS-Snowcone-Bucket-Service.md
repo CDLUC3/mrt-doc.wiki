@@ -31,7 +31,7 @@ _The temporary storage utilized by this workflow creates incremental costs for t
 - The Merritt Team will provide credentials for retrieving content from the bucket.  These credentials should be added to the URL's used in the Ingest manifest.
 
 ```
-curl -L https://username:password:sample-service-snowcone.uc3dev.cdlib.org/key-name
+curl -L https://username:password@sample-service-snowcone.uc3dev.cdlib.org/key-name
 ```
 
 - The requested URL will return a redirect that will allow the content to be downloaded.
