@@ -8,7 +8,7 @@ The **Add Object** screen allows you to submit digital objects one-by-one or in 
 
 ![Merritt Add Object Screen](images/add_object_border.png)
 
-The following is a brief description of the options for adding objects. For any option involving a manifest, consult the detailed Using a Manifest guide.
+The following is a brief description of the options for adding objects. For any option involving a manifest, consult the detailed [Manifest guide](https://github.com/CDLUC3/mrt-doc/wiki/Manifests).
 
 * **Single object: file**  
 Upload a single file from a local drive.
@@ -42,7 +42,7 @@ You can programmatically submit digital objects one-by-one or in batches, using 
 * **filename**  
 (optional) The name of the file
 * **file**  
-The file itself (e.g., the single file; or the container file, such as a .zip or .tar file).  If submitting a manifest, indicate the .checkm format text manifest file here.; consult the detailed Using a Manifest guide for additional information on preparing the manifest
+The file itself (e.g., the single file; or the container file, such as a .zip or .tar file).  If submitting a manifest, indicate the .checkm format text manifest file here.; consult the detailed [Manifest guide](https://github.com/CDLUC3/mrt-doc/wiki/Manifests) for additional information on preparing the manifest
 * **type**  
 Valid values:
     * file
