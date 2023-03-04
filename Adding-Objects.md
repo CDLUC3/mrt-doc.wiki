@@ -4,7 +4,7 @@ You may submit digital objects to Merritt several different ways, based on whatâ
  
 ## Submitting Objects through the Merritt User Interface
 
-The **Add Object** screen allows you to submit digital objects one-by-one or in batches. Single objects can be uploaded directly from your local drive. Batches must be submitted via a manifest file, which you prepare and upload from your local drive.
+The **Add Object** screen allows you to submit digital objects one-by-one or in batches. Single objects can be uploaded directly from your local drive. We recommend that objects uploaded in this manner be less than 30GB each in size. Batches must be submitted via a manifest file, which you prepare and upload from your local drive. 
 
 ![Merritt Add Object Screen](images/add_object_border.png)
 
