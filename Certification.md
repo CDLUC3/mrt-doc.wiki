@@ -1,4 +1,4 @@
 Merritt is a CoreTrustSeal-certified digital repository.
 
-- [about CoreTrustSeal](https://www.coretrustseal.org/about/)
-- [Merritt's certification](https://www.coretrustseal.org/wp-content/uploads/2018/08/UC3-Merritt.pdf)
+- [About CoreTrustSeal](https://www.coretrustseal.org/about/)
+- [Merritt's certification](https://github.com/CDLUC3/mrt-doc/blob/main/doc/2023-03-27-California-Digital-Library-UC3-Merritt-Curated-Collection---California-Digital-Library_final.pdf)
