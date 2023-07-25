@@ -32,9 +32,7 @@ One can search by:
 
 ### Global Search
 
-Global search, using all of the above noted criterial to search across collections owned by an owning organization (such as a campus library) is a feature that can be enabled upon request in Merritt. Contact a member of the Merritt team directly or via the UC Curation Center [contact form](https://cdlib.org/services/uc3/contactuc3/).
-
-
+Global search, using all of the criteria noted above to search across collections owned by a specific organization (such as a campus library) is a feature that can be enabled upon request in Merritt. Contact a member of the Merritt team directly or via the UC Curation Center [contact form](https://cdlib.org/services/uc3/contactuc3/).
 
 ## Programmatic Retrieval of Merritt Objects
 
