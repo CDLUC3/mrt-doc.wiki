@@ -3,7 +3,7 @@ The Merritt team has established a common workflow for facilitating the retrieva
 
 Many Merritt depositors provide an accessible URL that allows the Merritt System to download content and ingest that content into the Merritt repository.  
 
-When a depositor has content that resides in BOX, supplying these URLs for individual files can be very labor intensive when they are obtained through the BOX user interface. Furthermore, the files must also reside in a folder that is made public. This workflow might be a good choice for users with thousands of files in BOX that they would like to ingest into Merritt.
+When a depositor has content that resides in BOX, supplying these URLs for individual files can be very labor intensive when they are obtained through the BOX user interface. Furthermore, the files must also reside in a folder that is made public. This workflow might be a good choice for users with numerous files in BOX (public or private) that they would like to ingest into Merritt.
 
 ## Overview of the BOX Retrieval Deposit Process
 
