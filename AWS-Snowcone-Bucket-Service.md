@@ -1,8 +1,8 @@
 The Merritt team has established a common workflow for facilitating the ingest of content that is transferred from an [AWS Snowcone](https://aws.amazon.com/snowcone/) and resides in a staging S3 bucket.
 
-## When is this approach recommended?
+## When is this workflow recommended?
 
-Most Merritt depositors provide an accessible URL that allows the Merritt System to download content and ingest that content into the Merritt repository.  
+Many Merritt depositors provide an accessible URL that allows the Merritt System to download content and ingest that content into the Merritt repository.  
 
 When a depositor has a several TB of content on portable media that cannot easily be downloaded by Merritt, this workflow might be a good choice.
 
