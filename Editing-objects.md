@@ -4,6 +4,8 @@ If you have submitted an object to Merritt and need to edit either the object it
 - If you originally provided a local identifier for the object, you will be able to edit it by specifying that local identifier on the **Add Object** screen.
 - If you did not supply a local identifier, or if you are trying to edit the local identifier itself, you will need to display the object, make a note of the primary identifier Merritt assigned to the object, and prepare a batch manifest to submit revisions to the object (steps provided below).
     - Upon submission of the manifest, Merritt will create a new object version as a result of any edits you make, including any edits to object metadata.
+
+### Add a single file to an existing object: Steps
 - If you are adding or updating only _one file_ in a single or multi-file object and know its **primary identifier**:
     - Note the primary identifier of the object.
     - Using the **Add Object** screen, enter the primary identifier in the Primary ID field. Then click the Browse button to select the file you wish to upload.
