@@ -18,6 +18,24 @@ The **Display Version** screen also provides access to the files that Merritt ge
 
 The **Download Version** button will provide you with a .zip file of the version you are viewing. The download will include the system files Merritt generated.
 
+## User Interface: Object Lookup
+
+The Object Lookup dialog that appears on every collection home page can be used to search for objects according to multiple criteria. 
+
+![Merritt Object Lookup](images/object_lookup.png)
+
+One can search by:
+
+- Identifier (exact match) – Enter the object's Primary Identifier (ARK) or its Local Identifier. Note that objects in Merritt can have multiple, unique Local Identifiers separated by the ';' character. Entering any of the object's Local Identifiers will retrieve the object.
+- File name (exact match) – Enter the name of a file in any version of an object. Doing so will retrieve the object in which the file resides.
+- Title, author or date – Enter the title, author or date of an object. With this type of search query, Merritt will return all objects whose metadata contains the query string.
+
+### Global Search
+
+Global search, using all of the above noted criterial to search across collections owned by an owning organization (such as a campus library) is a feature that can be enabled upon request in Merritt. Contact a member of the Merritt team directly or via the UC Curation Center [contact form](https://cdlib.org/services/uc3/contactuc3/).
+
+
+
 ## Programmatic Retrieval of Merritt Objects
 
 Merritt Object/Version download requests are handled by creating a [presigned URL](https://docs.aws.amazon.com/AmazonS3/latest/userguide/ShareObjectPreSignedURL.html) to an assembled container in cloud storage.  
