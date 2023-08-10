@@ -8,7 +8,7 @@ Merritt is available in two ways:
     * a user interface<br/>
 Either method provides access to all of Merritt's functions.    
 * **What does it cost to use Merritt?**  
-The UC Curation Center provides digital library services to the University of California. UC departments and organizations are charged only for the storage used.
+The UC Curation Center provides digital library services to the University of California. UC departments and organizations are charged only for the storage used. Please see Merritt's [Policies and User Guidelines](https://cdlib.org/services/uc3/merritt/merritt-policies-and-procedures/) for more information.
 * **Who provides support for Merritt?**  
 Merritt was developed and is supported by the UC Curation Center (UC3).
 * **What is the UC Curation Center?**  
