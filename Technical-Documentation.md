@@ -10,10 +10,10 @@ Merritt System documentation is maintained within the Merritt [[Code Repositorie
 
 ### Core microservices
 
-- [Audit (pdf)](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm59k95k4/0/producer%2FMerritt-audit-service-latest.pdf) (v 1.0.0 2013-02-04)
-- [Ingest (pdf)](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm55t8dtz/0/producer%2FMerritt-ingest-service-latest.pdf) (v 1.0.0 2016-10-25) 
-- [Inventory (pdf)](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm50p5vt8/0/producer%2FMerritt-inventory-latest.pdf) (v 1.0.0 2012-11-27)
-- [Storage (pdf)](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm54f6mfn/0/producer%2FMerritt-storage-service-latest.pdf) (v 1.0.0 2013-02-04)
+- [Audit (pdf)](https://github.com/CDLUC3/mrt-doc/blob/main/doc/Merritt-audit-service-latest.pdf) (v 1.0.0 2013-02-04)
+- [Ingest (pdf)](https://github.com/CDLUC3/mrt-doc/blob/main/doc/Merritt-ingest-service-latest.pdf) (v 1.0.0 2016-10-25) 
+- [Inventory (pdf)](https://github.com/CDLUC3/mrt-doc/blob/main/doc/Merritt-inventory-latest.pdf) (v 1.0.0 2012-11-27)
+- [Storage (pdf)](https://github.com/CDLUC3/mrt-doc/blob/main/doc/Merritt-storage-service-latest.pdf) (v 1.0.0 2013-02-04)
 - [Replication (pdf)](https://github.com/CDLUC3/mrt-doc/blob/main/doc/Merritt-replication-service-latest.pdf) (v 1.0 2018-03-05) 
 
 ### Other documentation
@@ -21,7 +21,7 @@ Merritt System documentation is maintained within the Merritt [[Code Repositorie
 #### Access
 
 - LDAP-based access
-  [(pdf)](https://merritt.cdlib.org/d/ark%3A%2F13030%252Fm5fb9x7k/0/producer%2FMerritt-LDAP-based-access-control-latest.pdf)
+  [(pdf)](https://github.com/CDLUC3/mrt-doc/blob/main/doc/Merritt-LDAP-based-access-control-latest.pdf)
   [(google doc)](https://docs.google.com/document/d/1IqrnFf6SZPzlmdPLOUa3BPD-TP7qLgs1Tc_Sb3t2tVU/edit?usp=sharing)
   (v 0.9 2012-06-04)
 
