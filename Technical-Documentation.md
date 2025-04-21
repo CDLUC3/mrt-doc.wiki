@@ -6,7 +6,7 @@ Merritt System documentation is maintained within the Merritt [[Code Repositorie
 
 ### Object Model
 
-- [Merritt Object Model (pdf)](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm5867c6t/0/producer%2FMerritt-object-modeling-latest.pdf) (v 0.17 2013-10-14)
+- [Merritt Object Model (pdf)](https://github.com/CDLUC3/mrt-doc/blob/main/doc/Merritt-object-modeling-latest.pdf) (v 0.18 2013-11-06)
 
 ### Core microservices
 
