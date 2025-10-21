@@ -1,8 +1,5 @@
-## Oct 21, 2025
 
-- The Merritt UI and Ingest Services will be temporarily unavailable as a database upgrade takes place.
-
-### System maintenance is in progress.
+### No planned system maintenance issues are scheduled.
 
 This page will be updated during Merritt System Maintenance. During a maintenance event, it will provide an estimate regarding duration of the system outage, as well as links to associated information if available.
 
