@@ -2,7 +2,7 @@
 
 - The Merritt UI and Ingest Services will be temporarily unavailable as a database upgrade takes place.
 
-### system maintenance issues are in progress.
+### System maintenance is in progress.
 
 This page will be updated during Merritt System Maintenance. During a maintenance event, it will provide an estimate regarding duration of the system outage, as well as links to associated information if available.
 
