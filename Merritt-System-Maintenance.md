@@ -4,6 +4,7 @@ The Merritt System will be down for approximate one hour to perform routine main
 
 To reach us directly about an issue, please use the UC Curation Center [contact form](https://cdlib.org/services/uc3/contactuc3/).
 
+11:40am both audit and replic paused
 ---
 
 ### No planned system maintenance issues are scheduled.
