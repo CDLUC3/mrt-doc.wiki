@@ -15,10 +15,8 @@ metadata formats.
 
 Merritt serves as both a preservation and access repository for
 [eScholarship](https://escholarship.org) \(the open access institutional
-repository and publishing platform for UC\) and
-[Dryad](https://datadryad.org) \(data publication service at UC\). Merritt
-is also integrated with the UC Digital Assets Management (UC DAMS) service
-hosted by CDL.
+repository and publishing platform for UC\) as well as Electronic Theses and Dissertations. Merritt
+is also integrated with the Nuxeo Digital Assets Management service hosted by CDL.
 
 <!-- TODO: fill these in (see https://github.com/CDLUC3/mrt-doc/issues/1)
 - Features
