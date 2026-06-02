@@ -16,10 +16,10 @@ If you have submitted an object to Merritt and need to edit either the object it
     - Click the Submit button. Merritt will then add or update the single file you uploaded in the object that was specified via its local identifier.
 
 ## Edit with a Batch Manifest: Steps
-1. Make any changes needed to the object itself.
-2. Post the object on a web server. If the object consists of more than one file, we recommend that you post it in a container (.zip or .tar) file. If you choose to post all files of a multi-part object individually, you will also need to create and post an object manifest.
-3. Create a batch manifest for the object (even if there is only one object to edit). If the object consists of a single file, you will use the **batch of single files** workflow and format. If you posted the object to a server in a container file, you will use the **batch of container files** workflow and format. If you posted both a multi-part object and an object manifest file, you will use the **batch of object manifests** workflow and format. (See Using a manifest).
-4. Include any changes to title, creator or date metadata in the batch manifest. If there are no changes, be sure to include the original correct values.
-5. If you did not originally supply a local identifier or are trying to edit the local identifier, display the object in Merritt, make a note of the primary identifier and include it in the batch manifest.
-6. If you originally provided a correct local identifier, you will not need to provide a primary identifier, but you will need to provide the correct local identifier again.
-7. Go to the **Add Object** screen and add select the option for the type of batch manifest you created.
+1. If you need to add multiple files to an existing object, we recommend that you either create and upload an object manifest, or upload a container file that includes the new content to be added. With either method, the file and folder hierarchy in the existing object needs to be considered. i.e., the URL(s) in a manifest should reflect this hierarchy so new files are deposited into the desired object folder. The same is also true for the organization of files inside a container that is to be submitted. 
+2. If using a container, go to the **Add Object** screen, select the container file using the Browse button, enter the existing object's primary identifier (Merritt-assigned ARK) into the Primary ID field, and click the Submit button. Otherwise skip to step 3.
+3. If using a manifest, create an object batch manifest ([see sample mrt-ingest-manifest](https://raw.githubusercontent.com/CDLUC3/mrt-doc/refs/heads/main/sampleFiles/4blocks.checkm)).
+4. On the **Add Object** screen, use the Browse button to select your manifest .checkm file. Specify any changes to title, creator or date metadata in the corresponding web form fields.
+    a. If you did not originally supply a local identifier or are trying to add a local identifier, first display the object in Merritt and make a note of the primary identifier (Merritt-assigned ARK). Enter this ARK in the Primary ID field. Then enter the desired local identifier in the Local ID field.
+    b. If you originally provided a local identifier, you will not need to provide a primary identifier. Instead, enter the correct local identifier in the Local ID field.
+5. Click the Submit button.
