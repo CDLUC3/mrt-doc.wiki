@@ -23,14 +23,5 @@ is also integrated with the Nuxeo Digital Assets Management service hosted by CD
 - Functionality
 -->
 
-- [Architecture](Architecture)
+- [System Architecture](Architecture)
 
-### More on microservices
-
-For more on Merritt microservices, see these presentations:
-
-- Abrams, Stephen. (2011) "[A micro-services-based approach for curation and preservation solutions.](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm5bz64bj/0/producer%2FPASIG-2011-Micro-services-based-approach-for-curation-and-preservation-solutions.pptx)"
-  Global Oracle PASIG User Group Meeting, Redwood Shores, May 10-12, 2011.
-- Abrams, Stephen, et al. (2010) "[Merritt: A Micro-Services-based Curation
-  Repository](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm52b8w98/3/producer%2F20101118mm.pptx)"
-- "[UC3, Merritt and Long-Term Preservation](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm52f7p63/0/producer%2FUC3-Merritt-preservation-latest.pdf)."
