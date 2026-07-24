@@ -21,8 +21,8 @@ This section contains archived content made available for reference, research, o
   [(pdf)](https://github.com/CDLUC3/mrt-doc/blob/main/doc/Merritt-LDAP-based-access-control-latest.pdf)
   [(google doc)](https://docs.google.com/document/d/1IqrnFf6SZPzlmdPLOUa3BPD-TP7qLgs1Tc_Sb3t2tVU/edit?usp=sharing)
   (v 0.9 2012-06-04)
-- [Checkm manifest format (pdf)](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm5mh2k9z/0/producer%2FCheckmSpec.pdf) (2009-10-30)
-- [Electronic Resource Citation (ERC) format (pdf)](https://merritt.cdlib.org/d/ark%3A%2F13030%2Fm58h3f10/0/producer%2Fercspec.pdf) (2014-11-25)
+- [Checkm manifest format (pdf)](https://github.com/CDLUC3/mrt-doc/blob/main/doc/CheckmSpec.pdf) (2009-10-30)
+- [Electronic Resource Citation (ERC) format (pdf)](https://github.com/CDLUC3/mrt-doc/blob/main/doc/ercspec.pdf) (2014-11-25)
 
 ## Other documentation
 
