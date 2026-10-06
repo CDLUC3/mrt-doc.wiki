@@ -1,6 +1,7 @@
 ### Tues Oct 6, 2026: Planned System Migration 9AM-12PM PT
 
 A planned system migration will take place during this time.  The Merritt System will not be accepting deposits during the migration.
+
 ---
 
 ### No planned system maintenance issues are scheduled.
